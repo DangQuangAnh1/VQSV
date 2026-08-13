@@ -1,0 +1,610 @@
+Classfile <original-s60-classes>/a/a/c.class
+  Last modified Feb 1, 2013; size 3598 bytes
+  SHA-256 checksum f91e9b2f46b81eaa418bd3fa9376facd4dfe7fc54766f09eff1271b7e98b6fd2
+public class a.a.c
+  minor version: 0
+  major version: 47
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #4                          // a/a/c
+  super_class: #9                         // java/lang/Object
+  interfaces: 0, fields: 6, methods: 7, attributes: 0
+Constant pool:
+    #1 = String             #131          // 00
+    #2 = String             #149          // dcn
+    #3 = Class              #136          // "[B"
+    #4 = Class              #139          // a/a/c
+    #5 = Class              #152          // e/a/a/a/a/a
+    #6 = Class              #160          // java/io/ByteArrayOutputStream
+    #7 = Class              #161          // java/io/DataOutputStream
+    #8 = Class              #162          // java/lang/Exception
+    #9 = Class              #163          // java/lang/Object
+   #10 = Class              #164          // java/lang/String
+   #11 = Class              #165          // java/lang/StringBuffer
+   #12 = Class              #166          // java/lang/System
+   #13 = Class              #167          // java/lang/Throwable
+   #14 = Class              #168          // javax/microedition/lcdui/Font
+   #15 = Class              #169          // javax/microedition/lcdui/Graphics
+   #16 = Class              #170          // javax/microedition/rms/RecordStore
+   #17 = Class              #171          // javax/microedition/rms/RecordStoreException
+   #18 = Class              #172          // javax/microedition/rms/RecordStoreNotOpenException
+   #19 = Fieldref           #4.#67        // a/a/c.a:[I
+   #20 = Fieldref           #4.#73        // a/a/c.b:I
+   #21 = Fieldref           #4.#75        // a/a/c.c:I
+   #22 = Fieldref           #4.#80        // a/a/c.d:I
+   #23 = Fieldref           #4.#83        // a/a/c.e:I
+   #24 = Fieldref           #4.#85        // a/a/c.f:I
+   #25 = Methodref          #4.#63        // a/a/c."<init>":()V
+   #26 = Methodref          #4.#66        // a/a/c.a:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Ljavax/microedition/rms/RecordStore;
+   #27 = Methodref          #5.#65        // e/a/a/a/a/a.a:()I
+   #28 = Methodref          #5.#72        // e/a/a/a/a/a.b:()Ljava/lang/String;
+   #29 = Methodref          #5.#74        // e/a/a/a/a/a.c:()Ljava/lang/String;
+   #30 = Methodref          #5.#79        // e/a/a/a/a/a.d:()I
+   #31 = Methodref          #5.#82        // e/a/a/a/a/a.e:()Ljava/lang/String;
+   #32 = Methodref          #5.#84        // e/a/a/a/a/a.f:()Ljava/lang/String;
+   #33 = Methodref          #5.#86        // e/a/a/a/a/a.g:()Ljava/lang/String;
+   #34 = Methodref          #5.#89        // e/a/a/a/a/a.h:()Z
+   #35 = Methodref          #5.#90        // e/a/a/a/a/a.i:()I
+   #36 = Methodref          #5.#91        // e/a/a/a/a/a.j:()I
+   #37 = Methodref          #5.#92        // e/a/a/a/a/a.k:()J
+   #38 = Methodref          #6.#63        // java/io/ByteArrayOutputStream."<init>":()V
+   #39 = Methodref          #6.#98        // java/io/ByteArrayOutputStream.toByteArray:()[B
+   #40 = Methodref          #7.#64        // java/io/DataOutputStream."<init>":(Ljava/io/OutputStream;)V
+   #41 = Methodref          #7.#100       // java/io/DataOutputStream.writeBoolean:(Z)V
+   #42 = Methodref          #7.#101       // java/io/DataOutputStream.writeInt:(I)V
+   #43 = Methodref          #7.#102       // java/io/DataOutputStream.writeLong:(J)V
+   #44 = Methodref          #7.#103       // java/io/DataOutputStream.writeUTF:(Ljava/lang/String;)V
+   #45 = Methodref          #9.#63        // java/lang/Object."<init>":()V
+   #46 = Methodref          #10.#76       // java/lang/String.charAt:(I)C
+   #47 = Methodref          #10.#93       // java/lang/String.length:()I
+   #48 = Methodref          #10.#97       // java/lang/String.substring:(II)Ljava/lang/String;
+   #49 = Methodref          #11.#63       // java/lang/StringBuffer."<init>":()V
+   #50 = Methodref          #11.#69       // java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+   #51 = Methodref          #11.#70       // java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+   #52 = Methodref          #11.#99       // java/lang/StringBuffer.toString:()Ljava/lang/String;
+   #53 = Methodref          #12.#71       // java/lang/System.arraycopy:(Ljava/lang/Object;ILjava/lang/Object;II)V
+   #54 = Methodref          #13.#95       // java/lang/Throwable.printStackTrace:()V
+   #55 = Methodref          #14.#77       // javax/microedition/lcdui/Font.charWidth:(C)I
+   #56 = Methodref          #14.#87       // javax/microedition/lcdui/Font.getHeight:()I
+   #57 = Methodref          #15.#81       // javax/microedition/lcdui/Graphics.drawString:(Ljava/lang/String;III)V
+   #58 = Methodref          #16.#68       // javax/microedition/rms/RecordStore.addRecord:([BII)I
+   #59 = Methodref          #16.#78       // javax/microedition/rms/RecordStore.closeRecordStore:()V
+   #60 = Methodref          #16.#88       // javax/microedition/rms/RecordStore.getNumRecords:()I
+   #61 = Methodref          #16.#94       // javax/microedition/rms/RecordStore.openRecordStore:(Ljava/lang/String;ZIZ)Ljavax/microedition/rms/RecordStore;
+   #62 = Methodref          #16.#96       // javax/microedition/rms/RecordStore.setRecord:(I[BII)V
+   #63 = NameAndType        #132:#108     // "<init>":()V
+   #64 = NameAndType        #132:#119     // "<init>":(Ljava/io/OutputStream;)V
+   #65 = NameAndType        #138:#104     // a:()I
+   #66 = NameAndType        #138:#124     // a:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Ljavax/microedition/rms/RecordStore;
+   #67 = NameAndType        #138:#137     // a:[I
+   #68 = NameAndType        #140:#129     // addRecord:([BII)I
+   #69 = NameAndType        #141:#113     // append:(I)Ljava/lang/StringBuffer;
+   #70 = NameAndType        #141:#121     // append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+   #71 = NameAndType        #142:#120     // arraycopy:(Ljava/lang/Object;ILjava/lang/Object;II)V
+   #72 = NameAndType        #143:#107     // b:()Ljava/lang/String;
+   #73 = NameAndType        #143:#134     // b:I
+   #74 = NameAndType        #144:#107     // c:()Ljava/lang/String;
+   #75 = NameAndType        #144:#134     // c:I
+   #76 = NameAndType        #145:#112     // charAt:(I)C
+   #77 = NameAndType        #146:#111     // charWidth:(C)I
+   #78 = NameAndType        #147:#108     // closeRecordStore:()V
+   #79 = NameAndType        #148:#104     // d:()I
+   #80 = NameAndType        #148:#134     // d:I
+   #81 = NameAndType        #150:#123     // drawString:(Ljava/lang/String;III)V
+   #82 = NameAndType        #151:#107     // e:()Ljava/lang/String;
+   #83 = NameAndType        #151:#134     // e:I
+   #84 = NameAndType        #153:#107     // f:()Ljava/lang/String;
+   #85 = NameAndType        #153:#134     // f:I
+   #86 = NameAndType        #154:#107     // g:()Ljava/lang/String;
+   #87 = NameAndType        #155:#104     // getHeight:()I
+   #88 = NameAndType        #156:#104     // getNumRecords:()I
+   #89 = NameAndType        #157:#109     // h:()Z
+   #90 = NameAndType        #158:#104     // i:()I
+   #91 = NameAndType        #159:#104     // j:()I
+   #92 = NameAndType        #173:#105     // k:()J
+   #93 = NameAndType        #174:#104     // length:()I
+   #94 = NameAndType        #175:#126     // openRecordStore:(Ljava/lang/String;ZIZ)Ljavax/microedition/rms/RecordStore;
+   #95 = NameAndType        #176:#108     // printStackTrace:()V
+   #96 = NameAndType        #177:#116     // setRecord:(I[BII)V
+   #97 = NameAndType        #178:#115     // substring:(II)Ljava/lang/String;
+   #98 = NameAndType        #179:#110     // toByteArray:()[B
+   #99 = NameAndType        #180:#107     // toString:()Ljava/lang/String;
+  #100 = NameAndType        #181:#128     // writeBoolean:(Z)V
+  #101 = NameAndType        #182:#114     // writeInt:(I)V
+  #102 = NameAndType        #183:#117     // writeLong:(J)V
+  #103 = NameAndType        #184:#122     // writeUTF:(Ljava/lang/String;)V
+  #104 = Utf8               ()I
+  #105 = Utf8               ()J
+  #106 = Utf8               ()La/a/c;
+  #107 = Utf8               ()Ljava/lang/String;
+  #108 = Utf8               ()V
+  #109 = Utf8               ()Z
+  #110 = Utf8               ()[B
+  #111 = Utf8               (C)I
+  #112 = Utf8               (I)C
+  #113 = Utf8               (I)Ljava/lang/StringBuffer;
+  #114 = Utf8               (I)V
+  #115 = Utf8               (II)Ljava/lang/String;
+  #116 = Utf8               (I[BII)V
+  #117 = Utf8               (J)V
+  #118 = Utf8               (Le/a/a/a/a/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+  #119 = Utf8               (Ljava/io/OutputStream;)V
+  #120 = Utf8               (Ljava/lang/Object;ILjava/lang/Object;II)V
+  #121 = Utf8               (Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #122 = Utf8               (Ljava/lang/String;)V
+  #123 = Utf8               (Ljava/lang/String;III)V
+  #124 = Utf8               (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Ljavax/microedition/rms/RecordStore;
+  #125 = Utf8               (Ljava/lang/String;Ljavax/microedition/lcdui/Font;)I
+  #126 = Utf8               (Ljava/lang/String;ZIZ)Ljavax/microedition/rms/RecordStore;
+  #127 = Utf8               (Ljavax/microedition/lcdui/Graphics;Ljava/lang/String;Ljavax/microedition/lcdui/Font;IIIIII)[I
+  #128 = Utf8               (Z)V
+  #129 = Utf8               ([BII)I
+  #130 = Utf8               ([III)V
+  #131 = Utf8               00
+  #132 = Utf8               <init>
+  #133 = Utf8               Code
+  #134 = Utf8               I
+  #135 = Utf8               StackMap
+  #136 = Utf8               [B
+  #137 = Utf8               [I
+  #138 = Utf8               a
+  #139 = Utf8               a/a/c
+  #140 = Utf8               addRecord
+  #141 = Utf8               append
+  #142 = Utf8               arraycopy
+  #143 = Utf8               b
+  #144 = Utf8               c
+  #145 = Utf8               charAt
+  #146 = Utf8               charWidth
+  #147 = Utf8               closeRecordStore
+  #148 = Utf8               d
+  #149 = Utf8               dcn
+  #150 = Utf8               drawString
+  #151 = Utf8               e
+  #152 = Utf8               e/a/a/a/a/a
+  #153 = Utf8               f
+  #154 = Utf8               g
+  #155 = Utf8               getHeight
+  #156 = Utf8               getNumRecords
+  #157 = Utf8               h
+  #158 = Utf8               i
+  #159 = Utf8               j
+  #160 = Utf8               java/io/ByteArrayOutputStream
+  #161 = Utf8               java/io/DataOutputStream
+  #162 = Utf8               java/lang/Exception
+  #163 = Utf8               java/lang/Object
+  #164 = Utf8               java/lang/String
+  #165 = Utf8               java/lang/StringBuffer
+  #166 = Utf8               java/lang/System
+  #167 = Utf8               java/lang/Throwable
+  #168 = Utf8               javax/microedition/lcdui/Font
+  #169 = Utf8               javax/microedition/lcdui/Graphics
+  #170 = Utf8               javax/microedition/rms/RecordStore
+  #171 = Utf8               javax/microedition/rms/RecordStoreException
+  #172 = Utf8               javax/microedition/rms/RecordStoreNotOpenException
+  #173 = Utf8               k
+  #174 = Utf8               length
+  #175 = Utf8               openRecordStore
+  #176 = Utf8               printStackTrace
+  #177 = Utf8               setRecord
+  #178 = Utf8               substring
+  #179 = Utf8               toByteArray
+  #180 = Utf8               toString
+  #181 = Utf8               writeBoolean
+  #182 = Utf8               writeInt
+  #183 = Utf8               writeLong
+  #184 = Utf8               writeUTF
+{
+  public int[] a;
+    descriptor: [I
+    flags: (0x0001) ACC_PUBLIC
+
+  public int b;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public int c;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public int d;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public int e;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public int f;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public a.a.c();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #45                 // Method java/lang/Object."<init>":()V
+         4: return
+
+  public final void a(int[], int, int);
+    descriptor: ([III)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=4, args_size=4
+         0: aload_0
+         1: aload_1
+         2: putfield      #19                 // Field a:[I
+         5: aload_0
+         6: iload_2
+         7: putfield      #20                 // Field b:I
+        10: aload_0
+        11: iload_3
+        12: putfield      #21                 // Field c:I
+        15: aload_0
+        16: aload_1
+        17: arraylength
+        18: putfield      #24                 // Field f:I
+        21: return
+
+  public final a.a.c a();
+    descriptor: ()La/a/c;
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=2, args_size=1
+         0: new           #4                  // class a/a/c
+         3: dup
+         4: invokespecial #25                 // Method "<init>":()V
+         7: dup
+         8: astore_1
+         9: aload_0
+        10: getfield      #19                 // Field a:[I
+        13: arraylength
+        14: newarray       int
+        16: putfield      #19                 // Field a:[I
+        19: aload_0
+        20: getfield      #19                 // Field a:[I
+        23: iconst_0
+        24: aload_1
+        25: getfield      #19                 // Field a:[I
+        28: iconst_0
+        29: aload_1
+        30: getfield      #19                 // Field a:[I
+        33: arraylength
+        34: invokestatic  #53                 // Method java/lang/System.arraycopy:(Ljava/lang/Object;ILjava/lang/Object;II)V
+        37: aload_1
+        38: aload_0
+        39: getfield      #20                 // Field b:I
+        42: putfield      #20                 // Field b:I
+        45: aload_1
+        46: aload_0
+        47: getfield      #21                 // Field c:I
+        50: putfield      #21                 // Field c:I
+        53: aload_1
+        54: aload_0
+        55: getfield      #19                 // Field a:[I
+        58: arraylength
+        59: putfield      #24                 // Field f:I
+        62: aload_1
+        63: aload_0
+        64: getfield      #22                 // Field d:I
+        67: putfield      #22                 // Field d:I
+        70: aload_1
+        71: aload_0
+        72: getfield      #23                 // Field e:I
+        75: putfield      #23                 // Field e:I
+        78: aload_1
+        79: areturn
+
+  public static void a(e.a.a.a.a.a, java.lang.String, java.lang.String, java.lang.String, java.lang.String, int);
+    descriptor: (Le/a/a/a/a/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=5, locals=6, args_size=6
+         0: aload_1
+         1: aload_2
+         2: aload_3
+         3: aload         4
+         5: iload         5
+         7: invokestatic  #26                 // Method a:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Ljavax/microedition/rms/RecordStore;
+        10: dup
+        11: astore_1
+        12: ifnull        212
+        15: new           #6                  // class java/io/ByteArrayOutputStream
+        18: dup
+        19: invokespecial #38                 // Method java/io/ByteArrayOutputStream."<init>":()V
+        22: astore_2
+        23: new           #7                  // class java/io/DataOutputStream
+        26: dup
+        27: aload_2
+        28: invokespecial #40                 // Method java/io/DataOutputStream."<init>":(Ljava/io/OutputStream;)V
+        31: dup
+        32: astore_3
+        33: aload_0
+        34: invokevirtual #35                 // Method e/a/a/a/a/a.i:()I
+        37: invokevirtual #42                 // Method java/io/DataOutputStream.writeInt:(I)V
+        40: aload_0
+        41: invokevirtual #35                 // Method e/a/a/a/a/a.i:()I
+        44: iload         5
+        46: if_icmpge     129
+        49: aload_3
+        50: aload_0
+        51: invokevirtual #30                 // Method e/a/a/a/a/a.d:()I
+        54: invokevirtual #42                 // Method java/io/DataOutputStream.writeInt:(I)V
+        57: aload_3
+        58: aload_0
+        59: invokevirtual #29                 // Method e/a/a/a/a/a.c:()Ljava/lang/String;
+        62: invokevirtual #44                 // Method java/io/DataOutputStream.writeUTF:(Ljava/lang/String;)V
+        65: aload_3
+        66: aload_0
+        67: invokevirtual #28                 // Method e/a/a/a/a/a.b:()Ljava/lang/String;
+        70: invokevirtual #44                 // Method java/io/DataOutputStream.writeUTF:(Ljava/lang/String;)V
+        73: aload_3
+        74: aload_0
+        75: invokevirtual #33                 // Method e/a/a/a/a/a.g:()Ljava/lang/String;
+        78: invokevirtual #44                 // Method java/io/DataOutputStream.writeUTF:(Ljava/lang/String;)V
+        81: aload_3
+        82: aload_0
+        83: invokevirtual #27                 // Method e/a/a/a/a/a.a:()I
+        86: invokevirtual #42                 // Method java/io/DataOutputStream.writeInt:(I)V
+        89: aload_3
+        90: aload_0
+        91: invokevirtual #32                 // Method e/a/a/a/a/a.f:()Ljava/lang/String;
+        94: invokevirtual #44                 // Method java/io/DataOutputStream.writeUTF:(Ljava/lang/String;)V
+        97: aload_3
+        98: aload_0
+        99: invokevirtual #31                 // Method e/a/a/a/a/a.e:()Ljava/lang/String;
+       102: invokevirtual #44                 // Method java/io/DataOutputStream.writeUTF:(Ljava/lang/String;)V
+       105: aload_3
+       106: aload_0
+       107: invokevirtual #34                 // Method e/a/a/a/a/a.h:()Z
+       110: invokevirtual #41                 // Method java/io/DataOutputStream.writeBoolean:(Z)V
+       113: aload_3
+       114: aload_0
+       115: invokevirtual #36                 // Method e/a/a/a/a/a.j:()I
+       118: invokevirtual #42                 // Method java/io/DataOutputStream.writeInt:(I)V
+       121: aload_3
+       122: aload_0
+       123: invokevirtual #37                 // Method e/a/a/a/a/a.k:()J
+       126: invokevirtual #43                 // Method java/io/DataOutputStream.writeLong:(J)V
+       129: aload_2
+       130: invokevirtual #39                 // Method java/io/ByteArrayOutputStream.toByteArray:()[B
+       133: astore_0
+       134: aload_1
+       135: invokevirtual #60                 // Method javax/microedition/rms/RecordStore.getNumRecords:()I
+       138: ifne          153
+       141: aload_1
+       142: aload_0
+       143: iconst_0
+       144: aload_0
+       145: arraylength
+       146: invokevirtual #58                 // Method javax/microedition/rms/RecordStore.addRecord:([BII)I
+       149: pop
+       150: goto          200
+       153: aload_1
+       154: iconst_1
+       155: aload_0
+       156: iconst_0
+       157: aload_0
+       158: arraylength
+       159: invokevirtual #62                 // Method javax/microedition/rms/RecordStore.setRecord:(I[BII)V
+       162: goto          200
+       165: invokevirtual #54                 // Method java/lang/Throwable.printStackTrace:()V
+       168: aload_1
+       169: invokevirtual #59                 // Method javax/microedition/rms/RecordStore.closeRecordStore:()V
+       172: return
+       173: invokevirtual #54                 // Method java/lang/Throwable.printStackTrace:()V
+       176: return
+       177: invokevirtual #54                 // Method java/lang/Throwable.printStackTrace:()V
+       180: return
+       181: astore_0
+       182: aload_1
+       183: invokevirtual #59                 // Method javax/microedition/rms/RecordStore.closeRecordStore:()V
+       186: goto          198
+       189: invokevirtual #54                 // Method java/lang/Throwable.printStackTrace:()V
+       192: goto          198
+       195: invokevirtual #54                 // Method java/lang/Throwable.printStackTrace:()V
+       198: aload_0
+       199: athrow
+       200: aload_1
+       201: invokevirtual #59                 // Method javax/microedition/rms/RecordStore.closeRecordStore:()V
+       204: return
+       205: invokevirtual #54                 // Method java/lang/Throwable.printStackTrace:()V
+       208: return
+       209: invokevirtual #54                 // Method java/lang/Throwable.printStackTrace:()V
+       212: return
+      Exception table:
+         from    to  target type
+            15   162   165   Class java/lang/Exception
+           168   172   173   Class javax/microedition/rms/RecordStoreNotOpenException
+           168   172   177   Class javax/microedition/rms/RecordStoreException
+            15   168   181   any
+           182   186   189   Class javax/microedition/rms/RecordStoreNotOpenException
+           182   186   195   Class javax/microedition/rms/RecordStoreException
+           200   204   205   Class javax/microedition/rms/RecordStoreNotOpenException
+           200   204   209   Class javax/microedition/rms/RecordStoreException
+        StackMap: length = 0x8A (unknown attribute)
+         00 0D 00 81 00 03 00 07 00 10 07 00 06 00 00 00
+         99 00 02 07 00 03 07 00 10 00 00 00 A5 00 02 00
+         07 00 10 00 01 07 00 08 00 AD 00 00 00 01 07 00
+         12 00 B1 00 00 00 01 07 00 11 00 B5 00 02 00 07
+         00 10 00 01 07 00 0D 00 BD 00 01 07 00 0D 00 01
+         07 00 12 00 C3 00 01 07 00 0D 00 01 07 00 11 00
+         C6 00 01 07 00 0D 00 00 00 C8 00 02 00 07 00 10
+         00 00 00 CD 00 00 00 01 07 00 12 00 D1 00 00 00
+         01 07 00 11 00 D4 00 00 00 00
+
+  public static int a(java.lang.String, javax.microedition.lcdui.Font);
+    descriptor: (Ljava/lang/String;Ljavax/microedition/lcdui/Font;)I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=5, args_size=2
+         0: iconst_0
+         1: istore_2
+         2: iconst_0
+         3: istore        4
+         5: goto          26
+         8: aload_0
+         9: iload         4
+        11: invokevirtual #46                 // Method java/lang/String.charAt:(I)C
+        14: istore_3
+        15: iload_2
+        16: aload_1
+        17: iload_3
+        18: invokevirtual #55                 // Method javax/microedition/lcdui/Font.charWidth:(C)I
+        21: iadd
+        22: istore_2
+        23: iinc          4, 1
+        26: iload         4
+        28: aload_0
+        29: invokevirtual #47                 // Method java/lang/String.length:()I
+        32: if_icmplt     8
+        35: iload_2
+        36: ireturn
+        StackMap: length = 0x20 (unknown attribute)
+         00 02 00 08 00 05 07 00 0A 07 00 0E 01 00 01 00
+         00 00 1A 00 05 07 00 0A 07 00 0E 01 00 01 00 00
+
+
+  public static int[] a(javax.microedition.lcdui.Graphics, java.lang.String, javax.microedition.lcdui.Font, int, int, int, int, int, int);
+    descriptor: (Ljavax/microedition/lcdui/Graphics;Ljava/lang/String;Ljavax/microedition/lcdui/Font;IIIIII)[I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=5, locals=15, args_size=9
+         0: iconst_0
+         1: istore        9
+         3: iconst_0
+         4: istore        10
+         6: aload_1
+         7: aload_2
+         8: iload_3
+         9: istore        11
+        11: astore        8
+        13: astore        6
+        15: iconst_0
+        16: istore        12
+        18: iconst_0
+        19: istore        14
+        21: goto          72
+        24: aload         6
+        26: iload         14
+        28: invokevirtual #46                 // Method java/lang/String.charAt:(I)C
+        31: dup
+        32: istore        13
+        34: bipush        10
+        36: if_icmpne     46
+        39: iload         14
+        41: iconst_1
+        42: iadd
+        43: goto          83
+        46: iload         12
+        48: aload         8
+        50: iload         13
+        52: invokevirtual #55                 // Method javax/microedition/lcdui/Font.charWidth:(C)I
+        55: iadd
+        56: dup
+        57: istore        12
+        59: iload         11
+        61: if_icmple     69
+        64: iload         14
+        66: goto          83
+        69: iinc          14, 1
+        72: iload         14
+        74: aload         6
+        76: invokevirtual #47                 // Method java/lang/String.length:()I
+        79: if_icmplt     24
+        82: iconst_0
+        83: dup
+        84: istore        8
+        86: ifne          101
+        89: aload_0
+        90: aload_1
+        91: iconst_5
+        92: iload         7
+        94: iconst_0
+        95: invokevirtual #57                 // Method javax/microedition/lcdui/Graphics.drawString:(Ljava/lang/String;III)V
+        98: goto          199
+       101: aload_1
+       102: iload         8
+       104: iconst_1
+       105: isub
+       106: invokevirtual #46                 // Method java/lang/String.charAt:(I)C
+       109: bipush        10
+       111: if_icmpne     128
+       114: aload_1
+       115: iconst_0
+       116: iload         8
+       118: iconst_1
+       119: isub
+       120: invokevirtual #48                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+       123: astore        6
+       125: goto          137
+       128: aload_1
+       129: iconst_0
+       130: iload         8
+       132: invokevirtual #48                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+       135: astore        6
+       137: iload         9
+       139: iload         5
+       141: if_icmplt     172
+       144: iload         7
+       146: iload         4
+       148: if_icmpge     172
+       151: aload_0
+       152: aload         6
+       154: iconst_5
+       155: iload         7
+       157: iconst_0
+       158: invokevirtual #57                 // Method javax/microedition/lcdui/Graphics.drawString:(Ljava/lang/String;III)V
+       161: iload         7
+       163: aload_2
+       164: invokevirtual #56                 // Method javax/microedition/lcdui/Font.getHeight:()I
+       167: iadd
+       168: iconst_5
+       169: iadd
+       170: istore        7
+       172: iload         7
+       174: iload         4
+       176: if_icmplt     182
+       179: iinc          10, 1
+       182: iinc          9, 1
+       185: aload_1
+       186: iload         8
+       188: aload_1
+       189: invokevirtual #47                 // Method java/lang/String.length:()I
+       192: invokevirtual #48                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+       195: astore_1
+       196: goto          6
+       199: iconst_2
+       200: newarray       int
+       202: dup
+       203: iconst_0
+       204: iload         7
+       206: iastore
+       207: dup
+       208: iconst_1
+       209: iload         10
+       211: iastore
+       212: areturn
+        StackMap: length = 0x133 (unknown attribute)
+         00 0C 00 06 00 0B 07 00 0F 07 00 0A 07 00 0E 01
+         01 01 00 01 00 01 01 00 00 00 18 00 0F 07 00 0F
+         07 00 0A 07 00 0E 01 01 01 07 00 0A 01 07 00 0E
+         01 01 01 01 00 01 00 00 00 2E 00 0F 07 00 0F 07
+         00 0A 07 00 0E 01 01 01 07 00 0A 01 07 00 0E 01
+         01 01 01 01 01 00 00 00 45 00 0F 07 00 0F 07 00
+         0A 07 00 0E 01 01 01 07 00 0A 01 07 00 0E 01 01
+         01 01 00 01 00 00 00 48 00 0F 07 00 0F 07 00 0A
+         07 00 0E 01 01 01 07 00 0A 01 07 00 0E 01 01 01
+         01 00 01 00 00 00 53 00 0B 07 00 0F 07 00 0A 07
+         00 0E 01 01 01 00 01 00 01 01 00 01 01 00 65 00
+         0B 07 00 0F 07 00 0A 07 00 0E 01 01 01 00 01 01
+         01 01 00 00 00 80 00 0B 07 00 0F 07 00 0A 07 00
+         0E 01 01 01 00 01 01 01 01 00 00 00 89 00 0B 07
+         00 0F 07 00 0A 07 00 0E 01 01 01 07 00 0A 01 01
+         01 01 00 00 00 AC 00 0B 07 00 0F 07 00 0A 07 00
+         0E 01 01 01 00 01 01 01 01 00 00 00 B6 00 0B 07
+         00 0F 07 00 0A 07 00 0E 01 01 01 00 01 01 01 01
+         00 00 00 C7 00 0B 00 00 00 00 00 00 00 01 00 00
+         01 00 00
+}

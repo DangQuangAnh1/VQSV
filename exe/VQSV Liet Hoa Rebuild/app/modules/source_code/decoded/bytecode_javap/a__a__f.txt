@@ -1,0 +1,3808 @@
+Classfile <original-s60-classes>/a/a/f.class
+  Last modified Feb 1, 2013; size 17552 bytes
+  SHA-256 checksum 773cfefa0b46e02ccb0272d7f9a821621a03c0368ad56a0dde9248c60f7536ba
+public final class a.a.f
+  minor version: 0
+  major version: 47
+  flags: (0x0031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER
+  this_class: #17                         // a/a/f
+  super_class: #27                        // java/lang/Object
+  interfaces: 0, fields: 69, methods: 30, attributes: 0
+Constant pool:
+    #1 = Integer            -2013265920
+    #2 = Integer            -16777216
+    #3 = Integer            9115396
+    #4 = Integer            16777215
+    #5 = String             #328          // /data/script/battleNpc.mid
+    #6 = String             #329          // /data/tex/
+    #7 = String             #330          // /data/ui/menu1.ui
+    #8 = String             #331          // /data/ui/npcEnemy.ui
+    #9 = Class              #369          // "[I"
+   #10 = Class              #370          // "[Ljava/lang/String;"
+   #11 = Class              #372          // "[S"
+   #12 = Class              #373          // "[[I"
+   #13 = Class              #377          // a/a
+   #14 = Class              #378          // a/a/b
+   #15 = Class              #379          // a/a/c
+   #16 = Class              #380          // a/a/d
+   #17 = Class              #381          // a/a/f
+   #18 = Class              #382          // a/a/h
+   #19 = Class              #383          // a/b/b
+   #20 = Class              #384          // a/b/c
+   #21 = Class              #385          // a/e
+   #22 = Class              #406          // c/j
+   #23 = Class              #415          // game/a
+   #24 = Class              #416          // game/e
+   #25 = Class              #417          // game/k
+   #26 = Class              #418          // game/l
+   #27 = Class              #424          // java/lang/Object
+   #28 = Class              #425          // java/lang/String
+   #29 = Class              #426          // javax/microedition/lcdui/Graphics
+   #30 = Class              #427          // javax/microedition/lcdui/Image
+   #31 = Fieldref           #15.#212      // a/a/c.a:[I
+   #32 = Fieldref           #15.#238      // a/a/c.b:I
+   #33 = Fieldref           #15.#242      // a/a/c.c:I
+   #34 = Fieldref           #17.#165      // a/a/f.A:[[S
+   #35 = Fieldref           #17.#168      // a/a/f.B:[[S
+   #36 = Fieldref           #17.#169      // a/a/f.C:I
+   #37 = Fieldref           #17.#170      // a/a/f.D:I
+   #38 = Fieldref           #17.#171      // a/a/f.E:I
+   #39 = Fieldref           #17.#172      // a/a/f.F:I
+   #40 = Fieldref           #17.#173      // a/a/f.G:I
+   #41 = Fieldref           #17.#174      // a/a/f.H:I
+   #42 = Fieldref           #17.#175      // a/a/f.I:I
+   #43 = Fieldref           #17.#176      // a/a/f.J:I
+   #44 = Fieldref           #17.#177      // a/a/f.K:I
+   #45 = Fieldref           #17.#178      // a/a/f.L:I
+   #46 = Fieldref           #17.#179      // a/a/f.M:I
+   #47 = Fieldref           #17.#180      // a/a/f.N:Ljavax/microedition/lcdui/Image;
+   #48 = Fieldref           #17.#181      // a/a/f.O:La/a/c;
+   #49 = Fieldref           #17.#182      // a/a/f.P:I
+   #50 = Fieldref           #17.#183      // a/a/f.Q:I
+   #51 = Fieldref           #17.#184      // a/a/f.R:I
+   #52 = Fieldref           #17.#185      // a/a/f.S:I
+   #53 = Fieldref           #17.#186      // a/a/f.T:I
+   #54 = Fieldref           #17.#187      // a/a/f.U:I
+   #55 = Fieldref           #17.#188      // a/a/f.V:[I
+   #56 = Fieldref           #17.#189      // a/a/f.W:I
+   #57 = Fieldref           #17.#190      // a/a/f.X:[I
+   #58 = Fieldref           #17.#191      // a/a/f.Y:La/a/b;
+   #59 = Fieldref           #17.#192      // a/a/f.Z:I
+   #60 = Fieldref           #17.#211      // a/a/f.a:I
+   #61 = Fieldref           #17.#213      // a/a/f.aa:I
+   #62 = Fieldref           #17.#214      // a/a/f.ab:I
+   #63 = Fieldref           #17.#215      // a/a/f.ac:I
+   #64 = Fieldref           #17.#216      // a/a/f.ad:I
+   #65 = Fieldref           #17.#217      // a/a/f.ae:I
+   #66 = Fieldref           #17.#218      // a/a/f.af:I
+   #67 = Fieldref           #17.#219      // a/a/f.ag:I
+   #68 = Fieldref           #17.#220      // a/a/f.ah:[[I
+   #69 = Fieldref           #17.#221      // a/a/f.ai:B
+   #70 = Fieldref           #17.#222      // a/a/f.aj:[Ljavax/microedition/lcdui/Image;
+   #71 = Fieldref           #17.#223      // a/a/f.ak:Ljavax/microedition/lcdui/Image;
+   #72 = Fieldref           #17.#224      // a/a/f.al:[[I
+   #73 = Fieldref           #17.#225      // a/a/f.am:I
+   #74 = Fieldref           #17.#226      // a/a/f.an:I
+   #75 = Fieldref           #17.#227      // a/a/f.ao:B
+   #76 = Fieldref           #17.#228      // a/a/f.ap:Z
+   #77 = Fieldref           #17.#229      // a/a/f.aq:Z
+   #78 = Fieldref           #17.#238      // a/a/f.b:I
+   #79 = Fieldref           #17.#242      // a/a/f.c:I
+   #80 = Fieldref           #17.#248      // a/a/f.d:Z
+   #81 = Fieldref           #17.#253      // a/a/f.e:Z
+   #82 = Fieldref           #17.#256      // a/a/f.f:I
+   #83 = Fieldref           #17.#260      // a/a/f.g:I
+   #84 = Fieldref           #17.#264      // a/a/f.h:B
+   #85 = Fieldref           #17.#266      // a/a/f.i:La/a/f;
+   #86 = Fieldref           #17.#268      // a/a/f.j:I
+   #87 = Fieldref           #17.#270      // a/a/f.k:I
+   #88 = Fieldref           #17.#271      // a/a/f.l:I
+   #89 = Fieldref           #17.#273      // a/a/f.m:I
+   #90 = Fieldref           #17.#275      // a/a/f.n:I
+   #91 = Fieldref           #17.#276      // a/a/f.o:[I
+   #92 = Fieldref           #17.#278      // a/a/f.p:[I
+   #93 = Fieldref           #17.#279      // a/a/f.q:[I
+   #94 = Fieldref           #17.#280      // a/a/f.r:I
+   #95 = Fieldref           #17.#281      // a/a/f.s:I
+   #96 = Fieldref           #17.#283      // a/a/f.t:I
+   #97 = Fieldref           #17.#284      // a/a/f.u:[[I
+   #98 = Fieldref           #17.#286      // a/a/f.v:[I
+   #99 = Fieldref           #17.#287      // a/a/f.w:I
+  #100 = Fieldref           #17.#288      // a/a/f.x:I
+  #101 = Fieldref           #17.#289      // a/a/f.y:Lc/j;
+  #102 = Fieldref           #17.#290      // a/a/f.z:Lgame/k;
+  #103 = Fieldref           #19.#210      // a/b/b.a:B
+  #104 = Fieldref           #20.#243      // a/b/c.c:[[[S
+  #105 = Fieldref           #23.#274      // game/a.m:Ljavax/microedition/lcdui/Image;
+  #106 = Fieldref           #24.#269      // game/e.k:B
+  #107 = Fieldref           #26.#272      // game/l.l:La/a/h;
+  #108 = Methodref          #13.#259      // a/a.g:()S
+  #109 = Methodref          #13.#263      // a/a.h:()S
+  #110 = Methodref          #13.#265      // a/a.i:()S
+  #111 = Methodref          #13.#267      // a/a.j:()S
+  #112 = Methodref          #14.#164      // a/a/b."<init>":()V
+  #113 = Methodref          #14.#196      // a/a/b.a:()V
+  #114 = Methodref          #14.#205      // a/a/b.a:(Ljavax/microedition/lcdui/Graphics;II)V
+  #115 = Methodref          #14.#209      // a/a/b.a:([S)V
+  #116 = Methodref          #14.#244      // a/a/b.d:()Z
+  #117 = Methodref          #14.#247      // a/a/b.d:(Z)V
+  #118 = Methodref          #15.#164      // a/a/c."<init>":()V
+  #119 = Methodref          #16.#206      // a/a/d.a:(Ljavax/microedition/lcdui/Image;)Ljavax/microedition/lcdui/Image;
+  #120 = Methodref          #16.#207      // a/a/d.a:(Ljavax/microedition/lcdui/Image;La/a/c;)La/a/c;
+  #121 = Methodref          #16.#235      // a/a/d.b:(La/a/c;I)La/a/c;
+  #122 = Methodref          #17.#164      // a/a/f."<init>":()V
+  #123 = Methodref          #17.#198      // a/a/f.a:(I)V
+  #124 = Methodref          #17.#208      // a/a/f.a:([I[IIIB)[I
+  #125 = Methodref          #17.#232      // a/a/f.b:(I)V
+  #126 = Methodref          #17.#234      // a/a/f.b:(II)V
+  #127 = Methodref          #17.#240      // a/a/f.c:(I)V
+  #128 = Methodref          #17.#246      // a/a/f.d:(Ljavax/microedition/lcdui/Graphics;)Z
+  #129 = Methodref          #17.#252      // a/a/f.e:(Ljavax/microedition/lcdui/Graphics;)Z
+  #130 = Methodref          #17.#254      // a/a/f.f:()V
+  #131 = Methodref          #17.#255      // a/a/f.f:(Ljavax/microedition/lcdui/Graphics;)Z
+  #132 = Methodref          #18.#204      // a/a/h.a:(Ljavax/microedition/lcdui/Graphics;)V
+  #133 = Methodref          #19.#193      // a/b/b.a:()La/b/b;
+  #134 = Methodref          #19.#245      // a/b/b.d:(I)V
+  #135 = Methodref          #19.#251      // a/b/b.e:(I)V
+  #136 = Methodref          #21.#197      // a/e.a:(I)I
+  #137 = Methodref          #21.#199      // a/e.a:(II)I
+  #138 = Methodref          #21.#201      // a/e.a:(Ljava/io/InputStream;)[[S
+  #139 = Methodref          #21.#202      // a/e.a:(Ljava/lang/String;)Ljava/io/InputStream;
+  #140 = Methodref          #21.#231      // a/e.b:(I)I
+  #141 = Methodref          #21.#233      // a/e.b:(II)I
+  #142 = Methodref          #21.#236      // a/e.b:(Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+  #143 = Methodref          #22.#194      // c/j.a:()Lc/j;
+  #144 = Methodref          #22.#203      // c/j.a:(Ljava/lang/String;)V
+  #145 = Methodref          #22.#204      // c/j.a:(Ljavax/microedition/lcdui/Graphics;)V
+  #146 = Methodref          #22.#239      // c/j.c:()V
+  #147 = Methodref          #23.#166      // game/a.B:()Lgame/a;
+  #148 = Methodref          #23.#277      // game/a.p:(I)I
+  #149 = Methodref          #25.#195      // game/k.a:()Lgame/k;
+  #150 = Methodref          #25.#200      // game/k.a:(II)V
+  #151 = Methodref          #25.#230      // game/k.aw:()V
+  #152 = Methodref          #25.#241      // game/k.c:(II)V
+  #153 = Methodref          #25.#285      // game/k.v:()V
+  #154 = Methodref          #26.#167      // game/l.B:()Lgame/l;
+  #155 = Methodref          #26.#237      // game/l.b:(Ljavax/microedition/lcdui/Graphics;)V
+  #156 = Methodref          #27.#164      // java/lang/Object."<init>":()V
+  #157 = Methodref          #29.#249      // javax/microedition/lcdui/Graphics.drawImage:(Ljavax/microedition/lcdui/Image;III)V
+  #158 = Methodref          #29.#250      // javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+  #159 = Methodref          #29.#257      // javax/microedition/lcdui/Graphics.fillArc:(IIIIII)V
+  #160 = Methodref          #29.#258      // javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+  #161 = Methodref          #29.#282      // javax/microedition/lcdui/Graphics.setColor:(I)V
+  #162 = Methodref          #30.#261      // javax/microedition/lcdui/Image.getHeight:()I
+  #163 = Methodref          #30.#262      // javax/microedition/lcdui/Image.getWidth:()I
+  #164 = NameAndType        #333:#299     // "<init>":()V
+  #165 = NameAndType        #334:#374     // A:[[S
+  #166 = NameAndType        #335:#295     // B:()Lgame/a;
+  #167 = NameAndType        #335:#297     // B:()Lgame/l;
+  #168 = NameAndType        #335:#374     // B:[[S
+  #169 = NameAndType        #336:#343     // C:I
+  #170 = NameAndType        #338:#343     // D:I
+  #171 = NameAndType        #339:#343     // E:I
+  #172 = NameAndType        #340:#343     // F:I
+  #173 = NameAndType        #341:#343     // G:I
+  #174 = NameAndType        #342:#343     // H:I
+  #175 = NameAndType        #343:#343     // I:I
+  #176 = NameAndType        #344:#343     // J:I
+  #177 = NameAndType        #345:#343     // K:I
+  #178 = NameAndType        #346:#343     // L:I
+  #179 = NameAndType        #354:#343     // M:I
+  #180 = NameAndType        #355:#353     // N:Ljavax/microedition/lcdui/Image;
+  #181 = NameAndType        #356:#348     // O:La/a/c;
+  #182 = NameAndType        #357:#343     // P:I
+  #183 = NameAndType        #358:#343     // Q:I
+  #184 = NameAndType        #359:#343     // R:I
+  #185 = NameAndType        #360:#343     // S:I
+  #186 = NameAndType        #362:#343     // T:I
+  #187 = NameAndType        #363:#343     // U:I
+  #188 = NameAndType        #364:#369     // V:[I
+  #189 = NameAndType        #365:#343     // W:I
+  #190 = NameAndType        #366:#369     // X:[I
+  #191 = NameAndType        #367:#347     // Y:La/a/b;
+  #192 = NameAndType        #368:#343     // Z:I
+  #193 = NameAndType        #376:#293     // a:()La/b/b;
+  #194 = NameAndType        #376:#294     // a:()Lc/j;
+  #195 = NameAndType        #376:#296     // a:()Lgame/k;
+  #196 = NameAndType        #376:#299     // a:()V
+  #197 = NameAndType        #376:#303     // a:(I)I
+  #198 = NameAndType        #376:#304     // a:(I)V
+  #199 = NameAndType        #376:#305     // a:(II)I
+  #200 = NameAndType        #376:#306     // a:(II)V
+  #201 = NameAndType        #376:#313     // a:(Ljava/io/InputStream;)[[S
+  #202 = NameAndType        #376:#314     // a:(Ljava/lang/String;)Ljava/io/InputStream;
+  #203 = NameAndType        #376:#315     // a:(Ljava/lang/String;)V
+  #204 = NameAndType        #376:#318     // a:(Ljavax/microedition/lcdui/Graphics;)V
+  #205 = NameAndType        #376:#320     // a:(Ljavax/microedition/lcdui/Graphics;II)V
+  #206 = NameAndType        #376:#321     // a:(Ljavax/microedition/lcdui/Image;)Ljavax/microedition/lcdui/Image;
+  #207 = NameAndType        #376:#323     // a:(Ljavax/microedition/lcdui/Image;La/a/c;)La/a/c;
+  #208 = NameAndType        #376:#326     // a:([I[IIIB)[I
+  #209 = NameAndType        #376:#327     // a:([S)V
+  #210 = NameAndType        #376:#335     // a:B
+  #211 = NameAndType        #376:#343     // a:I
+  #212 = NameAndType        #376:#369     // a:[I
+  #213 = NameAndType        #386:#343     // aa:I
+  #214 = NameAndType        #387:#343     // ab:I
+  #215 = NameAndType        #388:#343     // ac:I
+  #216 = NameAndType        #389:#343     // ad:I
+  #217 = NameAndType        #390:#343     // ae:I
+  #218 = NameAndType        #391:#343     // af:I
+  #219 = NameAndType        #392:#343     // ag:I
+  #220 = NameAndType        #393:#373     // ah:[[I
+  #221 = NameAndType        #394:#335     // ai:B
+  #222 = NameAndType        #395:#371     // aj:[Ljavax/microedition/lcdui/Image;
+  #223 = NameAndType        #396:#353     // ak:Ljavax/microedition/lcdui/Image;
+  #224 = NameAndType        #397:#373     // al:[[I
+  #225 = NameAndType        #398:#343     // am:I
+  #226 = NameAndType        #399:#343     // an:I
+  #227 = NameAndType        #400:#335     // ao:B
+  #228 = NameAndType        #401:#368     // ap:Z
+  #229 = NameAndType        #402:#368     // aq:Z
+  #230 = NameAndType        #403:#299     // aw:()V
+  #231 = NameAndType        #404:#303     // b:(I)I
+  #232 = NameAndType        #404:#304     // b:(I)V
+  #233 = NameAndType        #404:#305     // b:(II)I
+  #234 = NameAndType        #404:#306     // b:(II)V
+  #235 = NameAndType        #404:#312     // b:(La/a/c;I)La/a/c;
+  #236 = NameAndType        #404:#317     // b:(Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+  #237 = NameAndType        #404:#318     // b:(Ljavax/microedition/lcdui/Graphics;)V
+  #238 = NameAndType        #404:#343     // b:I
+  #239 = NameAndType        #405:#299     // c:()V
+  #240 = NameAndType        #405:#304     // c:(I)V
+  #241 = NameAndType        #405:#306     // c:(II)V
+  #242 = NameAndType        #405:#343     // c:I
+  #243 = NameAndType        #405:#375     // c:[[[S
+  #244 = NameAndType        #407:#300     // d:()Z
+  #245 = NameAndType        #407:#304     // d:(I)V
+  #246 = NameAndType        #407:#319     // d:(Ljavax/microedition/lcdui/Graphics;)Z
+  #247 = NameAndType        #407:#324     // d:(Z)V
+  #248 = NameAndType        #407:#368     // d:Z
+  #249 = NameAndType        #408:#322     // drawImage:(Ljavax/microedition/lcdui/Image;III)V
+  #250 = NameAndType        #409:#325     // drawRGB:([IIIIIIIZ)V
+  #251 = NameAndType        #410:#304     // e:(I)V
+  #252 = NameAndType        #410:#319     // e:(Ljavax/microedition/lcdui/Graphics;)Z
+  #253 = NameAndType        #410:#368     // e:Z
+  #254 = NameAndType        #411:#299     // f:()V
+  #255 = NameAndType        #411:#319     // f:(Ljavax/microedition/lcdui/Graphics;)Z
+  #256 = NameAndType        #411:#343     // f:I
+  #257 = NameAndType        #412:#311     // fillArc:(IIIIII)V
+  #258 = NameAndType        #413:#309     // fillRect:(IIII)V
+  #259 = NameAndType        #414:#298     // g:()S
+  #260 = NameAndType        #414:#343     // g:I
+  #261 = NameAndType        #419:#291     // getHeight:()I
+  #262 = NameAndType        #420:#291     // getWidth:()I
+  #263 = NameAndType        #421:#298     // h:()S
+  #264 = NameAndType        #421:#335     // h:B
+  #265 = NameAndType        #422:#298     // i:()S
+  #266 = NameAndType        #422:#349     // i:La/a/f;
+  #267 = NameAndType        #423:#298     // j:()S
+  #268 = NameAndType        #423:#343     // j:I
+  #269 = NameAndType        #428:#335     // k:B
+  #270 = NameAndType        #428:#343     // k:I
+  #271 = NameAndType        #429:#343     // l:I
+  #272 = NameAndType        #429:#350     // l:La/a/h;
+  #273 = NameAndType        #430:#343     // m:I
+  #274 = NameAndType        #430:#353     // m:Ljavax/microedition/lcdui/Image;
+  #275 = NameAndType        #431:#343     // n:I
+  #276 = NameAndType        #432:#369     // o:[I
+  #277 = NameAndType        #433:#303     // p:(I)I
+  #278 = NameAndType        #433:#369     // p:[I
+  #279 = NameAndType        #434:#369     // q:[I
+  #280 = NameAndType        #435:#343     // r:I
+  #281 = NameAndType        #436:#343     // s:I
+  #282 = NameAndType        #437:#304     // setColor:(I)V
+  #283 = NameAndType        #438:#343     // t:I
+  #284 = NameAndType        #439:#373     // u:[[I
+  #285 = NameAndType        #440:#299     // v:()V
+  #286 = NameAndType        #440:#369     // v:[I
+  #287 = NameAndType        #441:#343     // w:I
+  #288 = NameAndType        #442:#343     // x:I
+  #289 = NameAndType        #443:#351     // y:Lc/j;
+  #290 = NameAndType        #444:#352     // z:Lgame/k;
+  #291 = Utf8               ()I
+  #292 = Utf8               ()La/a/f;
+  #293 = Utf8               ()La/b/b;
+  #294 = Utf8               ()Lc/j;
+  #295 = Utf8               ()Lgame/a;
+  #296 = Utf8               ()Lgame/k;
+  #297 = Utf8               ()Lgame/l;
+  #298 = Utf8               ()S
+  #299 = Utf8               ()V
+  #300 = Utf8               ()Z
+  #301 = Utf8               (B)V
+  #302 = Utf8               (BIIIIII)V
+  #303 = Utf8               (I)I
+  #304 = Utf8               (I)V
+  #305 = Utf8               (II)I
+  #306 = Utf8               (II)V
+  #307 = Utf8               (IIBBLjavax/microedition/lcdui/Image;[Ljava/lang/String;)V
+  #308 = Utf8               (III)V
+  #309 = Utf8               (IIII)V
+  #310 = Utf8               (IIIII)V
+  #311 = Utf8               (IIIIII)V
+  #312 = Utf8               (La/a/c;I)La/a/c;
+  #313 = Utf8               (Ljava/io/InputStream;)[[S
+  #314 = Utf8               (Ljava/lang/String;)Ljava/io/InputStream;
+  #315 = Utf8               (Ljava/lang/String;)V
+  #316 = Utf8               (Ljava/lang/String;III)V
+  #317 = Utf8               (Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+  #318 = Utf8               (Ljavax/microedition/lcdui/Graphics;)V
+  #319 = Utf8               (Ljavax/microedition/lcdui/Graphics;)Z
+  #320 = Utf8               (Ljavax/microedition/lcdui/Graphics;II)V
+  #321 = Utf8               (Ljavax/microedition/lcdui/Image;)Ljavax/microedition/lcdui/Image;
+  #322 = Utf8               (Ljavax/microedition/lcdui/Image;III)V
+  #323 = Utf8               (Ljavax/microedition/lcdui/Image;La/a/c;)La/a/c;
+  #324 = Utf8               (Z)V
+  #325 = Utf8               ([IIIIIIIZ)V
+  #326 = Utf8               ([I[IIIB)[I
+  #327 = Utf8               ([S)V
+  #328 = Utf8               /data/script/battleNpc.mid
+  #329 = Utf8               /data/tex/
+  #330 = Utf8               /data/ui/menu1.ui
+  #331 = Utf8               /data/ui/npcEnemy.ui
+  #332 = Utf8               <clinit>
+  #333 = Utf8               <init>
+  #334 = Utf8               A
+  #335 = Utf8               B
+  #336 = Utf8               C
+  #337 = Utf8               Code
+  #338 = Utf8               D
+  #339 = Utf8               E
+  #340 = Utf8               F
+  #341 = Utf8               G
+  #342 = Utf8               H
+  #343 = Utf8               I
+  #344 = Utf8               J
+  #345 = Utf8               K
+  #346 = Utf8               L
+  #347 = Utf8               La/a/b;
+  #348 = Utf8               La/a/c;
+  #349 = Utf8               La/a/f;
+  #350 = Utf8               La/a/h;
+  #351 = Utf8               Lc/j;
+  #352 = Utf8               Lgame/k;
+  #353 = Utf8               Ljavax/microedition/lcdui/Image;
+  #354 = Utf8               M
+  #355 = Utf8               N
+  #356 = Utf8               O
+  #357 = Utf8               P
+  #358 = Utf8               Q
+  #359 = Utf8               R
+  #360 = Utf8               S
+  #361 = Utf8               StackMap
+  #362 = Utf8               T
+  #363 = Utf8               U
+  #364 = Utf8               V
+  #365 = Utf8               W
+  #366 = Utf8               X
+  #367 = Utf8               Y
+  #368 = Utf8               Z
+  #369 = Utf8               [I
+  #370 = Utf8               [Ljava/lang/String;
+  #371 = Utf8               [Ljavax/microedition/lcdui/Image;
+  #372 = Utf8               [S
+  #373 = Utf8               [[I
+  #374 = Utf8               [[S
+  #375 = Utf8               [[[S
+  #376 = Utf8               a
+  #377 = Utf8               a/a
+  #378 = Utf8               a/a/b
+  #379 = Utf8               a/a/c
+  #380 = Utf8               a/a/d
+  #381 = Utf8               a/a/f
+  #382 = Utf8               a/a/h
+  #383 = Utf8               a/b/b
+  #384 = Utf8               a/b/c
+  #385 = Utf8               a/e
+  #386 = Utf8               aa
+  #387 = Utf8               ab
+  #388 = Utf8               ac
+  #389 = Utf8               ad
+  #390 = Utf8               ae
+  #391 = Utf8               af
+  #392 = Utf8               ag
+  #393 = Utf8               ah
+  #394 = Utf8               ai
+  #395 = Utf8               aj
+  #396 = Utf8               ak
+  #397 = Utf8               al
+  #398 = Utf8               am
+  #399 = Utf8               an
+  #400 = Utf8               ao
+  #401 = Utf8               ap
+  #402 = Utf8               aq
+  #403 = Utf8               aw
+  #404 = Utf8               b
+  #405 = Utf8               c
+  #406 = Utf8               c/j
+  #407 = Utf8               d
+  #408 = Utf8               drawImage
+  #409 = Utf8               drawRGB
+  #410 = Utf8               e
+  #411 = Utf8               f
+  #412 = Utf8               fillArc
+  #413 = Utf8               fillRect
+  #414 = Utf8               g
+  #415 = Utf8               game/a
+  #416 = Utf8               game/e
+  #417 = Utf8               game/k
+  #418 = Utf8               game/l
+  #419 = Utf8               getHeight
+  #420 = Utf8               getWidth
+  #421 = Utf8               h
+  #422 = Utf8               i
+  #423 = Utf8               j
+  #424 = Utf8               java/lang/Object
+  #425 = Utf8               java/lang/String
+  #426 = Utf8               javax/microedition/lcdui/Graphics
+  #427 = Utf8               javax/microedition/lcdui/Image
+  #428 = Utf8               k
+  #429 = Utf8               l
+  #430 = Utf8               m
+  #431 = Utf8               n
+  #432 = Utf8               o
+  #433 = Utf8               p
+  #434 = Utf8               q
+  #435 = Utf8               r
+  #436 = Utf8               s
+  #437 = Utf8               setColor
+  #438 = Utf8               t
+  #439 = Utf8               u
+  #440 = Utf8               v
+  #441 = Utf8               w
+  #442 = Utf8               x
+  #443 = Utf8               y
+  #444 = Utf8               z
+{
+  public int a;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public int b;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public int c;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public boolean d;
+    descriptor: Z
+    flags: (0x0001) ACC_PUBLIC
+
+  public boolean e;
+    descriptor: Z
+    flags: (0x0001) ACC_PUBLIC
+
+  public int f;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public int g;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public byte h;
+    descriptor: B
+    flags: (0x0001) ACC_PUBLIC
+
+  public a.a.f();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=8, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #156                // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: iconst_m1
+         6: putfield      #60                 // Field a:I
+         9: aload_0
+        10: iconst_m1
+        11: putfield      #86                 // Field j:I
+        14: aload_0
+        15: iconst_m1
+        16: putfield      #78                 // Field b:I
+        19: aload_0
+        20: iconst_m1
+        21: putfield      #79                 // Field c:I
+        24: aload_0
+        25: iconst_0
+        26: putfield      #88                 // Field l:I
+        29: aload_0
+        30: bipush        20
+        32: putfield      #89                 // Field m:I
+        35: aload_0
+        36: iconst_5
+        37: putfield      #83                 // Field g:I
+        40: aload_0
+        41: ldc           #1                  // int -2013265920
+        43: putfield      #90                 // Field n:I
+        46: aload_0
+        47: aconst_null
+        48: putfield      #91                 // Field o:[I
+        51: aload_0
+        52: aconst_null
+        53: putfield      #92                 // Field p:[I
+        56: aload_0
+        57: aconst_null
+        58: putfield      #93                 // Field q:[I
+        61: aload_0
+        62: bipush        16
+        64: putfield      #94                 // Field r:I
+        67: aload_0
+        68: iconst_4
+        69: putfield      #95                 // Field s:I
+        72: aload_0
+        73: iconst_0
+        74: putfield      #96                 // Field t:I
+        77: aload_0
+        78: bipush        20
+        80: putfield      #99                 // Field w:I
+        83: aload_0
+        84: iconst_3
+        85: anewarray     #11                 // class "[S"
+        88: dup
+        89: iconst_0
+        90: bipush        12
+        92: newarray       short
+        94: dup
+        95: iconst_0
+        96: bipush        -20
+        98: sastore
+        99: dup
+       100: iconst_1
+       101: bipush        20
+       103: sastore
+       104: dup
+       105: iconst_2
+       106: bipush        20
+       108: sastore
+       109: dup
+       110: iconst_3
+       111: bipush        -20
+       113: sastore
+       114: dup
+       115: iconst_4
+       116: bipush        -15
+       118: sastore
+       119: dup
+       120: iconst_5
+       121: bipush        15
+       123: sastore
+       124: dup
+       125: bipush        6
+       127: bipush        -15
+       129: sastore
+       130: dup
+       131: bipush        7
+       133: bipush        15
+       135: sastore
+       136: dup
+       137: bipush        8
+       139: bipush        -5
+       141: sastore
+       142: dup
+       143: bipush        9
+       145: iconst_5
+       146: sastore
+       147: dup
+       148: bipush        10
+       150: bipush        -5
+       152: sastore
+       153: dup
+       154: bipush        11
+       156: iconst_5
+       157: sastore
+       158: aastore
+       159: dup
+       160: iconst_1
+       161: iconst_4
+       162: newarray       short
+       164: dup
+       165: iconst_0
+       166: bipush        -5
+       168: sastore
+       169: dup
+       170: iconst_1
+       171: iconst_5
+       172: sastore
+       173: dup
+       174: iconst_2
+       175: iconst_5
+       176: sastore
+       177: dup
+       178: iconst_3
+       179: bipush        -5
+       181: sastore
+       182: aastore
+       183: dup
+       184: iconst_2
+       185: iconst_3
+       186: newarray       short
+       188: dup
+       189: iconst_0
+       190: bipush        -5
+       192: sastore
+       193: dup
+       194: iconst_1
+       195: bipush        10
+       197: sastore
+       198: dup
+       199: iconst_2
+       200: bipush        -5
+       202: sastore
+       203: aastore
+       204: putfield      #35                 // Field B:[[S
+       207: aload_0
+       208: iconst_0
+       209: putfield      #36                 // Field C:I
+       212: aload_0
+       213: iconst_0
+       214: putfield      #37                 // Field D:I
+       217: aload_0
+       218: iconst_0
+       219: putfield      #38                 // Field E:I
+       222: aload_0
+       223: iconst_0
+       224: putfield      #39                 // Field F:I
+       227: aload_0
+       228: iconst_0
+       229: putfield      #40                 // Field G:I
+       232: aload_0
+       233: iconst_0
+       234: putfield      #41                 // Field H:I
+       237: aload_0
+       238: iconst_0
+       239: putfield      #45                 // Field L:I
+       242: aload_0
+       243: iconst_0
+       244: putfield      #46                 // Field M:I
+       247: aload_0
+       248: aconst_null
+       249: putfield      #47                 // Field N:Ljavax/microedition/lcdui/Image;
+       252: aload_0
+       253: aconst_null
+       254: putfield      #48                 // Field O:La/a/c;
+       257: aload_0
+       258: iconst_0
+       259: putfield      #51                 // Field R:I
+       262: aload_0
+       263: iconst_0
+       264: putfield      #52                 // Field S:I
+       267: aload_0
+       268: iconst_0
+       269: putfield      #53                 // Field T:I
+       272: aload_0
+       273: iconst_0
+       274: putfield      #54                 // Field U:I
+       277: aload_0
+       278: iconst_2
+       279: newarray       int
+       281: dup
+       282: iconst_0
+       283: ldc           #4                  // int 16777215
+       285: iastore
+       286: dup
+       287: iconst_1
+       288: ldc           #3                  // int 9115396
+       290: iastore
+       291: putfield      #55                 // Field V:[I
+       294: aload_0
+       295: iconst_0
+       296: putfield      #59                 // Field Z:I
+       299: aload_0
+       300: iconst_0
+       301: putfield      #61                 // Field aa:I
+       304: aload_0
+       305: iconst_m1
+       306: putfield      #84                 // Field h:B
+       309: aload_0
+       310: bipush        50
+       312: putfield      #69                 // Field ai:B
+       315: aload_0
+       316: aconst_null
+       317: putfield      #71                 // Field ak:Ljavax/microedition/lcdui/Image;
+       320: aload_0
+       321: iconst_0
+       322: putfield      #73                 // Field am:I
+       325: aload_0
+       326: iconst_0
+       327: putfield      #74                 // Field an:I
+       330: aload_0
+       331: iconst_0
+       332: putfield      #75                 // Field ao:B
+       335: aload_0
+       336: iconst_0
+       337: putfield      #76                 // Field ap:Z
+       340: aload_0
+       341: iconst_0
+       342: putfield      #77                 // Field aq:Z
+       345: return
+
+  public static a.a.f a();
+    descriptor: ()La/a/f;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=0, args_size=0
+         0: getstatic     #85                 // Field i:La/a/f;
+         3: ifnonnull     16
+         6: new           #17                 // class a/a/f
+         9: dup
+        10: invokespecial #122                // Method "<init>":()V
+        13: putstatic     #85                 // Field i:La/a/f;
+        16: invokestatic  #143                // Method c/j.a:()Lc/j;
+        19: putstatic     #101                // Field y:Lc/j;
+        22: invokestatic  #149                // Method game/k.a:()Lgame/k;
+        25: putstatic     #102                // Field z:Lgame/k;
+        28: getstatic     #85                 // Field i:La/a/f;
+        31: areturn
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 10 00 00 00 00
+
+  public static void b();
+    descriptor: ()V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=1, locals=0, args_size=0
+         0: aconst_null
+         1: putstatic     #34                 // Field A:[[S
+         4: ldc           #5                  // String /data/script/battleNpc.mid
+         6: invokestatic  #139                // Method a/e.a:(Ljava/lang/String;)Ljava/io/InputStream;
+         9: invokestatic  #138                // Method a/e.a:(Ljava/io/InputStream;)[[S
+        12: putstatic     #34                 // Field A:[[S
+        15: return
+
+  public static void c();
+    descriptor: ()V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=1, locals=0, args_size=0
+         0: aconst_null
+         1: putstatic     #34                 // Field A:[[S
+         4: return
+
+  public final void a(javax.microedition.lcdui.Graphics);
+    descriptor: (Ljavax/microedition/lcdui/Graphics;)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=10, locals=16, args_size=2
+         0: aload_0
+         1: getfield      #60                 // Field a:I
+         4: iconst_m1
+         5: if_icmpne     25
+         8: aload_0
+         9: getfield      #78                 // Field b:I
+        12: iconst_m1
+        13: if_icmpne     25
+        16: aload_0
+        17: getfield      #79                 // Field c:I
+        20: iconst_m1
+        21: if_icmpne     25
+        24: return
+        25: aload_0
+        26: getfield      #79                 // Field c:I
+        29: lookupswitch  { // 1
+
+                      18: 48
+                 default: 94
+            }
+        48: getstatic     #101                // Field y:Lc/j;
+        51: aload_1
+        52: invokevirtual #145                // Method c/j.a:(Ljavax/microedition/lcdui/Graphics;)V
+        55: aload_0
+        56: getfield      #87                 // Field k:I
+        59: getstatic     #34                 // Field A:[[S
+        62: arraylength
+        63: if_icmplt     94
+        66: aload_0
+        67: iconst_0
+        68: putfield      #87                 // Field k:I
+        71: aload_0
+        72: iconst_m1
+        73: putfield      #79                 // Field c:I
+        76: aload_0
+        77: iconst_1
+        78: putfield      #80                 // Field d:Z
+        81: aconst_null
+        82: putstatic     #34                 // Field A:[[S
+        85: getstatic     #101                // Field y:Lc/j;
+        88: ldc           #7                  // String /data/ui/menu1.ui
+        90: invokevirtual #144                // Method c/j.a:(Ljava/lang/String;)V
+        93: return
+        94: aload_0
+        95: getfield      #60                 // Field a:I
+        98: tableswitch   { // 0 to 20
+
+                       0: 196
+
+                       1: 196
+
+                       2: 196
+
+                       3: 517
+
+                       4: 1107
+
+                       5: 1146
+
+                       6: 1165
+
+                       7: 1204
+
+                       8: 1353
+
+                       9: 1417
+
+                      10: 1440
+
+                      11: 1809
+
+                      12: 1809
+
+                      13: 1809
+
+                      14: 1535
+
+                      15: 1535
+
+                      16: 1809
+
+                      17: 1740
+
+                      18: 1809
+
+                      19: 1800
+
+                      20: 1800
+                 default: 1809
+            }
+       196: aload_0
+       197: aload_0
+       198: aload_1
+       199: astore_3
+       200: dup
+       201: astore_2
+       202: getfield      #90                 // Field n:I
+       205: ldc           #4                  // int 16777215
+       207: iand
+       208: istore        4
+       210: iconst_0
+       211: istore        6
+       213: iconst_0
+       214: istore        5
+       216: aload_2
+       217: getfield      #60                 // Field a:I
+       220: ifne          232
+       223: aload_2
+       224: getfield      #90                 // Field n:I
+       227: istore        5
+       229: goto          359
+       232: aload_2
+       233: getfield      #60                 // Field a:I
+       236: iconst_1
+       237: if_icmpne     302
+       240: sipush        255
+       243: aload_2
+       244: getfield      #88                 // Field l:I
+       247: aload_2
+       248: getfield      #83                 // Field g:I
+       251: imul
+       252: isub
+       253: ifge          274
+       256: aload_2
+       257: dup
+       258: getfield      #88                 // Field l:I
+       261: iconst_1
+       262: isub
+       263: putfield      #88                 // Field l:I
+       266: aload_2
+       267: iconst_m1
+       268: putfield      #60                 // Field a:I
+       271: iconst_1
+       272: istore        6
+       274: sipush        255
+       277: aload_2
+       278: getfield      #88                 // Field l:I
+       281: aload_2
+       282: getfield      #83                 // Field g:I
+       285: imul
+       286: isub
+       287: bipush        24
+       289: ishl
+       290: istore        5
+       292: iload         4
+       294: iload         5
+       296: ior
+       297: istore        5
+       299: goto          359
+       302: aload_2
+       303: getfield      #60                 // Field a:I
+       306: iconst_2
+       307: if_icmpne     359
+       310: aload_2
+       311: getfield      #88                 // Field l:I
+       314: aload_2
+       315: getfield      #83                 // Field g:I
+       318: imul
+       319: sipush        255
+       322: if_icmple     338
+       325: aload_2
+       326: dup
+       327: getfield      #88                 // Field l:I
+       330: iconst_1
+       331: isub
+       332: putfield      #88                 // Field l:I
+       335: iconst_1
+       336: istore        6
+       338: aload_2
+       339: getfield      #88                 // Field l:I
+       342: aload_2
+       343: getfield      #83                 // Field g:I
+       346: imul
+       347: bipush        24
+       349: ishl
+       350: istore        5
+       352: iload         4
+       354: iload         5
+       356: ior
+       357: istore        5
+       359: aload_2
+       360: getfield      #99                 // Field w:I
+       363: istore        4
+       365: invokestatic  #109                // Method a/a.h:()S
+       368: iload         4
+       370: idiv
+       371: iconst_1
+       372: iadd
+       373: istore        7
+       375: invokestatic  #108                // Method a/a.g:()S
+       378: iload         7
+       380: imul
+       381: istore        8
+       383: aload_2
+       384: getfield      #91                 // Field o:[I
+       387: ifnull        400
+       390: aload_2
+       391: getfield      #91                 // Field o:[I
+       394: arraylength
+       395: iload         8
+       397: if_icmpeq     408
+       400: aload_2
+       401: iload         8
+       403: newarray       int
+       405: putfield      #91                 // Field o:[I
+       408: aload_2
+       409: getfield      #91                 // Field o:[I
+       412: iconst_0
+       413: iaload
+       414: iload         5
+       416: if_icmpeq     447
+       419: iconst_0
+       420: istore        8
+       422: iload         8
+       424: aload_2
+       425: getfield      #91                 // Field o:[I
+       428: arraylength
+       429: if_icmpge     447
+       432: aload_2
+       433: getfield      #91                 // Field o:[I
+       436: iload         8
+       438: iload         5
+       440: iastore
+       441: iinc          8, 1
+       444: goto          422
+       447: iconst_0
+       448: istore        8
+       450: iload         8
+       452: iload         4
+       454: if_icmpge     487
+       457: aload_3
+       458: aload_2
+       459: getfield      #91                 // Field o:[I
+       462: iconst_0
+       463: invokestatic  #108                // Method a/a.g:()S
+       466: iconst_0
+       467: iload         8
+       469: iload         7
+       471: imul
+       472: invokestatic  #108                // Method a/a.g:()S
+       475: iload         7
+       477: iconst_1
+       478: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+       481: iinc          8, 1
+       484: goto          450
+       487: iload         6
+       489: ifeq          500
+       492: aload_2
+       493: invokespecial #130                // Method f:()V
+       496: iconst_1
+       497: goto          511
+       500: aload_2
+       501: dup
+       502: getfield      #88                 // Field l:I
+       505: iconst_1
+       506: iadd
+       507: putfield      #88                 // Field l:I
+       510: iconst_0
+       511: putfield      #80                 // Field d:Z
+       514: goto          1809
+       517: aload_0
+       518: aload_0
+       519: aload_1
+       520: astore_3
+       521: astore_2
+       522: invokestatic  #108                // Method a/a.g:()S
+       525: istore        4
+       527: invokestatic  #109                // Method a/a.h:()S
+       530: istore        5
+       532: aload_2
+       533: getfield      #90                 // Field n:I
+       536: ldc           #4                  // int 16777215
+       538: iand
+       539: istore        6
+       541: aload_2
+       542: getfield      #89                 // Field m:I
+       545: istore        7
+       547: sipush        255
+       550: iload         7
+       552: idiv
+       553: iconst_2
+       554: idiv
+       555: istore        8
+       557: iload         4
+       559: iconst_2
+       560: idiv
+       561: istore        9
+       563: iload         5
+       565: iconst_2
+       566: idiv
+       567: istore        5
+       569: iload         9
+       571: sipush        200
+       574: imul
+       575: bipush        120
+       577: idiv
+       578: dup
+       579: dup
+       580: istore        10
+       582: imul
+       583: istore        11
+       585: iconst_0
+       586: istore        12
+       588: aload_2
+       589: getfield      #93                 // Field q:[I
+       592: ifnonnull     603
+       595: aload_2
+       596: iload         10
+       598: newarray       int
+       600: putfield      #93                 // Field q:[I
+       603: iload         10
+       605: iload         7
+       607: iadd
+       608: aload_2
+       609: getfield      #88                 // Field l:I
+       612: iconst_1
+       613: ishl
+       614: isub
+       615: istore        13
+       617: aload_2
+       618: getfield      #88                 // Field l:I
+       621: ifgt          648
+       624: iconst_1
+       625: istore        12
+       627: iload         10
+       629: iload         7
+       631: iadd
+       632: aload_2
+       633: dup
+       634: getfield      #88                 // Field l:I
+       637: iconst_1
+       638: isub
+       639: dup_x1
+       640: putfield      #88                 // Field l:I
+       643: iconst_1
+       644: ishl
+       645: isub
+       646: istore        13
+       648: aload_2
+       649: getfield      #91                 // Field o:[I
+       652: ifnull        668
+       655: aload_2
+       656: getfield      #91                 // Field o:[I
+       659: arraylength
+       660: iload         9
+       662: iload         5
+       664: imul
+       665: if_icmpeq     679
+       668: aload_2
+       669: iload         9
+       671: iload         5
+       673: imul
+       674: newarray       int
+       676: putfield      #91                 // Field o:[I
+       679: aload_2
+       680: getfield      #92                 // Field p:[I
+       683: ifnull        699
+       686: aload_2
+       687: getfield      #92                 // Field p:[I
+       690: arraylength
+       691: iload         9
+       693: iload         5
+       695: imul
+       696: if_icmpeq     710
+       699: aload_2
+       700: iload         9
+       702: iload         5
+       704: imul
+       705: newarray       int
+       707: putfield      #92                 // Field p:[I
+       710: iconst_0
+       711: istore        14
+       713: iload         14
+       715: aload_2
+       716: getfield      #93                 // Field q:[I
+       719: arraylength
+       720: if_icmpge     789
+       723: iload         14
+       725: iload         13
+       727: isub
+       728: dup
+       729: istore        4
+       731: iload         7
+       733: if_icmple     744
+       736: sipush        255
+       739: istore        4
+       741: goto          768
+       744: iload         4
+       746: iload         7
+       748: ineg
+       749: if_icmpge     758
+       752: iconst_0
+       753: istore        4
+       755: goto          768
+       758: bipush        127
+       760: iload         4
+       762: iload         8
+       764: imul
+       765: iadd
+       766: istore        4
+       768: aload_2
+       769: getfield      #93                 // Field q:[I
+       772: iload         14
+       774: iload         6
+       776: iload         4
+       778: bipush        24
+       780: ishl
+       781: ior
+       782: iastore
+       783: iinc          14, 1
+       786: goto          713
+       789: iload         10
+       791: iconst_1
+       792: isub
+       793: istore        14
+       795: iload         13
+       797: iload         7
+       799: iadd
+       800: istore        4
+       802: iload         13
+       804: iload         7
+       806: isub
+       807: dup
+       808: istore        6
+       810: ifge          816
+       813: iconst_0
+       814: istore        6
+       816: iload         4
+       818: iload         11
+       820: imul
+       821: iload         14
+       823: idiv
+       824: istore        4
+       826: iload         6
+       828: iload         11
+       830: imul
+       831: iload         14
+       833: idiv
+       834: istore        6
+       836: iconst_0
+       837: istore        7
+       839: iload         7
+       841: iload         5
+       843: if_icmpge     957
+       846: iload         7
+       848: iload         7
+       850: imul
+       851: istore        10
+       853: iload         7
+       855: iload         9
+       857: imul
+       858: istore        13
+       860: iconst_0
+       861: istore        15
+       863: iload         15
+       865: iload         9
+       867: if_icmpge     951
+       870: iload         10
+       872: iload         15
+       874: iload         15
+       876: imul
+       877: iadd
+       878: dup
+       879: istore        8
+       881: iload         4
+       883: if_icmple     901
+       886: aload_2
+       887: getfield      #91                 // Field o:[I
+       890: iload         13
+       892: iload         15
+       894: iadd
+       895: ldc           #2                  // int -16777216
+       897: iastore
+       898: goto          945
+       901: iload         8
+       903: iload         6
+       905: if_icmpge     922
+       908: aload_2
+       909: getfield      #91                 // Field o:[I
+       912: iload         13
+       914: iload         15
+       916: iadd
+       917: iconst_0
+       918: iastore
+       919: goto          945
+       922: aload_2
+       923: getfield      #91                 // Field o:[I
+       926: iload         13
+       928: iload         15
+       930: iadd
+       931: aload_2
+       932: getfield      #93                 // Field q:[I
+       935: iload         14
+       937: iload         8
+       939: imul
+       940: iload         11
+       942: idiv
+       943: iaload
+       944: iastore
+       945: iinc          15, 1
+       948: goto          863
+       951: iinc          7, 1
+       954: goto          839
+       957: aload_2
+       958: getfield      #91                 // Field o:[I
+       961: ifnull        1076
+       964: aload_3
+       965: aload_2
+       966: getfield      #91                 // Field o:[I
+       969: iconst_0
+       970: iload         9
+       972: iload         9
+       974: iload         5
+       976: iload         9
+       978: iload         5
+       980: iconst_1
+       981: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+       984: aload_3
+       985: aload_2
+       986: getfield      #91                 // Field o:[I
+       989: aload_2
+       990: getfield      #92                 // Field p:[I
+       993: iload         9
+       995: iload         5
+       997: iconst_2
+       998: invokestatic  #124                // Method a:([I[IIIB)[I
+      1001: iconst_0
+      1002: iload         9
+      1004: iconst_0
+      1005: iload         5
+      1007: iload         9
+      1009: iload         5
+      1011: iconst_1
+      1012: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+      1015: aload_3
+      1016: aload_2
+      1017: getfield      #91                 // Field o:[I
+      1020: aload_2
+      1021: getfield      #92                 // Field p:[I
+      1024: iload         9
+      1026: iload         5
+      1028: iconst_3
+      1029: invokestatic  #124                // Method a:([I[IIIB)[I
+      1032: iconst_0
+      1033: iload         9
+      1035: iconst_0
+      1036: iconst_0
+      1037: iload         9
+      1039: iload         5
+      1041: iconst_1
+      1042: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+      1045: aload_3
+      1046: aload_2
+      1047: getfield      #91                 // Field o:[I
+      1050: aload_2
+      1051: getfield      #92                 // Field p:[I
+      1054: iload         9
+      1056: iload         5
+      1058: iconst_1
+      1059: invokestatic  #124                // Method a:([I[IIIB)[I
+      1062: iconst_0
+      1063: iload         9
+      1065: iload         9
+      1067: iconst_0
+      1068: iload         9
+      1070: iload         5
+      1072: iconst_1
+      1073: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+      1076: iload         12
+      1078: ifeq          1089
+      1081: aload_2
+      1082: invokespecial #130                // Method f:()V
+      1085: iconst_1
+      1086: goto          1101
+      1089: aload_2
+      1090: dup
+      1091: getfield      #88                 // Field l:I
+      1094: bipush        10
+      1096: isub
+      1097: putfield      #88                 // Field l:I
+      1100: iconst_0
+      1101: putfield      #80                 // Field d:Z
+      1104: goto          1809
+      1107: aload_0
+      1108: getfield      #80                 // Field d:Z
+      1111: ifeq          1134
+      1114: aload_0
+      1115: iconst_m1
+      1116: putfield      #60                 // Field a:I
+      1119: aload_1
+      1120: iconst_0
+      1121: iconst_0
+      1122: invokestatic  #108                // Method a/a.g:()S
+      1125: invokestatic  #109                // Method a/a.h:()S
+      1128: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+      1131: goto          1809
+      1134: aload_0
+      1135: aload_0
+      1136: aload_1
+      1137: invokespecial #129                // Method e:(Ljavax/microedition/lcdui/Graphics;)Z
+      1140: putfield      #80                 // Field d:Z
+      1143: goto          1809
+      1146: aload_0
+      1147: getfield      #80                 // Field d:Z
+      1150: ifne          1809
+      1153: aload_0
+      1154: aload_0
+      1155: aload_1
+      1156: invokespecial #129                // Method e:(Ljavax/microedition/lcdui/Graphics;)Z
+      1159: putfield      #80                 // Field d:Z
+      1162: goto          1809
+      1165: aload_0
+      1166: getfield      #80                 // Field d:Z
+      1169: ifeq          1192
+      1172: aload_0
+      1173: iconst_m1
+      1174: putfield      #60                 // Field a:I
+      1177: aload_1
+      1178: iconst_0
+      1179: iconst_0
+      1180: invokestatic  #108                // Method a/a.g:()S
+      1183: invokestatic  #109                // Method a/a.h:()S
+      1186: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+      1189: goto          1809
+      1192: aload_0
+      1193: aload_0
+      1194: aload_1
+      1195: invokespecial #128                // Method d:(Ljavax/microedition/lcdui/Graphics;)Z
+      1198: putfield      #80                 // Field d:Z
+      1201: goto          1809
+      1204: aload_0
+      1205: getfield      #87                 // Field k:I
+      1208: invokestatic  #109                // Method a/a.h:()S
+      1211: if_icmpge     1279
+      1214: aload_1
+      1215: aload_0
+      1216: getfield      #91                 // Field o:[I
+      1219: iconst_0
+      1220: invokestatic  #108                // Method a/a.g:()S
+      1223: iconst_0
+      1224: iconst_0
+      1225: invokestatic  #108                // Method a/a.g:()S
+      1228: aload_0
+      1229: getfield      #87                 // Field k:I
+      1232: iconst_1
+      1233: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+      1236: aload_1
+      1237: aload_0
+      1238: getfield      #92                 // Field p:[I
+      1241: iconst_0
+      1242: invokestatic  #108                // Method a/a.g:()S
+      1245: iconst_0
+      1246: invokestatic  #109                // Method a/a.h:()S
+      1249: aload_0
+      1250: getfield      #87                 // Field k:I
+      1253: isub
+      1254: invokestatic  #108                // Method a/a.g:()S
+      1257: aload_0
+      1258: getfield      #87                 // Field k:I
+      1261: iconst_1
+      1262: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+      1265: aload_0
+      1266: dup
+      1267: getfield      #87                 // Field k:I
+      1270: bipush        20
+      1272: iadd
+      1273: putfield      #87                 // Field k:I
+      1276: goto          1333
+      1279: aload_1
+      1280: aload_0
+      1281: getfield      #91                 // Field o:[I
+      1284: iconst_0
+      1285: invokestatic  #108                // Method a/a.g:()S
+      1288: iconst_0
+      1289: iconst_0
+      1290: invokestatic  #108                // Method a/a.g:()S
+      1293: invokestatic  #109                // Method a/a.h:()S
+      1296: iconst_1
+      1297: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+      1300: aload_1
+      1301: aload_0
+      1302: getfield      #92                 // Field p:[I
+      1305: iconst_0
+      1306: invokestatic  #108                // Method a/a.g:()S
+      1309: iconst_0
+      1310: iconst_0
+      1311: invokestatic  #108                // Method a/a.g:()S
+      1314: invokestatic  #109                // Method a/a.h:()S
+      1317: iconst_1
+      1318: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+      1321: aload_0
+      1322: getfield      #58                 // Field Y:La/a/b;
+      1325: ifnonnull     1333
+      1328: aload_0
+      1329: iconst_0
+      1330: invokespecial #123                // Method a:(I)V
+      1333: aload_0
+      1334: getfield      #58                 // Field Y:La/a/b;
+      1337: ifnull        1809
+      1340: aload_0
+      1341: getfield      #58                 // Field Y:La/a/b;
+      1344: aload_1
+      1345: iconst_0
+      1346: iconst_0
+      1347: invokevirtual #114                // Method a/a/b.a:(Ljavax/microedition/lcdui/Graphics;II)V
+      1350: goto          1809
+      1353: aload_0
+      1354: getfield      #87                 // Field k:I
+      1357: iconst_5
+      1358: if_icmplt     1375
+      1361: aload_1
+      1362: invokestatic  #147                // Method game/a.B:()Lgame/a;
+      1365: getfield      #105                // Field game/a.m:Ljavax/microedition/lcdui/Image;
+      1368: iconst_0
+      1369: iconst_0
+      1370: bipush        20
+      1372: invokevirtual #157                // Method javax/microedition/lcdui/Graphics.drawImage:(Ljavax/microedition/lcdui/Image;III)V
+      1375: getstatic     #101                // Field y:Lc/j;
+      1378: aload_1
+      1379: invokevirtual #145                // Method c/j.a:(Ljavax/microedition/lcdui/Graphics;)V
+      1382: aload_0
+      1383: getfield      #87                 // Field k:I
+      1386: getstatic     #34                 // Field A:[[S
+      1389: arraylength
+      1390: if_icmplt     1809
+      1393: aload_0
+      1394: iconst_0
+      1395: putfield      #87                 // Field k:I
+      1398: aload_0
+      1399: iconst_m1
+      1400: putfield      #60                 // Field a:I
+      1403: aload_0
+      1404: iconst_1
+      1405: putfield      #80                 // Field d:Z
+      1408: getstatic     #101                // Field y:Lc/j;
+      1411: ldc           #8                  // String /data/ui/npcEnemy.ui
+      1413: invokevirtual #144                // Method c/j.a:(Ljava/lang/String;)V
+      1416: return
+      1417: aload_1
+      1418: aload_0
+      1419: getfield      #90                 // Field n:I
+      1422: invokevirtual #161                // Method javax/microedition/lcdui/Graphics.setColor:(I)V
+      1425: aload_1
+      1426: iconst_0
+      1427: iconst_0
+      1428: invokestatic  #108                // Method a/a.g:()S
+      1431: invokestatic  #109                // Method a/a.h:()S
+      1434: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+      1437: goto          1809
+      1440: aload_0
+      1441: getfield      #87                 // Field k:I
+      1444: aload_0
+      1445: getfield      #45                 // Field L:I
+      1448: if_icmpgt     1809
+      1451: aload_0
+      1452: getfield      #87                 // Field k:I
+      1455: iconst_3
+      1456: irem
+      1457: aload_0
+      1458: getfield      #46                 // Field M:I
+      1461: iconst_1
+      1462: iadd
+      1463: idiv
+      1464: ifne          1488
+      1467: aload_1
+      1468: ldc           #4                  // int 16777215
+      1470: invokevirtual #161                // Method javax/microedition/lcdui/Graphics.setColor:(I)V
+      1473: aload_1
+      1474: iconst_0
+      1475: iconst_0
+      1476: invokestatic  #108                // Method a/a.g:()S
+      1479: invokestatic  #109                // Method a/a.h:()S
+      1482: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+      1485: goto          1522
+      1488: aload_0
+      1489: getfield      #87                 // Field k:I
+      1492: iconst_3
+      1493: irem
+      1494: aload_0
+      1495: getfield      #46                 // Field M:I
+      1498: iconst_1
+      1499: iadd
+      1500: idiv
+      1501: iconst_1
+      1502: if_icmpne     1522
+      1505: aload_1
+      1506: iconst_0
+      1507: invokevirtual #161                // Method javax/microedition/lcdui/Graphics.setColor:(I)V
+      1510: aload_1
+      1511: iconst_0
+      1512: iconst_0
+      1513: invokestatic  #108                // Method a/a.g:()S
+      1516: invokestatic  #109                // Method a/a.h:()S
+      1519: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+      1522: aload_0
+      1523: dup
+      1524: getfield      #87                 // Field k:I
+      1527: iconst_1
+      1528: iadd
+      1529: putfield      #87                 // Field k:I
+      1532: goto          1809
+      1535: aload_0
+      1536: aload_0
+      1537: aload_1
+      1538: astore_3
+      1539: astore_2
+      1540: iconst_0
+      1541: istore        4
+      1543: iconst_0
+      1544: istore        5
+      1546: aload_2
+      1547: getfield      #60                 // Field a:I
+      1550: bipush        15
+      1552: if_icmpne     1586
+      1555: aload_2
+      1556: getfield      #88                 // Field l:I
+      1559: dup
+      1560: istore        5
+      1562: sipush        255
+      1565: if_icmplt     1620
+      1568: sipush        255
+      1571: istore        5
+      1573: aload_2
+      1574: sipush        255
+      1577: putfield      #88                 // Field l:I
+      1580: iconst_1
+      1581: istore        4
+      1583: goto          1620
+      1586: aload_2
+      1587: getfield      #60                 // Field a:I
+      1590: bipush        14
+      1592: if_icmpne     1620
+      1595: sipush        255
+      1598: aload_2
+      1599: getfield      #88                 // Field l:I
+      1602: isub
+      1603: dup
+      1604: istore        5
+      1606: ifgt          1620
+      1609: iconst_0
+      1610: istore        5
+      1612: aload_2
+      1613: iconst_m1
+      1614: putfield      #60                 // Field a:I
+      1617: iconst_1
+      1618: istore        4
+      1620: aload_2
+      1621: getfield      #48                 // Field O:La/a/c;
+      1624: ifnull        1702
+      1627: aload_2
+      1628: aload_2
+      1629: getfield      #48                 // Field O:La/a/c;
+      1632: iload         5
+      1634: invokestatic  #121                // Method a/a/d.b:(La/a/c;I)La/a/c;
+      1637: putfield      #48                 // Field O:La/a/c;
+      1640: aload_3
+      1641: aload_2
+      1642: getfield      #48                 // Field O:La/a/c;
+      1645: getfield      #31                 // Field a/a/c.a:[I
+      1648: iconst_0
+      1649: aload_2
+      1650: getfield      #48                 // Field O:La/a/c;
+      1653: getfield      #32                 // Field a/a/c.b:I
+      1656: aload_2
+      1657: getfield      #49                 // Field P:I
+      1660: aload_2
+      1661: getfield      #48                 // Field O:La/a/c;
+      1664: getfield      #32                 // Field a/a/c.b:I
+      1667: iconst_2
+      1668: idiv
+      1669: isub
+      1670: aload_2
+      1671: getfield      #50                 // Field Q:I
+      1674: aload_2
+      1675: getfield      #48                 // Field O:La/a/c;
+      1678: getfield      #33                 // Field a/a/c.c:I
+      1681: iconst_2
+      1682: idiv
+      1683: isub
+      1684: aload_2
+      1685: getfield      #48                 // Field O:La/a/c;
+      1688: getfield      #32                 // Field a/a/c.b:I
+      1691: aload_2
+      1692: getfield      #48                 // Field O:La/a/c;
+      1695: getfield      #33                 // Field a/a/c.c:I
+      1698: iconst_1
+      1699: invokevirtual #158                // Method javax/microedition/lcdui/Graphics.drawRGB:([IIIIIIIZ)V
+      1702: iload         4
+      1704: ifeq          1720
+      1707: aload_2
+      1708: iconst_m1
+      1709: putfield      #60                 // Field a:I
+      1712: aload_2
+      1713: invokespecial #130                // Method f:()V
+      1716: iconst_1
+      1717: goto          1734
+      1720: aload_2
+      1721: dup
+      1722: getfield      #88                 // Field l:I
+      1725: aload_2
+      1726: getfield      #83                 // Field g:I
+      1729: iadd
+      1730: putfield      #88                 // Field l:I
+      1733: iconst_0
+      1734: putfield      #80                 // Field d:Z
+      1737: goto          1809
+      1740: aload_1
+      1741: aload_0
+      1742: getfield      #55                 // Field V:[I
+      1745: aload_0
+      1746: getfield      #90                 // Field n:I
+      1749: iaload
+      1750: invokevirtual #161                // Method javax/microedition/lcdui/Graphics.setColor:(I)V
+      1753: aload_1
+      1754: aload_0
+      1755: getfield      #53                 // Field T:I
+      1758: aload_0
+      1759: getfield      #54                 // Field U:I
+      1762: aload_0
+      1763: getfield      #51                 // Field R:I
+      1766: istore        5
+      1768: istore        4
+      1770: istore_3
+      1771: dup
+      1772: astore_2
+      1773: iload_3
+      1774: iload         5
+      1776: isub
+      1777: iload         4
+      1779: iload         5
+      1781: isub
+      1782: iload         5
+      1784: iconst_1
+      1785: ishl
+      1786: iload         5
+      1788: iconst_1
+      1789: ishl
+      1790: iconst_0
+      1791: sipush        360
+      1794: invokevirtual #159                // Method javax/microedition/lcdui/Graphics.fillArc:(IIIIII)V
+      1797: goto          1809
+      1800: aload_0
+      1801: aload_0
+      1802: aload_1
+      1803: invokespecial #131                // Method f:(Ljavax/microedition/lcdui/Graphics;)Z
+      1806: putfield      #80                 // Field d:Z
+      1809: aload_0
+      1810: getfield      #78                 // Field b:I
+      1813: lookupswitch  { // 2
+
+                      12: 1840
+
+                      13: 1926
+                 default: 1996
+            }
+      1840: aload_1
+      1841: iconst_0
+      1842: invokevirtual #161                // Method javax/microedition/lcdui/Graphics.setColor:(I)V
+      1845: aload_1
+      1846: iconst_0
+      1847: iconst_0
+      1848: aload_0
+      1849: getfield      #42                 // Field I:I
+      1852: aload_0
+      1853: getfield      #43                 // Field J:I
+      1856: aload_0
+      1857: getfield      #82                 // Field f:I
+      1860: aload_0
+      1861: getfield      #43                 // Field J:I
+      1864: imul
+      1865: aload_0
+      1866: getfield      #40                 // Field G:I
+      1869: idiv
+      1870: isub
+      1871: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+      1874: aload_1
+      1875: iconst_0
+      1876: invokestatic  #109                // Method a/a.h:()S
+      1879: aload_0
+      1880: getfield      #44                 // Field K:I
+      1883: isub
+      1884: aload_0
+      1885: getfield      #82                 // Field f:I
+      1888: aload_0
+      1889: getfield      #44                 // Field K:I
+      1892: imul
+      1893: aload_0
+      1894: getfield      #40                 // Field G:I
+      1897: idiv
+      1898: iadd
+      1899: aload_0
+      1900: getfield      #42                 // Field I:I
+      1903: aload_0
+      1904: getfield      #44                 // Field K:I
+      1907: aload_0
+      1908: getfield      #82                 // Field f:I
+      1911: aload_0
+      1912: getfield      #44                 // Field K:I
+      1915: imul
+      1916: aload_0
+      1917: getfield      #40                 // Field G:I
+      1920: idiv
+      1921: isub
+      1922: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+      1925: return
+      1926: aload_1
+      1927: iconst_0
+      1928: invokevirtual #161                // Method javax/microedition/lcdui/Graphics.setColor:(I)V
+      1931: aload_1
+      1932: iconst_0
+      1933: iconst_0
+      1934: aload_0
+      1935: getfield      #42                 // Field I:I
+      1938: aload_0
+      1939: getfield      #82                 // Field f:I
+      1942: aload_0
+      1943: getfield      #43                 // Field J:I
+      1946: imul
+      1947: aload_0
+      1948: getfield      #40                 // Field G:I
+      1951: idiv
+      1952: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+      1955: aload_1
+      1956: iconst_0
+      1957: invokestatic  #109                // Method a/a.h:()S
+      1960: aload_0
+      1961: getfield      #82                 // Field f:I
+      1964: aload_0
+      1965: getfield      #44                 // Field K:I
+      1968: imul
+      1969: aload_0
+      1970: getfield      #40                 // Field G:I
+      1973: idiv
+      1974: isub
+      1975: aload_0
+      1976: getfield      #42                 // Field I:I
+      1979: aload_0
+      1980: getfield      #82                 // Field f:I
+      1983: aload_0
+      1984: getfield      #44                 // Field K:I
+      1987: imul
+      1988: aload_0
+      1989: getfield      #40                 // Field G:I
+      1992: idiv
+      1993: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+      1996: return
+        StackMap: length = 0x560 (unknown attribute)
+         00 42 00 19 00 02 07 00 11 07 00 1D 00 00 00 30
+         00 02 07 00 11 07 00 1D 00 00 00 5E 00 02 07 00
+         11 07 00 1D 00 00 00 C4 00 02 07 00 11 07 00 1D
+         00 00 00 E8 00 07 07 00 11 07 00 1D 07 00 11 07
+         00 1D 01 01 01 00 01 07 00 11 01 12 00 07 07 00
+         11 07 00 1D 07 00 11 07 00 1D 01 00 01 00 01 07
+         00 11 01 2E 00 07 07 00 11 07 00 1D 07 00 11 07
+         00 1D 01 01 01 00 01 07 00 11 01 52 00 07 07 00
+         11 07 00 1D 07 00 11 07 00 1D 01 00 01 00 01 07
+         00 11 01 67 00 07 07 00 11 07 00 1D 07 00 11 07
+         00 1D 00 01 01 00 01 07 00 11 01 90 00 09 07 00
+         11 07 00 1D 07 00 11 07 00 1D 01 01 01 01 01 00
+         01 07 00 11 01 98 00 08 07 00 11 07 00 1D 07 00
+         11 07 00 1D 01 01 01 01 00 01 07 00 11 01 A6 00
+         09 07 00 11 07 00 1D 07 00 11 07 00 1D 01 01 01
+         01 01 00 01 07 00 11 01 BF 00 08 07 00 11 07 00
+         1D 07 00 11 07 00 1D 01 00 01 01 00 01 07 00 11
+         01 C2 00 09 07 00 11 07 00 1D 07 00 11 07 00 1D
+         01 00 01 01 01 00 01 07 00 11 01 E7 00 07 07 00
+         11 07 00 1D 07 00 11 00 00 00 01 00 01 07 00 11
+         01 F4 00 03 07 00 11 07 00 1D 07 00 11 00 01 07
+         00 11 01 FF 00 02 07 00 11 07 00 1D 00 02 07 00
+         11 01 02 05 00 02 07 00 11 07 00 1D 00 00 02 5B
+         00 0D 07 00 11 07 00 1D 07 00 11 07 00 1D 00 01
+         01 01 01 01 01 01 01 00 01 07 00 11 02 88 00 0E
+         07 00 11 07 00 1D 07 00 11 07 00 1D 00 01 01 01
+         01 01 01 01 01 01 00 01 07 00 11 02 9C 00 0E 07
+         00 11 07 00 1D 07 00 11 07 00 1D 00 01 01 01 01
+         01 01 01 01 01 00 01 07 00 11 02 A7 00 0E 07 00
+         11 07 00 1D 07 00 11 07 00 1D 00 01 01 01 01 01
+         01 01 01 01 00 01 07 00 11 02 BB 00 0E 07 00 11
+         07 00 1D 07 00 11 07 00 1D 00 01 01 01 01 01 01
+         01 01 01 00 01 07 00 11 02 C6 00 0E 07 00 11 07
+         00 1D 07 00 11 07 00 1D 00 01 01 01 01 01 01 01
+         01 01 00 01 07 00 11 02 C9 00 0F 07 00 11 07 00
+         1D 07 00 11 07 00 1D 00 01 01 01 01 01 01 01 01
+         01 01 00 01 07 00 11 02 E8 00 0F 07 00 11 07 00
+         1D 07 00 11 07 00 1D 01 01 01 01 01 01 01 01 01
+         01 01 00 01 07 00 11 02 F6 00 0F 07 00 11 07 00
+         1D 07 00 11 07 00 1D 01 01 01 01 01 01 01 01 01
+         01 01 00 01 07 00 11 03 00 00 0F 07 00 11 07 00
+         1D 07 00 11 07 00 1D 01 01 01 01 01 01 01 01 01
+         01 01 00 01 07 00 11 03 15 00 0E 07 00 11 07 00
+         1D 07 00 11 07 00 1D 00 01 00 01 00 01 01 01 01
+         01 00 01 07 00 11 03 30 00 0F 07 00 11 07 00 1D
+         07 00 11 07 00 1D 01 01 01 00 00 01 00 01 01 00
+         01 00 01 07 00 11 03 47 00 0F 07 00 11 07 00 1D
+         07 00 11 07 00 1D 01 01 01 01 00 01 00 01 01 00
+         01 00 01 07 00 11 03 5F 00 10 07 00 11 07 00 1D
+         07 00 11 07 00 1D 01 01 01 01 00 01 01 01 01 01
+         01 01 00 01 07 00 11 03 85 00 10 07 00 11 07 00
+         1D 07 00 11 07 00 1D 01 01 01 01 01 01 01 01 01
+         01 01 01 00 01 07 00 11 03 9A 00 10 07 00 11 07
+         00 1D 07 00 11 07 00 1D 01 01 01 01 01 01 01 01
+         01 01 01 01 00 01 07 00 11 03 B1 00 10 07 00 11
+         07 00 1D 07 00 11 07 00 1D 01 01 01 01 00 01 01
+         01 01 01 01 01 00 01 07 00 11 03 B7 00 0F 07 00
+         11 07 00 1D 07 00 11 07 00 1D 01 01 01 01 00 01
+         00 01 01 00 01 00 01 07 00 11 03 BD 00 0D 07 00
+         11 07 00 1D 07 00 11 07 00 1D 00 01 00 00 00 01
+         00 00 01 00 01 07 00 11 04 34 00 0D 07 00 11 07
+         00 1D 07 00 11 00 00 00 00 00 00 00 00 00 01 00
+         01 07 00 11 04 41 00 03 07 00 11 07 00 1D 07 00
+         11 00 01 07 00 11 04 4D 00 02 07 00 11 07 00 1D
+         00 02 07 00 11 01 04 53 00 02 07 00 11 07 00 1D
+         00 00 04 6E 00 02 07 00 11 07 00 1D 00 00 04 7A
+         00 02 07 00 11 07 00 1D 00 00 04 8D 00 02 07 00
+         11 07 00 1D 00 00 04 A8 00 02 07 00 11 07 00 1D
+         00 00 04 B4 00 02 07 00 11 07 00 1D 00 00 04 FF
+         00 02 07 00 11 07 00 1D 00 00 05 35 00 02 07 00
+         11 07 00 1D 00 00 05 49 00 02 07 00 11 07 00 1D
+         00 00 05 5F 00 02 07 00 11 07 00 1D 00 00 05 89
+         00 02 07 00 11 07 00 1D 00 00 05 A0 00 02 07 00
+         11 07 00 1D 00 00 05 D0 00 02 07 00 11 07 00 1D
+         00 00 05 F2 00 02 07 00 11 07 00 1D 00 00 05 FF
+         00 02 07 00 11 07 00 1D 00 00 06 32 00 06 07 00
+         11 07 00 1D 07 00 11 07 00 1D 01 01 00 01 07 00
+         11 06 54 00 06 07 00 11 07 00 1D 07 00 11 07 00
+         1D 01 01 00 01 07 00 11 06 A6 00 05 07 00 11 07
+         00 1D 07 00 11 00 01 00 01 07 00 11 06 B8 00 03
+         07 00 11 07 00 1D 07 00 11 00 01 07 00 11 06 C6
+         00 02 07 00 11 07 00 1D 00 02 07 00 11 01 06 CC
+         00 02 07 00 11 07 00 1D 00 00 07 08 00 02 07 00
+         11 07 00 1D 00 00 07 11 00 02 07 00 11 07 00 1D
+         00 00 07 30 00 02 07 00 11 07 00 1D 00 00 07 86
+         00 02 07 00 11 07 00 1D 00 00 07 CC 00 00 00 00
+
+
+  public final void d();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #60                 // Field a:I
+         4: iconst_m1
+         5: if_icmpne     25
+         8: aload_0
+         9: getfield      #78                 // Field b:I
+        12: iconst_m1
+        13: if_icmpne     25
+        16: aload_0
+        17: getfield      #79                 // Field c:I
+        20: iconst_m1
+        21: if_icmpne     25
+        24: return
+        25: aload_0
+        26: getfield      #60                 // Field a:I
+        29: tableswitch   { // 7 to 17
+
+                       7: 170
+
+                       8: 88
+
+                       9: 653
+
+                      10: 422
+
+                      11: 237
+
+                      12: 653
+
+                      13: 653
+
+                      14: 653
+
+                      15: 653
+
+                      16: 653
+
+                      17: 451
+                 default: 653
+            }
+        88: aload_0
+        89: getfield      #61                 // Field aa:I
+        92: aload_0
+        93: getfield      #59                 // Field Z:I
+        96: if_icmpge     135
+        99: getstatic     #102                // Field z:Lgame/k;
+       102: aload_0
+       103: getfield      #87                 // Field k:I
+       106: getstatic     #34                 // Field A:[[S
+       109: aload_0
+       110: getfield      #87                 // Field k:I
+       113: aaload
+       114: aload_0
+       115: getfield      #61                 // Field aa:I
+       118: saload
+       119: invokevirtual #152                // Method game/k.c:(II)V
+       122: aload_0
+       123: dup
+       124: getfield      #61                 // Field aa:I
+       127: iconst_1
+       128: iadd
+       129: putfield      #61                 // Field aa:I
+       132: goto          161
+       135: aload_0
+       136: dup
+       137: getfield      #87                 // Field k:I
+       140: iconst_1
+       141: iadd
+       142: putfield      #87                 // Field k:I
+       145: aload_0
+       146: getfield      #87                 // Field k:I
+       149: getstatic     #34                 // Field A:[[S
+       152: arraylength
+       153: if_icmpge     161
+       156: aload_0
+       157: iconst_0
+       158: invokespecial #123                // Method a:(I)V
+       161: getstatic     #101                // Field y:Lc/j;
+       164: invokevirtual #146                // Method c/j.c:()V
+       167: goto          653
+       170: aload_0
+       171: getfield      #58                 // Field Y:La/a/b;
+       174: ifnull        653
+       177: aload_0
+       178: getfield      #58                 // Field Y:La/a/b;
+       181: invokevirtual #116                // Method a/a/b.d:()Z
+       184: ifne          653
+       187: aload_0
+       188: dup
+       189: getfield      #61                 // Field aa:I
+       192: iconst_1
+       193: iadd
+       194: putfield      #61                 // Field aa:I
+       197: aload_0
+       198: getfield      #61                 // Field aa:I
+       201: iconst_4
+       202: if_icmplt     226
+       205: aload_0
+       206: iconst_1
+       207: putfield      #80                 // Field d:Z
+       210: aload_0
+       211: iconst_m1
+       212: putfield      #60                 // Field a:I
+       215: aload_0
+       216: iconst_0
+       217: putfield      #87                 // Field k:I
+       220: aload_0
+       221: aconst_null
+       222: putfield      #58                 // Field Y:La/a/b;
+       225: return
+       226: aload_0
+       227: aload_0
+       228: getfield      #61                 // Field aa:I
+       231: invokespecial #123                // Method a:(I)V
+       234: goto          653
+       237: aload_0
+       238: getfield      #36                 // Field C:I
+       241: ifne          333
+       244: aload_0
+       245: getfield      #39                 // Field F:I
+       248: aload_0
+       249: getfield      #35                 // Field B:[[S
+       252: aload_0
+       253: getfield      #37                 // Field D:I
+       256: aaload
+       257: arraylength
+       258: aload_0
+       259: getfield      #38                 // Field E:I
+       262: imul
+       263: if_icmplt     289
+       266: aload_0
+       267: iconst_m1
+       268: putfield      #60                 // Field a:I
+       271: aload_0
+       272: iconst_1
+       273: putfield      #80                 // Field d:Z
+       276: aload_0
+       277: iconst_0
+       278: putfield      #39                 // Field F:I
+       281: invokestatic  #133                // Method a/b/b.a:()La/b/b;
+       284: iconst_1
+       285: putfield      #103                // Field a/b/b.a:B
+       288: return
+       289: invokestatic  #133                // Method a/b/b.a:()La/b/b;
+       292: aload_0
+       293: getfield      #35                 // Field B:[[S
+       296: aload_0
+       297: getfield      #37                 // Field D:I
+       300: aaload
+       301: aload_0
+       302: getfield      #39                 // Field F:I
+       305: aload_0
+       306: getfield      #35                 // Field B:[[S
+       309: aload_0
+       310: getfield      #37                 // Field D:I
+       313: aaload
+       314: arraylength
+       315: irem
+       316: saload
+       317: invokevirtual #134                // Method a/b/b.d:(I)V
+       320: aload_0
+       321: dup
+       322: getfield      #39                 // Field F:I
+       325: iconst_1
+       326: iadd
+       327: putfield      #39                 // Field F:I
+       330: goto          653
+       333: aload_0
+       334: getfield      #39                 // Field F:I
+       337: aload_0
+       338: getfield      #35                 // Field B:[[S
+       341: aload_0
+       342: getfield      #37                 // Field D:I
+       345: aaload
+       346: arraylength
+       347: aload_0
+       348: getfield      #38                 // Field E:I
+       351: imul
+       352: if_icmplt     378
+       355: aload_0
+       356: iconst_m1
+       357: putfield      #60                 // Field a:I
+       360: aload_0
+       361: iconst_1
+       362: putfield      #80                 // Field d:Z
+       365: aload_0
+       366: iconst_0
+       367: putfield      #39                 // Field F:I
+       370: invokestatic  #133                // Method a/b/b.a:()La/b/b;
+       373: iconst_1
+       374: putfield      #103                // Field a/b/b.a:B
+       377: return
+       378: invokestatic  #133                // Method a/b/b.a:()La/b/b;
+       381: aload_0
+       382: getfield      #35                 // Field B:[[S
+       385: aload_0
+       386: getfield      #37                 // Field D:I
+       389: aaload
+       390: aload_0
+       391: getfield      #39                 // Field F:I
+       394: aload_0
+       395: getfield      #35                 // Field B:[[S
+       398: aload_0
+       399: getfield      #37                 // Field D:I
+       402: aaload
+       403: arraylength
+       404: irem
+       405: saload
+       406: invokevirtual #135                // Method a/b/b.e:(I)V
+       409: aload_0
+       410: dup
+       411: getfield      #39                 // Field F:I
+       414: iconst_1
+       415: iadd
+       416: putfield      #39                 // Field F:I
+       419: goto          653
+       422: aload_0
+       423: getfield      #87                 // Field k:I
+       426: aload_0
+       427: getfield      #45                 // Field L:I
+       430: if_icmple     653
+       433: aload_0
+       434: iconst_1
+       435: putfield      #80                 // Field d:Z
+       438: aload_0
+       439: iconst_m1
+       440: putfield      #60                 // Field a:I
+       443: aload_0
+       444: iconst_0
+       445: putfield      #87                 // Field k:I
+       448: goto          653
+       451: aload_0
+       452: dup
+       453: getfield      #87                 // Field k:I
+       456: iconst_1
+       457: iadd
+       458: putfield      #87                 // Field k:I
+       461: aload_0
+       462: getfield      #52                 // Field S:I
+       465: ifne          539
+       468: invokestatic  #108                // Method a/a.g:()S
+       471: aload_0
+       472: getfield      #53                 // Field T:I
+       475: isub
+       476: invokestatic  #108                // Method a/a.g:()S
+       479: aload_0
+       480: getfield      #53                 // Field T:I
+       483: isub
+       484: imul
+       485: invokestatic  #109                // Method a/a.h:()S
+       488: aload_0
+       489: getfield      #54                 // Field U:I
+       492: isub
+       493: invokestatic  #109                // Method a/a.h:()S
+       496: aload_0
+       497: getfield      #54                 // Field U:I
+       500: isub
+       501: imul
+       502: iadd
+       503: aload_0
+       504: getfield      #51                 // Field R:I
+       507: aload_0
+       508: getfield      #51                 // Field R:I
+       511: imul
+       512: if_icmpge     525
+       515: aload_0
+       516: iconst_0
+       517: putfield      #87                 // Field k:I
+       520: aload_0
+       521: iconst_1
+       522: putfield      #80                 // Field d:Z
+       525: aload_0
+       526: dup
+       527: getfield      #51                 // Field R:I
+       530: bipush        10
+       532: iadd
+       533: putfield      #51                 // Field R:I
+       536: goto          653
+       539: aload_0
+       540: getfield      #52                 // Field S:I
+       543: iconst_1
+       544: if_icmpne     583
+       547: aload_0
+       548: dup
+       549: getfield      #51                 // Field R:I
+       552: bipush        10
+       554: isub
+       555: putfield      #51                 // Field R:I
+       558: aload_0
+       559: getfield      #51                 // Field R:I
+       562: ifgt          653
+       565: aload_0
+       566: iconst_0
+       567: putfield      #87                 // Field k:I
+       570: aload_0
+       571: iconst_m1
+       572: putfield      #60                 // Field a:I
+       575: aload_0
+       576: iconst_1
+       577: putfield      #80                 // Field d:Z
+       580: goto          653
+       583: aload_0
+       584: getfield      #87                 // Field k:I
+       587: bipush        10
+       589: if_icmpgt     606
+       592: aload_0
+       593: dup
+       594: getfield      #51                 // Field R:I
+       597: bipush        10
+       599: iadd
+       600: putfield      #51                 // Field R:I
+       603: goto          653
+       606: aload_0
+       607: getfield      #87                 // Field k:I
+       610: bipush        10
+       612: if_icmple     638
+       615: aload_0
+       616: getfield      #87                 // Field k:I
+       619: bipush        20
+       621: if_icmpgt     638
+       624: aload_0
+       625: dup
+       626: getfield      #51                 // Field R:I
+       629: bipush        10
+       631: isub
+       632: putfield      #51                 // Field R:I
+       635: goto          653
+       638: aload_0
+       639: iconst_0
+       640: putfield      #87                 // Field k:I
+       643: aload_0
+       644: iconst_1
+       645: putfield      #80                 // Field d:Z
+       648: aload_0
+       649: iconst_m1
+       650: putfield      #60                 // Field a:I
+       653: aload_0
+       654: getfield      #78                 // Field b:I
+       657: lookupswitch  { // 2
+
+                      12: 724
+
+                      13: 684
+                 default: 763
+            }
+       684: aload_0
+       685: dup
+       686: getfield      #82                 // Field f:I
+       689: aload_0
+       690: getfield      #41                 // Field H:I
+       693: iadd
+       694: putfield      #82                 // Field f:I
+       697: aload_0
+       698: getfield      #82                 // Field f:I
+       701: aload_0
+       702: getfield      #40                 // Field G:I
+       705: if_icmple     763
+       708: aload_0
+       709: aload_0
+       710: getfield      #40                 // Field G:I
+       713: putfield      #82                 // Field f:I
+       716: aload_0
+       717: iconst_1
+       718: putfield      #81                 // Field e:Z
+       721: goto          763
+       724: aload_0
+       725: dup
+       726: getfield      #82                 // Field f:I
+       729: aload_0
+       730: getfield      #41                 // Field H:I
+       733: iadd
+       734: putfield      #82                 // Field f:I
+       737: aload_0
+       738: getfield      #82                 // Field f:I
+       741: aload_0
+       742: getfield      #40                 // Field G:I
+       745: if_icmple     763
+       748: aload_0
+       749: iconst_0
+       750: putfield      #82                 // Field f:I
+       753: aload_0
+       754: iconst_1
+       755: putfield      #81                 // Field e:Z
+       758: aload_0
+       759: iconst_m1
+       760: putfield      #78                 // Field b:I
+       763: aload_0
+       764: getfield      #79                 // Field c:I
+       767: lookupswitch  { // 1
+
+                      18: 784
+                 default: 863
+            }
+       784: aload_0
+       785: getfield      #61                 // Field aa:I
+       788: aload_0
+       789: getfield      #59                 // Field Z:I
+       792: if_icmpge     831
+       795: getstatic     #102                // Field z:Lgame/k;
+       798: aload_0
+       799: getfield      #87                 // Field k:I
+       802: getstatic     #34                 // Field A:[[S
+       805: aload_0
+       806: getfield      #87                 // Field k:I
+       809: aaload
+       810: aload_0
+       811: getfield      #61                 // Field aa:I
+       814: saload
+       815: invokevirtual #150                // Method game/k.a:(II)V
+       818: aload_0
+       819: dup
+       820: getfield      #61                 // Field aa:I
+       823: iconst_1
+       824: iadd
+       825: putfield      #61                 // Field aa:I
+       828: goto          857
+       831: aload_0
+       832: dup
+       833: getfield      #87                 // Field k:I
+       836: iconst_1
+       837: iadd
+       838: putfield      #87                 // Field k:I
+       841: aload_0
+       842: getfield      #87                 // Field k:I
+       845: getstatic     #34                 // Field A:[[S
+       848: arraylength
+       849: if_icmpge     857
+       852: aload_0
+       853: iconst_0
+       854: invokespecial #123                // Method a:(I)V
+       857: getstatic     #101                // Field y:Lc/j;
+       860: invokevirtual #146                // Method c/j.c:()V
+       863: return
+        StackMap: length = 0xDD (unknown attribute)
+         00 19 00 19 00 01 07 00 11 00 00 00 58 00 01 07
+         00 11 00 00 00 87 00 01 07 00 11 00 00 00 A1 00
+         01 07 00 11 00 00 00 AA 00 01 07 00 11 00 00 00
+         E2 00 01 07 00 11 00 00 00 ED 00 01 07 00 11 00
+         00 01 21 00 01 07 00 11 00 00 01 4D 00 01 07 00
+         11 00 00 01 7A 00 01 07 00 11 00 00 01 A6 00 01
+         07 00 11 00 00 01 C3 00 01 07 00 11 00 00 02 0D
+         00 01 07 00 11 00 00 02 1B 00 01 07 00 11 00 00
+         02 47 00 01 07 00 11 00 00 02 5E 00 01 07 00 11
+         00 00 02 7E 00 01 07 00 11 00 00 02 8D 00 01 07
+         00 11 00 00 02 AC 00 01 07 00 11 00 00 02 D4 00
+         01 07 00 11 00 00 02 FB 00 01 07 00 11 00 00 03
+         10 00 01 07 00 11 00 00 03 3F 00 01 07 00 11 00
+         00 03 59 00 00 00 00 03 5F 00 00 00 00
+
+  public final void a(byte);
+    descriptor: (B)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: iconst_m1
+         2: putfield      #84                 // Field h:B
+         5: aload_0
+         6: aconst_null
+         7: putfield      #48                 // Field O:La/a/c;
+        10: return
+
+  public final void a(byte, int, int, int, int, int, int);
+    descriptor: (BIIIIII)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=8, args_size=8
+         0: aload_0
+         1: iconst_0
+         2: putfield      #84                 // Field h:B
+         5: aload_0
+         6: iload_2
+         7: iload_3
+         8: invokevirtual #126                // Method b:(II)V
+        11: aload_0
+        12: iload         4
+        14: putfield      #64                 // Field ad:I
+        17: aload_0
+        18: iload         5
+        20: putfield      #65                 // Field ae:I
+        23: aload_0
+        24: iload         6
+        26: putfield      #66                 // Field af:I
+        29: aload_0
+        30: iload         7
+        32: putfield      #67                 // Field ag:I
+        35: return
+
+  public final void a(int, int);
+    descriptor: (II)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=3, args_size=3
+         0: aload_0
+         1: iload_1
+         2: putfield      #66                 // Field af:I
+         5: aload_0
+         6: iload_2
+         7: putfield      #67                 // Field ag:I
+        10: return
+
+  public final void b(int, int);
+    descriptor: (II)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=3, args_size=3
+         0: aload_0
+         1: getfield      #62                 // Field ab:I
+         4: pop
+         5: aload_0
+         6: getfield      #63                 // Field ac:I
+         9: pop
+        10: aload_0
+        11: iload_1
+        12: putfield      #62                 // Field ab:I
+        15: aload_0
+        16: iload_2
+        17: putfield      #63                 // Field ac:I
+        20: return
+
+  public final void a(javax.microedition.lcdui.Graphics, int, int);
+    descriptor: (Ljavax/microedition/lcdui/Graphics;II)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=7, locals=4, args_size=4
+         0: aload_1
+         1: iconst_0
+         2: invokevirtual #161                // Method javax/microedition/lcdui/Graphics.setColor:(I)V
+         5: aload_1
+         6: iconst_0
+         7: iconst_0
+         8: aload_0
+         9: getfield      #64                 // Field ad:I
+        12: aload_0
+        13: getfield      #63                 // Field ac:I
+        16: aload_0
+        17: getfield      #67                 // Field ag:I
+        20: isub
+        21: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+        24: aload_1
+        25: iconst_0
+        26: aload_0
+        27: getfield      #63                 // Field ac:I
+        30: aload_0
+        31: getfield      #67                 // Field ag:I
+        34: isub
+        35: aload_0
+        36: getfield      #62                 // Field ab:I
+        39: aload_0
+        40: getfield      #66                 // Field af:I
+        43: isub
+        44: aload_0
+        45: getfield      #67                 // Field ag:I
+        48: iconst_1
+        49: ishl
+        50: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+        53: aload_1
+        54: iconst_0
+        55: aload_0
+        56: getfield      #63                 // Field ac:I
+        59: aload_0
+        60: getfield      #67                 // Field ag:I
+        63: iadd
+        64: aload_0
+        65: getfield      #64                 // Field ad:I
+        68: aload_0
+        69: getfield      #65                 // Field ae:I
+        72: aload_0
+        73: getfield      #63                 // Field ac:I
+        76: aload_0
+        77: getfield      #67                 // Field ag:I
+        80: iadd
+        81: isub
+        82: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+        85: aload_1
+        86: aload_0
+        87: getfield      #62                 // Field ab:I
+        90: aload_0
+        91: getfield      #66                 // Field af:I
+        94: iadd
+        95: aload_0
+        96: getfield      #63                 // Field ac:I
+        99: aload_0
+       100: getfield      #67                 // Field ag:I
+       103: isub
+       104: aload_0
+       105: getfield      #64                 // Field ad:I
+       108: aload_0
+       109: getfield      #62                 // Field ab:I
+       112: aload_0
+       113: getfield      #66                 // Field af:I
+       116: iadd
+       117: isub
+       118: aload_0
+       119: getfield      #67                 // Field ag:I
+       122: iconst_1
+       123: ishl
+       124: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+       127: return
+
+  public final void c(int, int);
+    descriptor: (II)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=3, args_size=3
+         0: aload_0
+         1: iconst_0
+         2: putfield      #88                 // Field l:I
+         5: aload_0
+         6: iload_1
+         7: putfield      #90                 // Field n:I
+        10: iload_2
+        11: bipush        12
+        13: if_icmpeq     22
+        16: iload_2
+        17: bipush        13
+        19: if_icmpne     35
+        22: aload_0
+        23: iload_2
+        24: putfield      #78                 // Field b:I
+        27: aload_0
+        28: iconst_0
+        29: putfield      #81                 // Field e:Z
+        32: goto          54
+        35: iload_2
+        36: bipush        18
+        38: if_icmpne     49
+        41: aload_0
+        42: iload_2
+        43: putfield      #79                 // Field c:I
+        46: goto          54
+        49: aload_0
+        50: iload_2
+        51: putfield      #60                 // Field a:I
+        54: aload_0
+        55: iconst_0
+        56: putfield      #80                 // Field d:Z
+        59: aload_0
+        60: getfield      #60                 // Field a:I
+        63: tableswitch   { // 1 to 20
+
+                       1: 156
+
+                       2: 156
+
+                       3: 163
+
+                       4: 177
+
+                       5: 177
+
+                       6: 183
+
+                       7: 197
+
+                       8: 328
+
+                       9: 362
+
+                      10: 345
+
+                      11: 362
+
+                      12: 362
+
+                      13: 362
+
+                      14: 362
+
+                      15: 362
+
+                      16: 362
+
+                      17: 345
+
+                      18: 362
+
+                      19: 351
+
+                      20: 357
+                 default: 362
+            }
+       156: aload_0
+       157: bipush        17
+       159: putfield      #83                 // Field g:I
+       162: return
+       163: aload_0
+       164: invokestatic  #110                // Method a/a.i:()S
+       167: putfield      #88                 // Field l:I
+       170: aload_0
+       171: bipush        20
+       173: putfield      #89                 // Field m:I
+       176: return
+       177: aload_0
+       178: iconst_0
+       179: putfield      #96                 // Field t:I
+       182: return
+       183: aload_0
+       184: iconst_0
+       185: putfield      #87                 // Field k:I
+       188: aload_0
+       189: iconst_2
+       190: invokestatic  #136                // Method a/e.a:(I)I
+       193: putfield      #100                // Field x:I
+       196: return
+       197: aload_0
+       198: iconst_0
+       199: putfield      #87                 // Field k:I
+       202: aload_0
+       203: aconst_null
+       204: putfield      #91                 // Field o:[I
+       207: aload_0
+       208: aconst_null
+       209: putfield      #92                 // Field p:[I
+       212: aload_0
+       213: invokestatic  #108                // Method a/a.g:()S
+       216: invokestatic  #109                // Method a/a.h:()S
+       219: imul
+       220: newarray       int
+       222: putfield      #91                 // Field o:[I
+       225: aload_0
+       226: aload_0
+       227: getfield      #91                 // Field o:[I
+       230: arraylength
+       231: newarray       int
+       233: putfield      #92                 // Field p:[I
+       236: iconst_0
+       237: istore_1
+       238: iload_1
+       239: aload_0
+       240: getfield      #91                 // Field o:[I
+       243: arraylength
+       244: if_icmpge     327
+       247: iload_1
+       248: invokestatic  #108                // Method a/a.g:()S
+       251: irem
+       252: bipush        10
+       254: idiv
+       255: iconst_2
+       256: irem
+       257: ifne          292
+       260: aload_0
+       261: getfield      #91                 // Field o:[I
+       264: iload_1
+       265: ldc           #1                  // int -2013265920
+       267: aload_0
+       268: getfield      #91                 // Field o:[I
+       271: iload_1
+       272: iaload
+       273: ldc           #4                  // int 16777215
+       275: iand
+       276: ior
+       277: iastore
+       278: aload_0
+       279: getfield      #92                 // Field p:[I
+       282: iload_1
+       283: dup2
+       284: iaload
+       285: ldc           #4                  // int 16777215
+       287: iand
+       288: iastore
+       289: goto          321
+       292: aload_0
+       293: getfield      #92                 // Field p:[I
+       296: iload_1
+       297: ldc           #1                  // int -2013265920
+       299: aload_0
+       300: getfield      #92                 // Field p:[I
+       303: iload_1
+       304: iaload
+       305: ldc           #4                  // int 16777215
+       307: iand
+       308: ior
+       309: iastore
+       310: aload_0
+       311: getfield      #91                 // Field o:[I
+       314: iload_1
+       315: dup2
+       316: iaload
+       317: ldc           #4                  // int 16777215
+       319: iand
+       320: iastore
+       321: iinc          1, 1
+       324: goto          238
+       327: return
+       328: aload_0
+       329: iconst_0
+       330: putfield      #87                 // Field k:I
+       333: getstatic     #102                // Field z:Lgame/k;
+       336: invokevirtual #151                // Method game/k.aw:()V
+       339: aload_0
+       340: iconst_0
+       341: invokespecial #123                // Method a:(I)V
+       344: return
+       345: aload_0
+       346: iconst_0
+       347: putfield      #87                 // Field k:I
+       350: return
+       351: aload_0
+       352: iconst_m1
+       353: invokespecial #127                // Method c:(I)V
+       356: return
+       357: aload_0
+       358: iconst_1
+       359: invokespecial #127                // Method c:(I)V
+       362: return
+        StackMap: length = 0xA7 (unknown attribute)
+         00 12 00 16 00 03 07 00 11 00 01 00 00 00 23 00
+         03 07 00 11 00 01 00 00 00 31 00 03 07 00 11 00
+         01 00 00 00 36 00 01 07 00 11 00 00 00 9C 00 01
+         07 00 11 00 00 00 A3 00 01 07 00 11 00 00 00 B1
+         00 01 07 00 11 00 00 00 B7 00 01 07 00 11 00 00
+         00 C5 00 01 07 00 11 00 00 00 EE 00 02 07 00 11
+         01 00 00 01 24 00 02 07 00 11 01 00 00 01 41 00
+         02 07 00 11 01 00 00 01 47 00 00 00 00 01 48 00
+         01 07 00 11 00 00 01 59 00 01 07 00 11 00 00 01
+         5F 00 01 07 00 11 00 00 01 65 00 01 07 00 11 00
+         00 01 6A 00 00 00 00
+
+  public final void a(int, int, int);
+    descriptor: (III)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=4, args_size=4
+         0: invokestatic  #133                // Method a/b/b.a:()La/b/b;
+         3: iconst_3
+         4: putfield      #103                // Field a/b/b.a:B
+         7: aload_0
+         8: iload_1
+         9: putfield      #36                 // Field C:I
+        12: aload_0
+        13: iload_2
+        14: putfield      #37                 // Field D:I
+        17: aload_0
+        18: iload_3
+        19: putfield      #38                 // Field E:I
+        22: return
+
+  public final void a(int, int, int, int, int);
+    descriptor: (IIIII)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=6, args_size=6
+         0: aload_0
+         1: iconst_0
+         2: putfield      #82                 // Field f:I
+         5: aload_0
+         6: iload_1
+         7: putfield      #40                 // Field G:I
+        10: aload_0
+        11: iload_2
+        12: putfield      #41                 // Field H:I
+        15: aload_0
+        16: iload_3
+        17: putfield      #42                 // Field I:I
+        20: aload_0
+        21: iload         4
+        23: putfield      #43                 // Field J:I
+        26: aload_0
+        27: iload         5
+        29: putfield      #44                 // Field K:I
+        32: return
+
+  public final void d(int, int);
+    descriptor: (II)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=3, args_size=3
+         0: aload_0
+         1: iload_1
+         2: putfield      #45                 // Field L:I
+         5: aload_0
+         6: iload_2
+         7: putfield      #46                 // Field M:I
+        10: return
+
+  public final void a(int, int, int, int);
+    descriptor: (IIII)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=5, args_size=5
+         0: aload_0
+         1: iload_1
+         2: putfield      #52                 // Field S:I
+         5: aload_0
+         6: iload_2
+         7: putfield      #53                 // Field T:I
+        10: aload_0
+        11: iload_3
+        12: putfield      #54                 // Field U:I
+        15: aload_0
+        16: iload         4
+        18: putfield      #51                 // Field R:I
+        21: return
+
+  public final void a(java.lang.String, int, int, int);
+    descriptor: (Ljava/lang/String;III)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=5, args_size=5
+         0: getstatic     #106                // Field game/e.k:B
+         3: iconst_1
+         4: if_icmpne     31
+         7: aload_0
+         8: ldc           #6                  // String /data/tex/
+        10: aload_1
+        11: invokestatic  #142                // Method a/e.b:(Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+        14: putfield      #47                 // Field N:Ljavax/microedition/lcdui/Image;
+        17: aload_0
+        18: aload_0
+        19: getfield      #47                 // Field N:Ljavax/microedition/lcdui/Image;
+        22: invokestatic  #119                // Method a/a/d.a:(Ljavax/microedition/lcdui/Image;)Ljavax/microedition/lcdui/Image;
+        25: putfield      #47                 // Field N:Ljavax/microedition/lcdui/Image;
+        28: goto          41
+        31: aload_0
+        32: ldc           #6                  // String /data/tex/
+        34: aload_1
+        35: invokestatic  #142                // Method a/e.b:(Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+        38: putfield      #47                 // Field N:Ljavax/microedition/lcdui/Image;
+        41: aload_0
+        42: new           #15                 // class a/a/c
+        45: dup
+        46: invokespecial #118                // Method a/a/c."<init>":()V
+        49: putfield      #48                 // Field O:La/a/c;
+        52: aload_0
+        53: aload_0
+        54: getfield      #47                 // Field N:Ljavax/microedition/lcdui/Image;
+        57: aload_0
+        58: getfield      #48                 // Field O:La/a/c;
+        61: invokestatic  #120                // Method a/a/d.a:(Ljavax/microedition/lcdui/Image;La/a/c;)La/a/c;
+        64: putfield      #48                 // Field O:La/a/c;
+        67: aload_0
+        68: iload_2
+        69: putfield      #49                 // Field P:I
+        72: aload_0
+        73: iload_3
+        74: putfield      #50                 // Field Q:I
+        77: aload_0
+        78: iload         4
+        80: putfield      #83                 // Field g:I
+        83: return
+        StackMap: length = 0x1E (unknown attribute)
+         00 02 00 1F 00 05 07 00 11 07 00 1C 01 01 01 00
+         00 00 29 00 05 07 00 11 00 01 01 01 00 00
+
+  public final void e();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=7, locals=1, args_size=1
+         0: aload_0
+         1: iconst_0
+         2: putfield      #87                 // Field k:I
+         5: bipush        29
+         7: anewarray     #11                 // class "[S"
+        10: dup
+        11: iconst_0
+        12: iconst_1
+        13: newarray       short
+        15: dup
+        16: iconst_0
+        17: bipush        7
+        19: sastore
+        20: aastore
+        21: dup
+        22: iconst_1
+        23: iconst_1
+        24: newarray       short
+        26: dup
+        27: iconst_0
+        28: bipush        8
+        30: sastore
+        31: aastore
+        32: dup
+        33: iconst_2
+        34: iconst_1
+        35: newarray       short
+        37: dup
+        38: iconst_0
+        39: bipush        10
+        41: sastore
+        42: aastore
+        43: dup
+        44: iconst_3
+        45: iconst_1
+        46: newarray       short
+        48: dup
+        49: iconst_0
+        50: bipush        12
+        52: sastore
+        53: aastore
+        54: dup
+        55: iconst_4
+        56: iconst_1
+        57: newarray       short
+        59: dup
+        60: iconst_0
+        61: bipush        16
+        63: sastore
+        64: aastore
+        65: dup
+        66: iconst_5
+        67: iconst_1
+        68: newarray       short
+        70: dup
+        71: iconst_0
+        72: bipush        18
+        74: sastore
+        75: aastore
+        76: dup
+        77: bipush        6
+        79: iconst_1
+        80: newarray       short
+        82: dup
+        83: iconst_0
+        84: bipush        20
+        86: sastore
+        87: aastore
+        88: dup
+        89: bipush        7
+        91: iconst_1
+        92: newarray       short
+        94: dup
+        95: iconst_0
+        96: bipush        20
+        98: sastore
+        99: aastore
+       100: dup
+       101: bipush        8
+       103: iconst_1
+       104: newarray       short
+       106: dup
+       107: iconst_0
+       108: bipush        20
+       110: sastore
+       111: aastore
+       112: dup
+       113: bipush        9
+       115: iconst_1
+       116: newarray       short
+       118: dup
+       119: iconst_0
+       120: bipush        20
+       122: sastore
+       123: aastore
+       124: dup
+       125: bipush        10
+       127: iconst_1
+       128: newarray       short
+       130: dup
+       131: iconst_0
+       132: bipush        20
+       134: sastore
+       135: aastore
+       136: dup
+       137: bipush        11
+       139: iconst_1
+       140: newarray       short
+       142: dup
+       143: iconst_0
+       144: bipush        20
+       146: sastore
+       147: aastore
+       148: dup
+       149: bipush        12
+       151: iconst_1
+       152: newarray       short
+       154: dup
+       155: iconst_0
+       156: bipush        20
+       158: sastore
+       159: aastore
+       160: dup
+       161: bipush        13
+       163: iconst_1
+       164: newarray       short
+       166: dup
+       167: iconst_0
+       168: bipush        20
+       170: sastore
+       171: aastore
+       172: dup
+       173: bipush        14
+       175: iconst_1
+       176: newarray       short
+       178: dup
+       179: iconst_0
+       180: bipush        20
+       182: sastore
+       183: aastore
+       184: dup
+       185: bipush        15
+       187: iconst_1
+       188: newarray       short
+       190: dup
+       191: iconst_0
+       192: bipush        20
+       194: sastore
+       195: aastore
+       196: dup
+       197: bipush        16
+       199: iconst_1
+       200: newarray       short
+       202: dup
+       203: iconst_0
+       204: bipush        20
+       206: sastore
+       207: aastore
+       208: dup
+       209: bipush        17
+       211: iconst_1
+       212: newarray       short
+       214: dup
+       215: iconst_0
+       216: bipush        20
+       218: sastore
+       219: aastore
+       220: dup
+       221: bipush        18
+       223: iconst_1
+       224: newarray       short
+       226: dup
+       227: iconst_0
+       228: bipush        20
+       230: sastore
+       231: aastore
+       232: dup
+       233: bipush        19
+       235: iconst_1
+       236: newarray       short
+       238: dup
+       239: iconst_0
+       240: bipush        20
+       242: sastore
+       243: aastore
+       244: dup
+       245: bipush        20
+       247: iconst_1
+       248: newarray       short
+       250: dup
+       251: iconst_0
+       252: bipush        20
+       254: sastore
+       255: aastore
+       256: dup
+       257: bipush        21
+       259: iconst_1
+       260: newarray       short
+       262: dup
+       263: iconst_0
+       264: bipush        20
+       266: sastore
+       267: aastore
+       268: dup
+       269: bipush        22
+       271: iconst_1
+       272: newarray       short
+       274: dup
+       275: iconst_0
+       276: bipush        20
+       278: sastore
+       279: aastore
+       280: dup
+       281: bipush        23
+       283: iconst_1
+       284: newarray       short
+       286: dup
+       287: iconst_0
+       288: bipush        20
+       290: sastore
+       291: aastore
+       292: dup
+       293: bipush        24
+       295: iconst_1
+       296: newarray       short
+       298: dup
+       299: iconst_0
+       300: bipush        20
+       302: sastore
+       303: aastore
+       304: dup
+       305: bipush        25
+       307: iconst_1
+       308: newarray       short
+       310: dup
+       311: iconst_0
+       312: bipush        20
+       314: sastore
+       315: aastore
+       316: dup
+       317: bipush        26
+       319: bipush        8
+       321: newarray       short
+       323: dup
+       324: iconst_0
+       325: sipush        200
+       328: sastore
+       329: dup
+       330: iconst_1
+       331: sipush        200
+       334: sastore
+       335: dup
+       336: iconst_2
+       337: bipush        100
+       339: sastore
+       340: dup
+       341: iconst_3
+       342: bipush        100
+       344: sastore
+       345: dup
+       346: iconst_4
+       347: bipush        50
+       349: sastore
+       350: dup
+       351: iconst_5
+       352: bipush        50
+       354: sastore
+       355: dup
+       356: bipush        6
+       358: iconst_0
+       359: sastore
+       360: dup
+       361: bipush        7
+       363: iconst_0
+       364: sastore
+       365: aastore
+       366: dup
+       367: bipush        27
+       369: bipush        10
+       371: newarray       short
+       373: dup
+       374: iconst_0
+       375: bipush        38
+       377: sastore
+       378: dup
+       379: iconst_1
+       380: bipush        38
+       382: sastore
+       383: dup
+       384: iconst_2
+       385: bipush        39
+       387: sastore
+       388: dup
+       389: iconst_3
+       390: bipush        39
+       392: sastore
+       393: dup
+       394: iconst_4
+       395: bipush        40
+       397: sastore
+       398: dup
+       399: iconst_5
+       400: bipush        40
+       402: sastore
+       403: dup
+       404: bipush        6
+       406: bipush        41
+       408: sastore
+       409: dup
+       410: bipush        7
+       412: bipush        41
+       414: sastore
+       415: dup
+       416: bipush        8
+       418: bipush        42
+       420: sastore
+       421: dup
+       422: bipush        9
+       424: bipush        42
+       426: sastore
+       427: aastore
+       428: dup
+       429: bipush        28
+       431: bipush        11
+       433: newarray       short
+       435: dup
+       436: iconst_0
+       437: bipush        43
+       439: sastore
+       440: dup
+       441: iconst_1
+       442: bipush        43
+       444: sastore
+       445: dup
+       446: iconst_2
+       447: bipush        44
+       449: sastore
+       450: dup
+       451: iconst_3
+       452: bipush        44
+       454: sastore
+       455: dup
+       456: iconst_4
+       457: bipush        45
+       459: sastore
+       460: dup
+       461: iconst_5
+       462: bipush        45
+       464: sastore
+       465: dup
+       466: bipush        6
+       468: bipush        46
+       470: sastore
+       471: dup
+       472: bipush        7
+       474: bipush        46
+       476: sastore
+       477: dup
+       478: bipush        8
+       480: bipush        47
+       482: sastore
+       483: dup
+       484: bipush        9
+       486: bipush        47
+       488: sastore
+       489: dup
+       490: bipush        10
+       492: bipush        48
+       494: sastore
+       495: aastore
+       496: putstatic     #34                 // Field A:[[S
+       499: getstatic     #102                // Field z:Lgame/k;
+       502: invokevirtual #153                // Method game/k.v:()V
+       505: aload_0
+       506: iconst_0
+       507: invokespecial #123                // Method a:(I)V
+       510: return
+
+  public final void a(int, int, byte, byte, javax.microedition.lcdui.Image, java.lang.String[]);
+    descriptor: (IIBBLjavax/microedition/lcdui/Image;[Ljava/lang/String;)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=7, args_size=7
+         0: aload_0
+         1: iload_1
+         2: putfield      #86                 // Field j:I
+         5: aload_0
+         6: getfield      #60                 // Field a:I
+         9: bipush        17
+        11: if_icmpne     22
+        14: aload_0
+        15: getfield      #52                 // Field S:I
+        18: ifne          22
+        21: return
+        22: aload_0
+        23: iconst_m1
+        24: putfield      #60                 // Field a:I
+        27: aload_0
+        28: getfield      #86                 // Field j:I
+        31: bipush        16
+        33: if_icmpge     37
+        36: return
+        37: aload_0
+        38: iload_3
+        39: putfield      #69                 // Field ai:B
+        42: aload_0
+        43: iload_1
+        44: putfield      #73                 // Field am:I
+        47: aload_0
+        48: iconst_0
+        49: putfield      #74                 // Field an:I
+        52: aload_0
+        53: iload         4
+        55: putfield      #75                 // Field ao:B
+        58: aload_0
+        59: aload         5
+        61: putfield      #71                 // Field ak:Ljavax/microedition/lcdui/Image;
+        64: aload_0
+        65: aconst_null
+        66: putfield      #70                 // Field aj:[Ljavax/microedition/lcdui/Image;
+        69: aload_0
+        70: aload         6
+        72: arraylength
+        73: anewarray     #30                 // class javax/microedition/lcdui/Image
+        76: putfield      #70                 // Field aj:[Ljavax/microedition/lcdui/Image;
+        79: iconst_0
+        80: istore_1
+        81: iload_1
+        82: aload         6
+        84: arraylength
+        85: if_icmpge     109
+        88: aload_0
+        89: getfield      #70                 // Field aj:[Ljavax/microedition/lcdui/Image;
+        92: iload_1
+        93: ldc           #6                  // String /data/tex/
+        95: aload         6
+        97: iload_1
+        98: aaload
+        99: invokestatic  #142                // Method a/e.b:(Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+       102: aastore
+       103: iinc          1, 1
+       106: goto          81
+       109: aload_0
+       110: iload_3
+       111: iconst_5
+       112: multianewarray #12,  2            // class "[[I"
+       116: putfield      #72                 // Field al:[[I
+       119: iconst_0
+       120: istore_1
+       121: iload_1
+       122: iload_3
+       123: if_icmpge     137
+       126: aload_0
+       127: iload_1
+       128: invokespecial #125                // Method b:(I)V
+       131: iinc          1, 1
+       134: goto          121
+       137: return
+        StackMap: length = 0x57 (unknown attribute)
+         00 06 00 16 00 07 07 00 11 01 00 01 01 07 00 1E
+         07 00 0A 00 00 00 25 00 07 07 00 11 01 00 01 01
+         07 00 1E 07 00 0A 00 00 00 51 00 07 07 00 11 01
+         00 01 00 00 07 00 0A 00 00 00 6D 00 04 07 00 11
+         00 00 01 00 00 00 79 00 04 07 00 11 01 00 01 00
+         00 00 89 00 00 00 00
+
+  public final void b(javax.microedition.lcdui.Graphics);
+    descriptor: (Ljavax/microedition/lcdui/Graphics;)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=4, args_size=2
+         0: aload_0
+         1: getfield      #86                 // Field j:I
+         4: bipush        16
+         6: if_icmpge     10
+         9: return
+        10: aload_0
+        11: getfield      #71                 // Field ak:Ljavax/microedition/lcdui/Image;
+        14: ifnonnull     37
+        17: aload_1
+        18: iconst_0
+        19: invokevirtual #161                // Method javax/microedition/lcdui/Graphics.setColor:(I)V
+        22: aload_1
+        23: iconst_0
+        24: iconst_0
+        25: invokestatic  #108                // Method a/a.g:()S
+        28: invokestatic  #109                // Method a/a.h:()S
+        31: invokevirtual #160                // Method javax/microedition/lcdui/Graphics.fillRect:(IIII)V
+        34: goto          76
+        37: aload_0
+        38: getfield      #71                 // Field ak:Ljavax/microedition/lcdui/Image;
+        41: invokevirtual #163                // Method javax/microedition/lcdui/Image.getWidth:()I
+        44: istore_2
+        45: iconst_0
+        46: istore_3
+        47: iload_3
+        48: invokestatic  #108                // Method a/a.g:()S
+        51: iload_2
+        52: idiv
+        53: if_icmpge     76
+        56: aload_1
+        57: aload_0
+        58: getfield      #71                 // Field ak:Ljavax/microedition/lcdui/Image;
+        61: iload_3
+        62: iload_2
+        63: imul
+        64: iconst_0
+        65: bipush        20
+        67: invokevirtual #157                // Method javax/microedition/lcdui/Graphics.drawImage:(Ljavax/microedition/lcdui/Image;III)V
+        70: iinc          3, 1
+        73: goto          47
+        76: aload_0
+        77: iconst_0
+        78: putfield      #77                 // Field aq:Z
+        81: return
+        StackMap: length = 0x31 (unknown attribute)
+         00 04 00 0A 00 02 07 00 11 07 00 1D 00 00 00 25
+         00 02 07 00 11 07 00 1D 00 00 00 2F 00 04 07 00
+         11 07 00 1D 01 01 00 00 00 4C 00 01 07 00 11 00
+         00
+
+  public final void c(javax.microedition.lcdui.Graphics);
+    descriptor: (Ljavax/microedition/lcdui/Graphics;)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=3, args_size=2
+         0: aload_0
+         1: getfield      #86                 // Field j:I
+         4: bipush        16
+         6: if_icmpge     17
+         9: aload_0
+        10: getfield      #77                 // Field aq:Z
+        13: ifne          17
+        16: return
+        17: iconst_0
+        18: istore_2
+        19: iload_2
+        20: aload_0
+        21: getfield      #69                 // Field ai:B
+        24: if_icmpge     464
+        27: aload_0
+        28: getfield      #72                 // Field al:[[I
+        31: iload_2
+        32: aaload
+        33: iconst_1
+        34: iaload
+        35: invokestatic  #108                // Method a/a.g:()S
+        38: if_icmpge     90
+        41: aload_0
+        42: getfield      #72                 // Field al:[[I
+        45: iload_2
+        46: aaload
+        47: iconst_2
+        48: iaload
+        49: invokestatic  #109                // Method a/a.h:()S
+        52: if_icmpge     90
+        55: aload_1
+        56: aload_0
+        57: getfield      #70                 // Field aj:[Ljavax/microedition/lcdui/Image;
+        60: aload_0
+        61: getfield      #72                 // Field al:[[I
+        64: iload_2
+        65: aaload
+        66: iconst_0
+        67: iaload
+        68: aaload
+        69: aload_0
+        70: getfield      #72                 // Field al:[[I
+        73: iload_2
+        74: aaload
+        75: iconst_1
+        76: iaload
+        77: aload_0
+        78: getfield      #72                 // Field al:[[I
+        81: iload_2
+        82: aaload
+        83: iconst_2
+        84: iaload
+        85: bipush        20
+        87: invokevirtual #157                // Method javax/microedition/lcdui/Graphics.drawImage:(Ljavax/microedition/lcdui/Image;III)V
+        90: aload_0
+        91: getfield      #75                 // Field ao:B
+        94: tableswitch   { // 0 to 7
+
+                       0: 140
+
+                       1: 162
+
+                       2: 203
+
+                       3: 225
+
+                       4: 266
+
+                       5: 288
+
+                       6: 329
+
+                       7: 351
+                 default: 389
+            }
+       140: aload_0
+       141: getfield      #72                 // Field al:[[I
+       144: iload_2
+       145: aaload
+       146: iconst_2
+       147: dup2
+       148: iaload
+       149: aload_0
+       150: getfield      #72                 // Field al:[[I
+       153: iload_2
+       154: aaload
+       155: iconst_3
+       156: iaload
+       157: isub
+       158: iastore
+       159: goto          389
+       162: aload_0
+       163: getfield      #72                 // Field al:[[I
+       166: iload_2
+       167: aaload
+       168: iconst_1
+       169: dup2
+       170: iaload
+       171: aload_0
+       172: getfield      #72                 // Field al:[[I
+       175: iload_2
+       176: aaload
+       177: iconst_3
+       178: iaload
+       179: iadd
+       180: iastore
+       181: aload_0
+       182: getfield      #72                 // Field al:[[I
+       185: iload_2
+       186: aaload
+       187: iconst_2
+       188: dup2
+       189: iaload
+       190: aload_0
+       191: getfield      #72                 // Field al:[[I
+       194: iload_2
+       195: aaload
+       196: iconst_3
+       197: iaload
+       198: isub
+       199: iastore
+       200: goto          389
+       203: aload_0
+       204: getfield      #72                 // Field al:[[I
+       207: iload_2
+       208: aaload
+       209: iconst_1
+       210: dup2
+       211: iaload
+       212: aload_0
+       213: getfield      #72                 // Field al:[[I
+       216: iload_2
+       217: aaload
+       218: iconst_3
+       219: iaload
+       220: iadd
+       221: iastore
+       222: goto          389
+       225: aload_0
+       226: getfield      #72                 // Field al:[[I
+       229: iload_2
+       230: aaload
+       231: iconst_1
+       232: dup2
+       233: iaload
+       234: aload_0
+       235: getfield      #72                 // Field al:[[I
+       238: iload_2
+       239: aaload
+       240: iconst_3
+       241: iaload
+       242: iadd
+       243: iastore
+       244: aload_0
+       245: getfield      #72                 // Field al:[[I
+       248: iload_2
+       249: aaload
+       250: iconst_2
+       251: dup2
+       252: iaload
+       253: aload_0
+       254: getfield      #72                 // Field al:[[I
+       257: iload_2
+       258: aaload
+       259: iconst_3
+       260: iaload
+       261: iadd
+       262: iastore
+       263: goto          389
+       266: aload_0
+       267: getfield      #72                 // Field al:[[I
+       270: iload_2
+       271: aaload
+       272: iconst_2
+       273: dup2
+       274: iaload
+       275: aload_0
+       276: getfield      #72                 // Field al:[[I
+       279: iload_2
+       280: aaload
+       281: iconst_3
+       282: iaload
+       283: iadd
+       284: iastore
+       285: goto          389
+       288: aload_0
+       289: getfield      #72                 // Field al:[[I
+       292: iload_2
+       293: aaload
+       294: iconst_1
+       295: dup2
+       296: iaload
+       297: aload_0
+       298: getfield      #72                 // Field al:[[I
+       301: iload_2
+       302: aaload
+       303: iconst_3
+       304: iaload
+       305: isub
+       306: iastore
+       307: aload_0
+       308: getfield      #72                 // Field al:[[I
+       311: iload_2
+       312: aaload
+       313: iconst_2
+       314: dup2
+       315: iaload
+       316: aload_0
+       317: getfield      #72                 // Field al:[[I
+       320: iload_2
+       321: aaload
+       322: iconst_3
+       323: iaload
+       324: iadd
+       325: iastore
+       326: goto          389
+       329: aload_0
+       330: getfield      #72                 // Field al:[[I
+       333: iload_2
+       334: aaload
+       335: iconst_1
+       336: dup2
+       337: iaload
+       338: aload_0
+       339: getfield      #72                 // Field al:[[I
+       342: iload_2
+       343: aaload
+       344: iconst_3
+       345: iaload
+       346: isub
+       347: iastore
+       348: goto          389
+       351: aload_0
+       352: getfield      #72                 // Field al:[[I
+       355: iload_2
+       356: aaload
+       357: iconst_1
+       358: dup2
+       359: iaload
+       360: aload_0
+       361: getfield      #72                 // Field al:[[I
+       364: iload_2
+       365: aaload
+       366: iconst_3
+       367: iaload
+       368: isub
+       369: iastore
+       370: aload_0
+       371: getfield      #72                 // Field al:[[I
+       374: iload_2
+       375: aaload
+       376: iconst_2
+       377: dup2
+       378: iaload
+       379: aload_0
+       380: getfield      #72                 // Field al:[[I
+       383: iload_2
+       384: aaload
+       385: iconst_3
+       386: iaload
+       387: isub
+       388: iastore
+       389: aload_0
+       390: getfield      #72                 // Field al:[[I
+       393: iload_2
+       394: aaload
+       395: iconst_1
+       396: iaload
+       397: aload_0
+       398: getfield      #73                 // Field am:I
+       401: aload_0
+       402: getfield      #70                 // Field aj:[Ljavax/microedition/lcdui/Image;
+       405: aload_0
+       406: getfield      #72                 // Field al:[[I
+       409: iload_2
+       410: aaload
+       411: iconst_0
+       412: iaload
+       413: aaload
+       414: invokevirtual #163                // Method javax/microedition/lcdui/Image.getWidth:()I
+       417: isub
+       418: if_icmplt     453
+       421: aload_0
+       422: getfield      #72                 // Field al:[[I
+       425: iload_2
+       426: aaload
+       427: iconst_2
+       428: iaload
+       429: aload_0
+       430: getfield      #74                 // Field an:I
+       433: aload_0
+       434: getfield      #70                 // Field aj:[Ljavax/microedition/lcdui/Image;
+       437: aload_0
+       438: getfield      #72                 // Field al:[[I
+       441: iload_2
+       442: aaload
+       443: iconst_0
+       444: iaload
+       445: aaload
+       446: invokevirtual #162                // Method javax/microedition/lcdui/Image.getHeight:()I
+       449: isub
+       450: if_icmpge     458
+       453: aload_0
+       454: iload_2
+       455: invokespecial #125                // Method b:(I)V
+       458: iinc          2, 1
+       461: goto          19
+       464: return
+        StackMap: length = 0xBD (unknown attribute)
+         00 0F 00 11 00 02 07 00 11 07 00 1D 00 00 00 13
+         00 03 07 00 11 07 00 1D 01 00 00 00 5A 00 03 07
+         00 11 07 00 1D 01 00 00 00 8C 00 03 07 00 11 07
+         00 1D 01 00 00 00 A2 00 03 07 00 11 07 00 1D 01
+         00 00 00 CB 00 03 07 00 11 07 00 1D 01 00 00 00
+         E1 00 03 07 00 11 07 00 1D 01 00 00 01 0A 00 03
+         07 00 11 07 00 1D 01 00 00 01 20 00 03 07 00 11
+         07 00 1D 01 00 00 01 49 00 03 07 00 11 07 00 1D
+         01 00 00 01 5F 00 03 07 00 11 07 00 1D 01 00 00
+         01 85 00 03 07 00 11 07 00 1D 01 00 00 01 C5 00
+         03 07 00 11 07 00 1D 01 00 00 01 CA 00 03 07 00
+         11 07 00 1D 01 00 00 01 D0 00 00 00 00
+
+  static {};
+    descriptor: ()V
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=7, locals=0, args_size=0
+         0: aconst_null
+         1: putstatic     #34                 // Field A:[[S
+         4: iconst_0
+         5: putstatic     #56                 // Field W:I
+         8: iconst_5
+         9: newarray       int
+        11: putstatic     #57                 // Field X:[I
+        14: bipush        8
+        16: newarray       byte
+        18: dup
+        19: iconst_0
+        20: iconst_0
+        21: bastore
+        22: dup
+        23: iconst_1
+        24: iconst_5
+        25: bastore
+        26: dup
+        27: iconst_2
+        28: iconst_3
+        29: bastore
+        30: dup
+        31: iconst_3
+        32: bipush        6
+        34: bastore
+        35: dup
+        36: iconst_4
+        37: iconst_2
+        38: bastore
+        39: dup
+        40: iconst_5
+        41: bipush        7
+        43: bastore
+        44: dup
+        45: bipush        6
+        47: iconst_1
+        48: bastore
+        49: bipush        7
+        51: iconst_4
+        52: bastore
+        53: iconst_4
+        54: anewarray     #9                  // class "[I"
+        57: dup
+        58: iconst_0
+        59: iconst_2
+        60: newarray       int
+        62: dup
+        63: iconst_0
+        64: iconst_1
+        65: iastore
+        66: dup
+        67: iconst_1
+        68: iconst_3
+        69: iastore
+        70: aastore
+        71: dup
+        72: iconst_1
+        73: iconst_2
+        74: newarray       int
+        76: dup
+        77: iconst_0
+        78: iconst_1
+        79: iastore
+        80: dup
+        81: iconst_1
+        82: iconst_4
+        83: iastore
+        84: aastore
+        85: dup
+        86: iconst_2
+        87: iconst_2
+        88: newarray       int
+        90: dup
+        91: iconst_0
+        92: iconst_2
+        93: iastore
+        94: dup
+        95: iconst_1
+        96: iconst_5
+        97: iastore
+        98: aastore
+        99: dup
+       100: iconst_3
+       101: iconst_2
+       102: newarray       int
+       104: dup
+       105: iconst_0
+       106: iconst_2
+       107: iastore
+       108: dup
+       109: iconst_1
+       110: bipush        6
+       112: iastore
+       113: aastore
+       114: putstatic     #68                 // Field ah:[[I
+       117: return
+}

@@ -1,0 +1,2751 @@
+Classfile <original-s60-classes>/a/b/g.class
+  Last modified Feb 1, 2013; size 7820 bytes
+  SHA-256 checksum 13aef3d1ef1e8688d6cf6cdc0ef01b3238d3b64640c6d68e64bb8bd54d8bdba6
+public final class a.b.g
+  minor version: 0
+  major version: 47
+  flags: (0x0031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER
+  this_class: #5                          // a/b/g
+  super_class: #8                         // java/lang/Object
+  interfaces: 0, fields: 15, methods: 26, attributes: 0
+Constant pool:
+    #1 = Class              #119          // "[I"
+    #2 = Class              #124          // a/a/d
+    #3 = Class              #125          // a/b/c
+    #4 = Class              #126          // a/b/f
+    #5 = Class              #127          // a/b/g
+    #6 = Class              #128          // a/b/h
+    #7 = Class              #136          // game/e
+    #8 = Class              #140          // java/lang/Object
+    #9 = Class              #141          // javax/microedition/lcdui/Graphics
+   #10 = Class              #142          // javax/microedition/lcdui/Image
+   #11 = Fieldref           #3.#61        // a/b/c.a:[[S
+   #12 = Fieldref           #5.#60        // a/b/g.a:I
+   #13 = Fieldref           #5.#66        // a/b/g.b:B
+   #14 = Fieldref           #5.#69        // a/b/g.c:[I
+   #15 = Fieldref           #5.#72        // a/b/g.d:[I
+   #16 = Fieldref           #5.#75        // a/b/g.e:[I
+   #17 = Fieldref           #5.#77        // a/b/g.f:[I
+   #18 = Fieldref           #5.#80        // a/b/g.g:[Ljavax/microedition/lcdui/Image;
+   #19 = Fieldref           #5.#81        // a/b/g.h:La/b/h;
+   #20 = Fieldref           #5.#82        // a/b/g.i:[I
+   #21 = Fieldref           #5.#83        // a/b/g.j:I
+   #22 = Fieldref           #5.#85        // a/b/g.k:I
+   #23 = Fieldref           #5.#86        // a/b/g.l:B
+   #24 = Fieldref           #5.#87        // a/b/g.m:I
+   #25 = Fieldref           #5.#88        // a/b/g.n:I
+   #26 = Fieldref           #5.#89        // a/b/g.o:Z
+   #27 = Fieldref           #6.#67        // a/b/h.b:[S
+   #28 = Fieldref           #6.#70        // a/b/h.c:[[S
+   #29 = Fieldref           #6.#73        // a/b/h.d:[[S
+   #30 = Fieldref           #6.#76        // a/b/h.e:[[S
+   #31 = Fieldref           #6.#78        // a/b/h.f:[[S
+   #32 = Fieldref           #6.#79        // a/b/h.g:Z
+   #33 = Fieldref           #7.#84        // game/e.k:B
+   #34 = Methodref          #2.#58        // a/a/d.a:(Ljavax/microedition/lcdui/Image;)Ljavax/microedition/lcdui/Image;
+   #35 = Methodref          #2.#59        // a/a/d.a:(Ljavax/microedition/lcdui/Image;I)Ljavax/microedition/lcdui/Image;
+   #36 = Methodref          #3.#64        // a/b/c.b:(I)Ljavax/microedition/lcdui/Image;
+   #37 = Methodref          #3.#68        // a/b/c.c:(I)V
+   #38 = Methodref          #3.#71        // a/b/c.d:(I)Z
+   #39 = Methodref          #4.#63        // a/b/f.b:(I)La/b/h;
+   #40 = Methodref          #4.#68        // a/b/f.c:(I)V
+   #41 = Methodref          #4.#71        // a/b/f.d:(I)Z
+   #42 = Methodref          #5.#53        // a/b/g.a:(BBZ)Z
+   #43 = Methodref          #5.#54        // a/b/g.a:(IIIII[I)[I
+   #44 = Methodref          #5.#55        // a/b/g.a:(IZ)Z
+   #45 = Methodref          #5.#56        // a/b/g.a:(Ljavax/microedition/lcdui/Graphics;IIIBI)V
+   #46 = Methodref          #5.#57        // a/b/g.a:(Ljavax/microedition/lcdui/Graphics;IIIII)V
+   #47 = Methodref          #5.#62        // a/b/g.b:()V
+   #48 = Methodref          #5.#65        // a/b/g.b:(IB)[I
+   #49 = Methodref          #5.#68        // a/b/g.c:(I)V
+   #50 = Methodref          #8.#52        // java/lang/Object."<init>":()V
+   #51 = Methodref          #9.#74        // javax/microedition/lcdui/Graphics.drawRegion:(Ljavax/microedition/lcdui/Image;IIIIIIII)V
+   #52 = NameAndType        #112:#92      // "<init>":()V
+   #53 = NameAndType        #123:#96      // a:(BBZ)Z
+   #54 = NameAndType        #123:#102     // a:(IIIII[I)[I
+   #55 = NameAndType        #123:#104     // a:(IZ)Z
+   #56 = NameAndType        #123:#106     // a:(Ljavax/microedition/lcdui/Graphics;IIIBI)V
+   #57 = NameAndType        #123:#107     // a:(Ljavax/microedition/lcdui/Graphics;IIIII)V
+   #58 = NameAndType        #123:#108     // a:(Ljavax/microedition/lcdui/Image;)Ljavax/microedition/lcdui/Image;
+   #59 = NameAndType        #123:#109     // a:(Ljavax/microedition/lcdui/Image;I)Ljavax/microedition/lcdui/Image;
+   #60 = NameAndType        #123:#115     // a:I
+   #61 = NameAndType        #123:#122     // a:[[S
+   #62 = NameAndType        #129:#92      // b:()V
+   #63 = NameAndType        #129:#97      // b:(I)La/b/h;
+   #64 = NameAndType        #129:#98      // b:(I)Ljavax/microedition/lcdui/Image;
+   #65 = NameAndType        #129:#101     // b:(IB)[I
+   #66 = NameAndType        #129:#113     // b:B
+   #67 = NameAndType        #129:#121     // b:[S
+   #68 = NameAndType        #130:#99      // c:(I)V
+   #69 = NameAndType        #130:#119     // c:[I
+   #70 = NameAndType        #130:#122     // c:[[S
+   #71 = NameAndType        #131:#100     // d:(I)Z
+   #72 = NameAndType        #131:#119     // d:[I
+   #73 = NameAndType        #131:#122     // d:[[S
+   #74 = NameAndType        #132:#110     // drawRegion:(Ljavax/microedition/lcdui/Image;IIIIIIII)V
+   #75 = NameAndType        #133:#119     // e:[I
+   #76 = NameAndType        #133:#122     // e:[[S
+   #77 = NameAndType        #134:#119     // f:[I
+   #78 = NameAndType        #134:#122     // f:[[S
+   #79 = NameAndType        #135:#118     // g:Z
+   #80 = NameAndType        #135:#120     // g:[Ljavax/microedition/lcdui/Image;
+   #81 = NameAndType        #137:#116     // h:La/b/h;
+   #82 = NameAndType        #138:#119     // i:[I
+   #83 = NameAndType        #139:#115     // j:I
+   #84 = NameAndType        #143:#113     // k:B
+   #85 = NameAndType        #143:#115     // k:I
+   #86 = NameAndType        #144:#113     // l:B
+   #87 = NameAndType        #145:#115     // m:I
+   #88 = NameAndType        #146:#115     // n:I
+   #89 = NameAndType        #147:#118     // o:Z
+   #90 = Utf8               ()B
+   #91 = Utf8               ()I
+   #92 = Utf8               ()V
+   #93 = Utf8               ()Z
+   #94 = Utf8               ()[S
+   #95 = Utf8               (BB)V
+   #96 = Utf8               (BBZ)Z
+   #97 = Utf8               (I)La/b/h;
+   #98 = Utf8               (I)Ljavax/microedition/lcdui/Image;
+   #99 = Utf8               (I)V
+  #100 = Utf8               (I)Z
+  #101 = Utf8               (IB)[I
+  #102 = Utf8               (IIIII[I)[I
+  #103 = Utf8               (IIZ)V
+  #104 = Utf8               (IZ)Z
+  #105 = Utf8               (Ljavax/microedition/lcdui/Graphics;IIB)V
+  #106 = Utf8               (Ljavax/microedition/lcdui/Graphics;IIIBI)V
+  #107 = Utf8               (Ljavax/microedition/lcdui/Graphics;IIIII)V
+  #108 = Utf8               (Ljavax/microedition/lcdui/Image;)Ljavax/microedition/lcdui/Image;
+  #109 = Utf8               (Ljavax/microedition/lcdui/Image;I)Ljavax/microedition/lcdui/Image;
+  #110 = Utf8               (Ljavax/microedition/lcdui/Image;IIIIIIII)V
+  #111 = Utf8               <clinit>
+  #112 = Utf8               <init>
+  #113 = Utf8               B
+  #114 = Utf8               Code
+  #115 = Utf8               I
+  #116 = Utf8               La/b/h;
+  #117 = Utf8               StackMap
+  #118 = Utf8               Z
+  #119 = Utf8               [I
+  #120 = Utf8               [Ljavax/microedition/lcdui/Image;
+  #121 = Utf8               [S
+  #122 = Utf8               [[S
+  #123 = Utf8               a
+  #124 = Utf8               a/a/d
+  #125 = Utf8               a/b/c
+  #126 = Utf8               a/b/f
+  #127 = Utf8               a/b/g
+  #128 = Utf8               a/b/h
+  #129 = Utf8               b
+  #130 = Utf8               c
+  #131 = Utf8               d
+  #132 = Utf8               drawRegion
+  #133 = Utf8               e
+  #134 = Utf8               f
+  #135 = Utf8               g
+  #136 = Utf8               game/e
+  #137 = Utf8               h
+  #138 = Utf8               i
+  #139 = Utf8               j
+  #140 = Utf8               java/lang/Object
+  #141 = Utf8               javax/microedition/lcdui/Graphics
+  #142 = Utf8               javax/microedition/lcdui/Image
+  #143 = Utf8               k
+  #144 = Utf8               l
+  #145 = Utf8               m
+  #146 = Utf8               n
+  #147 = Utf8               o
+{
+  public int a;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  protected byte b;
+    descriptor: B
+    flags: (0x0004) ACC_PROTECTED
+
+  public a.b.g();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #50                 // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: iconst_1
+         6: putfield      #26                 // Field o:Z
+         9: return
+
+  public final boolean a(int, boolean);
+    descriptor: (IZ)Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=4, args_size=3
+         0: aload_0
+         1: getstatic     #11                 // Field a/b/c.a:[[S
+         4: iload_1
+         5: aaload
+         6: arraylength
+         7: iconst_1
+         8: isub
+         9: newarray       int
+        11: putfield      #20                 // Field i:[I
+        14: aload_0
+        15: getstatic     #11                 // Field a/b/c.a:[[S
+        18: iload_1
+        19: aaload
+        20: arraylength
+        21: iconst_1
+        22: isub
+        23: anewarray     #10                 // class javax/microedition/lcdui/Image
+        26: putfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        29: iconst_0
+        30: istore_3
+        31: iload_3
+        32: aload_0
+        33: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        36: arraylength
+        37: if_icmpge     76
+        40: aload_0
+        41: getfield      #20                 // Field i:[I
+        44: iload_3
+        45: getstatic     #11                 // Field a/b/c.a:[[S
+        48: iload_1
+        49: aaload
+        50: iload_3
+        51: iconst_1
+        52: iadd
+        53: saload
+        54: iastore
+        55: aload_0
+        56: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        59: iload_3
+        60: aload_0
+        61: getfield      #20                 // Field i:[I
+        64: iload_3
+        65: iaload
+        66: invokestatic  #36                 // Method a/b/c.b:(I)Ljavax/microedition/lcdui/Image;
+        69: aastore
+        70: iinc          3, 1
+        73: goto          31
+        76: aload_0
+        77: iload_1
+        78: putfield      #12                 // Field a:I
+        81: aload_0
+        82: getstatic     #11                 // Field a/b/c.a:[[S
+        85: iload_1
+        86: aaload
+        87: iconst_0
+        88: saload
+        89: invokestatic  #39                 // Method a/b/f.b:(I)La/b/h;
+        92: putfield      #19                 // Field h:La/b/h;
+        95: aload_0
+        96: getfield      #19                 // Field h:La/b/h;
+        99: iload_2
+       100: putfield      #32                 // Field a/b/h.g:Z
+       103: aload_0
+       104: iconst_0
+       105: invokespecial #49                 // Method c:(I)V
+       108: iconst_1
+       109: ireturn
+        StackMap: length = 0x19 (unknown attribute)
+         00 02 00 1F 00 04 07 00 05 01 01 01 00 00 00 4C
+         00 03 07 00 05 01 01 00 00
+
+  public final void a();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=2, args_size=1
+         0: iconst_0
+         1: istore_1
+         2: iload_1
+         3: aload_0
+         4: getfield      #20                 // Field i:[I
+         7: arraylength
+         8: if_icmpge     33
+        11: aload_0
+        12: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        15: iload_1
+        16: aconst_null
+        17: aastore
+        18: aload_0
+        19: getfield      #20                 // Field i:[I
+        22: iload_1
+        23: iaload
+        24: invokestatic  #37                 // Method a/b/c.c:(I)V
+        27: iinc          1, 1
+        30: goto          2
+        33: aload_0
+        34: aconst_null
+        35: putfield      #20                 // Field i:[I
+        38: aload_0
+        39: aconst_null
+        40: putfield      #19                 // Field h:La/b/h;
+        43: aload_0
+        44: getfield      #12                 // Field a:I
+        47: invokestatic  #40                 // Method a/b/f.c:(I)V
+        50: return
+        StackMap: length = 0x15 (unknown attribute)
+         00 02 00 02 00 02 07 00 05 01 00 00 00 21 00 01
+         07 00 05 00 00
+
+  public final void b();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=2, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field i:[I
+         4: ifnonnull     8
+         7: return
+         8: iconst_0
+         9: istore_1
+        10: iload_1
+        11: aload_0
+        12: getfield      #20                 // Field i:[I
+        15: arraylength
+        16: if_icmpge     42
+        19: aload_0
+        20: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        23: iload_1
+        24: aconst_null
+        25: aastore
+        26: aload_0
+        27: getfield      #20                 // Field i:[I
+        30: iload_1
+        31: iaload
+        32: invokestatic  #38                 // Method a/b/c.d:(I)Z
+        35: pop
+        36: iinc          1, 1
+        39: goto          10
+        42: aload_0
+        43: aconst_null
+        44: putfield      #20                 // Field i:[I
+        47: aload_0
+        48: aconst_null
+        49: putfield      #19                 // Field h:La/b/h;
+        52: aload_0
+        53: getfield      #12                 // Field a:I
+        56: invokestatic  #41                 // Method a/b/f.d:(I)Z
+        59: pop
+        60: return
+        StackMap: length = 0x1E (unknown attribute)
+         00 03 00 08 00 01 07 00 05 00 00 00 0A 00 02 07
+         00 05 01 00 00 00 2A 00 01 07 00 05 00 00
+
+  public final void a(int, int, boolean);
+    descriptor: (IIZ)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=4, locals=4, args_size=4
+         0: aload_0
+         1: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+         4: iload_1
+         5: aconst_null
+         6: aastore
+         7: iload_3
+         8: ifeq          24
+        11: aload_0
+        12: getfield      #20                 // Field i:[I
+        15: iload_1
+        16: iaload
+        17: invokestatic  #38                 // Method a/b/c.d:(I)Z
+        20: pop
+        21: goto          33
+        24: aload_0
+        25: getfield      #20                 // Field i:[I
+        28: iload_1
+        29: iaload
+        30: invokestatic  #37                 // Method a/b/c.c:(I)V
+        33: aload_0
+        34: getfield      #20                 // Field i:[I
+        37: iload_1
+        38: iload_2
+        39: iastore
+        40: aload_0
+        41: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        44: iload_1
+        45: aload_0
+        46: getfield      #20                 // Field i:[I
+        49: iload_1
+        50: iaload
+        51: invokestatic  #36                 // Method a/b/c.b:(I)Ljavax/microedition/lcdui/Image;
+        54: aastore
+        55: return
+        StackMap: length = 0x18 (unknown attribute)
+         00 02 00 18 00 03 07 00 05 01 01 00 00 00 21 00
+         03 07 00 05 01 01 00 00
+
+  public final void c();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=4, locals=2, args_size=1
+         0: getstatic     #33                 // Field game/e.k:B
+         3: iconst_1
+         4: if_icmpne     42
+         7: iconst_0
+         8: istore_1
+         9: iload_1
+        10: aload_0
+        11: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        14: arraylength
+        15: if_icmpge     42
+        18: aload_0
+        19: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        22: iload_1
+        23: aload_0
+        24: getfield      #20                 // Field i:[I
+        27: iload_1
+        28: iaload
+        29: invokestatic  #36                 // Method a/b/c.b:(I)Ljavax/microedition/lcdui/Image;
+        32: invokestatic  #34                 // Method a/a/d.a:(Ljavax/microedition/lcdui/Image;)Ljavax/microedition/lcdui/Image;
+        35: aastore
+        36: iinc          1, 1
+        39: goto          9
+        42: return
+        StackMap: length = 0x12 (unknown attribute)
+         00 02 00 09 00 02 07 00 05 01 00 00 00 2A 00 00
+         00 00
+
+  public final void d();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=4, locals=2, args_size=1
+         0: iconst_0
+         1: istore_1
+         2: iload_1
+         3: aload_0
+         4: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+         7: arraylength
+         8: if_icmpge     49
+        11: getstatic     #33                 // Field game/e.k:B
+        14: iconst_1
+        15: if_icmpne     39
+        18: aload_0
+        19: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        22: iload_1
+        23: aload_0
+        24: getfield      #20                 // Field i:[I
+        27: iload_1
+        28: iaload
+        29: invokestatic  #36                 // Method a/b/c.b:(I)Ljavax/microedition/lcdui/Image;
+        32: invokestatic  #34                 // Method a/a/d.a:(Ljavax/microedition/lcdui/Image;)Ljavax/microedition/lcdui/Image;
+        35: aastore
+        36: goto          43
+        39: aload_0
+        40: invokevirtual #47                 // Method b:()V
+        43: iinc          1, 1
+        46: goto          2
+        49: getstatic     #33                 // Field game/e.k:B
+        52: ifne          65
+        55: aload_0
+        56: aload_0
+        57: getfield      #12                 // Field a:I
+        60: iconst_0
+        61: invokevirtual #44                 // Method a:(IZ)Z
+        64: pop
+        65: return
+        StackMap: length = 0x2F (unknown attribute)
+         00 05 00 02 00 02 07 00 05 01 00 00 00 27 00 02
+         07 00 05 01 00 00 00 2B 00 02 07 00 05 01 00 00
+         00 31 00 01 07 00 05 00 00 00 41 00 00 00 00
+
+  public final void a(int);
+    descriptor: (I)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=4, locals=3, args_size=2
+         0: iconst_0
+         1: istore_2
+         2: iload_2
+         3: aload_0
+         4: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+         7: arraylength
+         8: if_icmpge     49
+        11: iload_1
+        12: iconst_1
+        13: if_icmpne     39
+        16: aload_0
+        17: getfield      #18                 // Field g:[Ljavax/microedition/lcdui/Image;
+        20: iload_2
+        21: aload_0
+        22: getfield      #20                 // Field i:[I
+        25: iload_2
+        26: iaload
+        27: invokestatic  #36                 // Method a/b/c.b:(I)Ljavax/microedition/lcdui/Image;
+        30: bipush        100
+        32: invokestatic  #35                 // Method a/a/d.a:(Ljavax/microedition/lcdui/Image;I)Ljavax/microedition/lcdui/Image;
+        35: aastore
+        36: goto          43
+        39: aload_0
+        40: invokevirtual #47                 // Method b:()V
+        43: iinc          2, 1
+        46: goto          2
+        49: iload_1
+        50: ifne          63
+        53: aload_0
+        54: aload_0
+        55: getfield      #12                 // Field a:I
+        58: iconst_0
+        59: invokevirtual #44                 // Method a:(IZ)Z
+        62: pop
+        63: return
+        StackMap: length = 0x33 (unknown attribute)
+         00 05 00 02 00 03 07 00 05 01 01 00 00 00 27 00
+         03 07 00 05 01 01 00 00 00 2B 00 03 07 00 05 01
+         01 00 00 00 31 00 02 07 00 05 01 00 00 00 3F 00
+         00 00 00
+
+  public final boolean a(byte, byte, boolean);
+    descriptor: (BBZ)Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=4, args_size=4
+         0: aload_0
+         1: getfield      #13                 // Field b:B
+         4: iload_1
+         5: if_icmpne     12
+         8: iload_3
+         9: ifeq          25
+        12: aload_0
+        13: iload_1
+        14: putfield      #13                 // Field b:B
+        17: aload_0
+        18: iconst_0
+        19: invokespecial #49                 // Method c:(I)V
+        22: goto          30
+        25: aload_0
+        26: iload_1
+        27: putfield      #13                 // Field b:B
+        30: aload_0
+        31: iload_2
+        32: putfield      #23                 // Field l:B
+        35: iconst_1
+        36: ireturn
+        StackMap: length = 0x23 (unknown attribute)
+         00 03 00 0C 00 03 07 00 05 01 01 00 00 00 19 00
+         03 07 00 05 01 01 00 00 00 1E 00 03 07 00 05 00
+         01 00 00
+
+  public final void a(byte, byte);
+    descriptor: (BB)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=3, args_size=3
+         0: aload_0
+         1: iload_1
+         2: putfield      #13                 // Field b:B
+         5: aload_0
+         6: iload_2
+         7: putfield      #23                 // Field l:B
+        10: return
+
+  public final boolean e();
+    descriptor: ()Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #26                 // Field o:Z
+         4: ifne          9
+         7: iconst_0
+         8: ireturn
+         9: aload_0
+        10: getfield      #21                 // Field j:I
+        13: ifle          29
+        16: aload_0
+        17: dup
+        18: getfield      #21                 // Field j:I
+        21: iconst_1
+        22: isub
+        23: putfield      #21                 // Field j:I
+        26: goto          144
+        29: aload_0
+        30: getfield      #22                 // Field k:I
+        33: ifle          49
+        36: aload_0
+        37: dup
+        38: getfield      #22                 // Field k:I
+        41: iconst_1
+        42: isub
+        43: putfield      #22                 // Field k:I
+        46: goto          144
+        49: aload_0
+        50: dup
+        51: getfield      #24                 // Field m:I
+        54: iconst_1
+        55: iadd
+        56: putfield      #24                 // Field m:I
+        59: aload_0
+        60: getfield      #24                 // Field m:I
+        63: aload_0
+        64: getfield      #25                 // Field n:I
+        67: if_icmplt     136
+        70: aload_0
+        71: getfield      #23                 // Field l:B
+        74: iflt          91
+        77: aload_0
+        78: aload_0
+        79: getfield      #23                 // Field l:B
+        82: iconst_m1
+        83: iconst_1
+        84: invokevirtual #42                 // Method a:(BBZ)Z
+        87: pop
+        88: goto          134
+        91: aload_0
+        92: getfield      #23                 // Field l:B
+        95: bipush        -2
+        97: if_icmpne     121
+       100: aload_0
+       101: dup
+       102: getfield      #24                 // Field m:I
+       105: iconst_1
+       106: isub
+       107: putfield      #24                 // Field m:I
+       110: aload_0
+       111: aload_0
+       112: getfield      #24                 // Field m:I
+       115: invokespecial #49                 // Method c:(I)V
+       118: goto          134
+       121: aload_0
+       122: getfield      #23                 // Field l:B
+       125: iconst_m1
+       126: if_icmpne     134
+       129: aload_0
+       130: iconst_0
+       131: invokespecial #49                 // Method c:(I)V
+       134: iconst_1
+       135: ireturn
+       136: aload_0
+       137: aload_0
+       138: getfield      #24                 // Field m:I
+       141: invokespecial #49                 // Method c:(I)V
+       144: iconst_0
+       145: ireturn
+        StackMap: length = 0x44 (unknown attribute)
+         00 08 00 09 00 01 07 00 05 00 00 00 1D 00 01 07
+         00 05 00 00 00 31 00 01 07 00 05 00 00 00 5B 00
+         01 07 00 05 00 00 00 79 00 01 07 00 05 00 00 00
+         86 00 00 00 00 00 88 00 01 07 00 05 00 00 00 90
+         00 00 00 00
+
+  public final boolean f();
+    descriptor: ()Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #24                 // Field m:I
+         4: aload_0
+         5: getfield      #25                 // Field n:I
+         8: iconst_1
+         9: isub
+        10: if_icmplt     15
+        13: iconst_1
+        14: ireturn
+        15: iconst_0
+        16: ireturn
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 0F 00 00 00 00
+
+  public final boolean b(int);
+    descriptor: (I)Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: getfield      #24                 // Field m:I
+         4: iload_1
+         5: if_icmpne     10
+         8: iconst_1
+         9: ireturn
+        10: iconst_0
+        11: ireturn
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 0A 00 00 00 00
+
+  public final byte g();
+    descriptor: ()B
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #13                 // Field b:B
+         4: ireturn
+
+  public final int h();
+    descriptor: ()I
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #24                 // Field m:I
+         4: ireturn
+
+  public final int[] a(int, byte);
+    descriptor: (IB)[I
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=9, args_size=3
+         0: iload_1
+         1: iflt          344
+         4: iload_1
+         5: aload_0
+         6: getfield      #19                 // Field h:La/b/h;
+         9: getfield      #31                 // Field a/b/h.f:[[S
+        12: arraylength
+        13: if_icmpge     344
+        16: aload_0
+        17: aload_0
+        18: getfield      #19                 // Field h:La/b/h;
+        21: getfield      #31                 // Field a/b/h.f:[[S
+        24: iload_1
+        25: aaload
+        26: iconst_1
+        27: saload
+        28: iload_2
+        29: invokevirtual #48                 // Method b:(IB)[I
+        32: dup
+        33: astore_3
+        34: iconst_0
+        35: iaload
+        36: istore        4
+        38: aload_3
+        39: iconst_0
+        40: iaload
+        41: aload_3
+        42: iconst_2
+        43: iaload
+        44: iadd
+        45: istore        5
+        47: aload_3
+        48: iconst_1
+        49: iaload
+        50: istore        6
+        52: aload_3
+        53: iconst_1
+        54: iaload
+        55: aload_3
+        56: iconst_3
+        57: iaload
+        58: iadd
+        59: istore        7
+        61: aload_0
+        62: getfield      #19                 // Field h:La/b/h;
+        65: getfield      #32                 // Field a/b/h.g:Z
+        68: ifeq          194
+        71: iconst_1
+        72: istore        8
+        74: iload         8
+        76: aload_0
+        77: getfield      #19                 // Field h:La/b/h;
+        80: getfield      #31                 // Field a/b/h.f:[[S
+        83: iload_1
+        84: aaload
+        85: arraylength
+        86: iconst_4
+        87: idiv
+        88: if_icmpeq     191
+        91: aload_0
+        92: aload_0
+        93: getfield      #19                 // Field h:La/b/h;
+        96: getfield      #31                 // Field a/b/h.f:[[S
+        99: iload_1
+       100: aaload
+       101: iload         8
+       103: iconst_2
+       104: ishl
+       105: iconst_1
+       106: iadd
+       107: saload
+       108: iload_2
+       109: invokevirtual #48                 // Method b:(IB)[I
+       112: dup
+       113: astore_3
+       114: ifnull        185
+       117: iload         4
+       119: aload_3
+       120: iconst_0
+       121: iaload
+       122: if_icmple     130
+       125: aload_3
+       126: iconst_0
+       127: iaload
+       128: istore        4
+       130: iload         5
+       132: aload_3
+       133: iconst_0
+       134: iaload
+       135: aload_3
+       136: iconst_2
+       137: iaload
+       138: iadd
+       139: if_icmpge     151
+       142: aload_3
+       143: iconst_0
+       144: iaload
+       145: aload_3
+       146: iconst_2
+       147: iaload
+       148: iadd
+       149: istore        5
+       151: iload         6
+       153: aload_3
+       154: iconst_1
+       155: iaload
+       156: if_icmple     164
+       159: aload_3
+       160: iconst_1
+       161: iaload
+       162: istore        6
+       164: iload         7
+       166: aload_3
+       167: iconst_1
+       168: iaload
+       169: aload_3
+       170: iconst_3
+       171: iaload
+       172: iadd
+       173: if_icmpge     185
+       176: aload_3
+       177: iconst_1
+       178: iaload
+       179: aload_3
+       180: iconst_3
+       181: iaload
+       182: iadd
+       183: istore        7
+       185: iinc          8, 1
+       188: goto          74
+       191: goto          314
+       194: iconst_1
+       195: istore        8
+       197: iload         8
+       199: aload_0
+       200: getfield      #19                 // Field h:La/b/h;
+       203: getfield      #31                 // Field a/b/h.f:[[S
+       206: iload_1
+       207: aaload
+       208: arraylength
+       209: iconst_2
+       210: idiv
+       211: if_icmpeq     314
+       214: aload_0
+       215: aload_0
+       216: getfield      #19                 // Field h:La/b/h;
+       219: getfield      #31                 // Field a/b/h.f:[[S
+       222: iload_1
+       223: aaload
+       224: iload         8
+       226: iconst_1
+       227: ishl
+       228: iconst_1
+       229: iadd
+       230: saload
+       231: iload_2
+       232: invokevirtual #48                 // Method b:(IB)[I
+       235: dup
+       236: astore_3
+       237: ifnull        308
+       240: iload         4
+       242: aload_3
+       243: iconst_0
+       244: iaload
+       245: if_icmple     253
+       248: aload_3
+       249: iconst_0
+       250: iaload
+       251: istore        4
+       253: iload         5
+       255: aload_3
+       256: iconst_0
+       257: iaload
+       258: aload_3
+       259: iconst_2
+       260: iaload
+       261: iadd
+       262: if_icmpge     274
+       265: aload_3
+       266: iconst_0
+       267: iaload
+       268: aload_3
+       269: iconst_2
+       270: iaload
+       271: iadd
+       272: istore        5
+       274: iload         6
+       276: aload_3
+       277: iconst_1
+       278: iaload
+       279: if_icmple     287
+       282: aload_3
+       283: iconst_1
+       284: iaload
+       285: istore        6
+       287: iload         7
+       289: aload_3
+       290: iconst_1
+       291: iaload
+       292: aload_3
+       293: iconst_3
+       294: iaload
+       295: iadd
+       296: if_icmpge     308
+       299: aload_3
+       300: iconst_1
+       301: iaload
+       302: aload_3
+       303: iconst_3
+       304: iaload
+       305: iadd
+       306: istore        7
+       308: iinc          8, 1
+       311: goto          197
+       314: iconst_4
+       315: newarray       int
+       317: dup
+       318: iconst_0
+       319: iload         4
+       321: iastore
+       322: dup
+       323: iconst_1
+       324: iload         6
+       326: iastore
+       327: dup
+       328: iconst_2
+       329: iload         5
+       331: iload         4
+       333: isub
+       334: iastore
+       335: dup
+       336: iconst_3
+       337: iload         7
+       339: iload         6
+       341: isub
+       342: iastore
+       343: areturn
+       344: aconst_null
+       345: areturn
+        StackMap: length = 0xEA (unknown attribute)
+         00 0E 00 4A 00 09 07 00 05 01 01 00 01 01 01 01
+         01 00 00 00 82 00 09 07 00 05 01 01 07 00 01 01
+         01 01 01 01 00 00 00 97 00 09 07 00 05 01 01 07
+         00 01 01 01 01 01 01 00 00 00 A4 00 09 07 00 05
+         01 01 07 00 01 01 01 01 01 01 00 00 00 B9 00 09
+         07 00 05 01 01 00 01 01 01 01 01 00 00 00 BF 00
+         08 00 00 00 00 01 01 01 01 00 00 00 C2 00 08 07
+         00 05 01 01 00 01 01 01 01 00 00 00 C5 00 09 07
+         00 05 01 01 00 01 01 01 01 01 00 00 00 FD 00 09
+         07 00 05 01 01 07 00 01 01 01 01 01 01 00 00 01
+         12 00 09 07 00 05 01 01 07 00 01 01 01 01 01 01
+         00 00 01 1F 00 09 07 00 05 01 01 07 00 01 01 01
+         01 01 01 00 00 01 34 00 09 07 00 05 01 01 00 01
+         01 01 01 01 00 00 01 3A 00 08 00 00 00 00 01 01
+         01 01 00 00 01 58 00 00 00 00
+
+  public final int[] b(int, byte);
+    descriptor: (IB)[I
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=7, locals=10, args_size=3
+         0: aload_0
+         1: getfield      #19                 // Field h:La/b/h;
+         4: getfield      #30                 // Field a/b/h.e:[[S
+         7: iload_1
+         8: aaload
+         9: arraylength
+        10: ifgt          15
+        13: aconst_null
+        14: areturn
+        15: aload_0
+        16: getfield      #19                 // Field h:La/b/h;
+        19: getfield      #30                 // Field a/b/h.e:[[S
+        22: iload_1
+        23: aaload
+        24: iconst_0
+        25: saload
+        26: istore_3
+        27: aload_0
+        28: getfield      #19                 // Field h:La/b/h;
+        31: getfield      #30                 // Field a/b/h.e:[[S
+        34: iload_1
+        35: aaload
+        36: iconst_1
+        37: saload
+        38: istore        4
+        40: aload_0
+        41: getfield      #19                 // Field h:La/b/h;
+        44: getfield      #30                 // Field a/b/h.e:[[S
+        47: iload_1
+        48: aaload
+        49: iconst_2
+        50: saload
+        51: istore        5
+        53: iconst_0
+        54: istore        6
+        56: iload         6
+        58: aload_0
+        59: getfield      #19                 // Field h:La/b/h;
+        62: getfield      #30                 // Field a/b/h.e:[[S
+        65: iload_1
+        66: aaload
+        67: arraylength
+        68: if_icmpge     160
+        71: aload_0
+        72: getfield      #19                 // Field h:La/b/h;
+        75: getfield      #30                 // Field a/b/h.e:[[S
+        78: iload_1
+        79: aaload
+        80: iload         6
+        82: saload
+        83: istore_3
+        84: aload_0
+        85: getfield      #19                 // Field h:La/b/h;
+        88: getfield      #30                 // Field a/b/h.e:[[S
+        91: iload_1
+        92: aaload
+        93: iload         6
+        95: iconst_1
+        96: iadd
+        97: saload
+        98: iload         4
+       100: if_icmpge     119
+       103: aload_0
+       104: getfield      #19                 // Field h:La/b/h;
+       107: getfield      #30                 // Field a/b/h.e:[[S
+       110: iload_1
+       111: aaload
+       112: iload         6
+       114: iconst_1
+       115: iadd
+       116: saload
+       117: istore        4
+       119: aload_0
+       120: getfield      #19                 // Field h:La/b/h;
+       123: getfield      #30                 // Field a/b/h.e:[[S
+       126: iload_1
+       127: aaload
+       128: iload         6
+       130: iconst_2
+       131: iadd
+       132: saload
+       133: iload         5
+       135: if_icmpge     154
+       138: aload_0
+       139: getfield      #19                 // Field h:La/b/h;
+       142: getfield      #30                 // Field a/b/h.e:[[S
+       145: iload_1
+       146: aaload
+       147: iload         6
+       149: iconst_2
+       150: iadd
+       151: saload
+       152: istore        5
+       154: iinc          6, 4
+       157: goto          56
+       160: iconst_2
+       161: newarray       int
+       163: astore        6
+       165: aload_0
+       166: iconst_0
+       167: iload_3
+       168: iload_1
+       169: iload         4
+       171: iload         5
+       173: aload         6
+       175: invokespecial #43                 // Method a:(IIIII[I)[I
+       178: dup
+       179: astore        6
+       181: iconst_0
+       182: iaload
+       183: istore        7
+       185: aload         6
+       187: iconst_1
+       188: iaload
+       189: istore        8
+       191: iconst_0
+       192: istore        9
+       194: iload         9
+       196: aload_0
+       197: getfield      #19                 // Field h:La/b/h;
+       200: getfield      #30                 // Field a/b/h.e:[[S
+       203: iload_1
+       204: aaload
+       205: arraylength
+       206: if_icmpge     273
+       209: aload_0
+       210: getfield      #19                 // Field h:La/b/h;
+       213: getfield      #30                 // Field a/b/h.e:[[S
+       216: iload_1
+       217: aaload
+       218: iload         9
+       220: saload
+       221: istore_3
+       222: aload_0
+       223: iload         9
+       225: iload_3
+       226: iload_1
+       227: iload         4
+       229: iload         5
+       231: aload         6
+       233: invokespecial #43                 // Method a:(IIIII[I)[I
+       236: dup
+       237: astore        6
+       239: iconst_0
+       240: iaload
+       241: iload         7
+       243: if_icmple     252
+       246: aload         6
+       248: iconst_0
+       249: iaload
+       250: istore        7
+       252: aload         6
+       254: iconst_1
+       255: iaload
+       256: iload         8
+       258: if_icmple     267
+       261: aload         6
+       263: iconst_1
+       264: iaload
+       265: istore        8
+       267: iinc          9, 4
+       270: goto          194
+       273: iload_2
+       274: tableswitch   { // 1 to 4
+
+                       1: 585
+
+                       2: 1330
+
+                       3: 866
+
+                       4: 304
+                 default: 1330
+            }
+       304: aload_0
+       305: getfield      #19                 // Field h:La/b/h;
+       308: getfield      #30                 // Field a/b/h.e:[[S
+       311: iload_1
+       312: aaload
+       313: iconst_0
+       314: saload
+       315: istore_3
+       316: aload_0
+       317: getfield      #19                 // Field h:La/b/h;
+       320: getfield      #30                 // Field a/b/h.e:[[S
+       323: iload_1
+       324: aaload
+       325: iconst_3
+       326: saload
+       327: iconst_2
+       328: irem
+       329: iconst_1
+       330: if_icmpne     364
+       333: aload_0
+       334: getfield      #19                 // Field h:La/b/h;
+       337: getfield      #30                 // Field a/b/h.e:[[S
+       340: iload_1
+       341: aaload
+       342: iconst_2
+       343: saload
+       344: ineg
+       345: aload_0
+       346: getfield      #19                 // Field h:La/b/h;
+       349: getfield      #27                 // Field a/b/h.b:[S
+       352: iload_3
+       353: iconst_5
+       354: imul
+       355: iconst_3
+       356: iadd
+       357: saload
+       358: isub
+       359: istore        5
+       361: goto          392
+       364: aload_0
+       365: getfield      #19                 // Field h:La/b/h;
+       368: getfield      #30                 // Field a/b/h.e:[[S
+       371: iload_1
+       372: aaload
+       373: iconst_2
+       374: saload
+       375: ineg
+       376: aload_0
+       377: getfield      #19                 // Field h:La/b/h;
+       380: getfield      #27                 // Field a/b/h.b:[S
+       383: iload_3
+       384: iconst_5
+       385: imul
+       386: iconst_4
+       387: iadd
+       388: saload
+       389: isub
+       390: istore        5
+       392: iconst_0
+       393: istore        9
+       395: iload         9
+       397: aload_0
+       398: getfield      #19                 // Field h:La/b/h;
+       401: getfield      #30                 // Field a/b/h.e:[[S
+       404: iload_1
+       405: aaload
+       406: arraylength
+       407: if_icmpge     582
+       410: aload_0
+       411: getfield      #19                 // Field h:La/b/h;
+       414: getfield      #30                 // Field a/b/h.e:[[S
+       417: iload_1
+       418: aaload
+       419: iload         9
+       421: saload
+       422: istore_3
+       423: aload_0
+       424: getfield      #19                 // Field h:La/b/h;
+       427: getfield      #30                 // Field a/b/h.e:[[S
+       430: iload_1
+       431: aaload
+       432: iload         9
+       434: iconst_3
+       435: iadd
+       436: saload
+       437: iconst_2
+       438: irem
+       439: iconst_1
+       440: if_icmpne     511
+       443: aload_0
+       444: getfield      #19                 // Field h:La/b/h;
+       447: getfield      #30                 // Field a/b/h.e:[[S
+       450: iload_1
+       451: aaload
+       452: iload         9
+       454: iconst_2
+       455: iadd
+       456: saload
+       457: ineg
+       458: aload_0
+       459: getfield      #19                 // Field h:La/b/h;
+       462: getfield      #27                 // Field a/b/h.b:[S
+       465: iload_3
+       466: iconst_5
+       467: imul
+       468: iconst_3
+       469: iadd
+       470: saload
+       471: isub
+       472: iload         5
+       474: if_icmpge     576
+       477: aload_0
+       478: getfield      #19                 // Field h:La/b/h;
+       481: getfield      #30                 // Field a/b/h.e:[[S
+       484: iload_1
+       485: aaload
+       486: iload         9
+       488: iconst_2
+       489: iadd
+       490: saload
+       491: ineg
+       492: aload_0
+       493: getfield      #19                 // Field h:La/b/h;
+       496: getfield      #27                 // Field a/b/h.b:[S
+       499: iload_3
+       500: iconst_5
+       501: imul
+       502: iconst_3
+       503: iadd
+       504: saload
+       505: isub
+       506: istore        5
+       508: goto          576
+       511: aload_0
+       512: getfield      #19                 // Field h:La/b/h;
+       515: getfield      #30                 // Field a/b/h.e:[[S
+       518: iload_1
+       519: aaload
+       520: iload         9
+       522: iconst_2
+       523: iadd
+       524: saload
+       525: ineg
+       526: aload_0
+       527: getfield      #19                 // Field h:La/b/h;
+       530: getfield      #27                 // Field a/b/h.b:[S
+       533: iload_3
+       534: iconst_5
+       535: imul
+       536: iconst_4
+       537: iadd
+       538: saload
+       539: isub
+       540: iload         5
+       542: if_icmpge     576
+       545: aload_0
+       546: getfield      #19                 // Field h:La/b/h;
+       549: getfield      #30                 // Field a/b/h.e:[[S
+       552: iload_1
+       553: aaload
+       554: iload         9
+       556: iconst_2
+       557: iadd
+       558: saload
+       559: ineg
+       560: aload_0
+       561: getfield      #19                 // Field h:La/b/h;
+       564: getfield      #27                 // Field a/b/h.b:[S
+       567: iload_3
+       568: iconst_5
+       569: imul
+       570: iconst_4
+       571: iadd
+       572: saload
+       573: isub
+       574: istore        5
+       576: iinc          9, 4
+       579: goto          395
+       582: goto          1330
+       585: aload_0
+       586: getfield      #19                 // Field h:La/b/h;
+       589: getfield      #30                 // Field a/b/h.e:[[S
+       592: iload_1
+       593: aaload
+       594: iconst_0
+       595: saload
+       596: istore_3
+       597: aload_0
+       598: getfield      #19                 // Field h:La/b/h;
+       601: getfield      #30                 // Field a/b/h.e:[[S
+       604: iload_1
+       605: aaload
+       606: iconst_3
+       607: saload
+       608: iconst_2
+       609: irem
+       610: iconst_1
+       611: if_icmpne     645
+       614: aload_0
+       615: getfield      #19                 // Field h:La/b/h;
+       618: getfield      #30                 // Field a/b/h.e:[[S
+       621: iload_1
+       622: aaload
+       623: iconst_1
+       624: saload
+       625: ineg
+       626: aload_0
+       627: getfield      #19                 // Field h:La/b/h;
+       630: getfield      #27                 // Field a/b/h.b:[S
+       633: iload_3
+       634: iconst_5
+       635: imul
+       636: iconst_4
+       637: iadd
+       638: saload
+       639: isub
+       640: istore        4
+       642: goto          673
+       645: aload_0
+       646: getfield      #19                 // Field h:La/b/h;
+       649: getfield      #30                 // Field a/b/h.e:[[S
+       652: iload_1
+       653: aaload
+       654: iconst_1
+       655: saload
+       656: ineg
+       657: aload_0
+       658: getfield      #19                 // Field h:La/b/h;
+       661: getfield      #27                 // Field a/b/h.b:[S
+       664: iload_3
+       665: iconst_5
+       666: imul
+       667: iconst_3
+       668: iadd
+       669: saload
+       670: isub
+       671: istore        4
+       673: iconst_0
+       674: istore        9
+       676: iload         9
+       678: aload_0
+       679: getfield      #19                 // Field h:La/b/h;
+       682: getfield      #30                 // Field a/b/h.e:[[S
+       685: iload_1
+       686: aaload
+       687: arraylength
+       688: if_icmpge     863
+       691: aload_0
+       692: getfield      #19                 // Field h:La/b/h;
+       695: getfield      #30                 // Field a/b/h.e:[[S
+       698: iload_1
+       699: aaload
+       700: iload         9
+       702: saload
+       703: istore_3
+       704: aload_0
+       705: getfield      #19                 // Field h:La/b/h;
+       708: getfield      #30                 // Field a/b/h.e:[[S
+       711: iload_1
+       712: aaload
+       713: iload         9
+       715: iconst_3
+       716: iadd
+       717: saload
+       718: iconst_2
+       719: irem
+       720: iconst_1
+       721: if_icmpne     792
+       724: aload_0
+       725: getfield      #19                 // Field h:La/b/h;
+       728: getfield      #30                 // Field a/b/h.e:[[S
+       731: iload_1
+       732: aaload
+       733: iload         9
+       735: iconst_1
+       736: iadd
+       737: saload
+       738: ineg
+       739: aload_0
+       740: getfield      #19                 // Field h:La/b/h;
+       743: getfield      #27                 // Field a/b/h.b:[S
+       746: iload_3
+       747: iconst_5
+       748: imul
+       749: iconst_4
+       750: iadd
+       751: saload
+       752: isub
+       753: iload         4
+       755: if_icmpge     857
+       758: aload_0
+       759: getfield      #19                 // Field h:La/b/h;
+       762: getfield      #30                 // Field a/b/h.e:[[S
+       765: iload_1
+       766: aaload
+       767: iload         9
+       769: iconst_1
+       770: iadd
+       771: saload
+       772: ineg
+       773: aload_0
+       774: getfield      #19                 // Field h:La/b/h;
+       777: getfield      #27                 // Field a/b/h.b:[S
+       780: iload_3
+       781: iconst_5
+       782: imul
+       783: iconst_4
+       784: iadd
+       785: saload
+       786: isub
+       787: istore        4
+       789: goto          857
+       792: aload_0
+       793: getfield      #19                 // Field h:La/b/h;
+       796: getfield      #30                 // Field a/b/h.e:[[S
+       799: iload_1
+       800: aaload
+       801: iload         9
+       803: iconst_1
+       804: iadd
+       805: saload
+       806: ineg
+       807: aload_0
+       808: getfield      #19                 // Field h:La/b/h;
+       811: getfield      #27                 // Field a/b/h.b:[S
+       814: iload_3
+       815: iconst_5
+       816: imul
+       817: iconst_3
+       818: iadd
+       819: saload
+       820: isub
+       821: iload         4
+       823: if_icmpge     857
+       826: aload_0
+       827: getfield      #19                 // Field h:La/b/h;
+       830: getfield      #30                 // Field a/b/h.e:[[S
+       833: iload_1
+       834: aaload
+       835: iload         9
+       837: iconst_1
+       838: iadd
+       839: saload
+       840: ineg
+       841: aload_0
+       842: getfield      #19                 // Field h:La/b/h;
+       845: getfield      #27                 // Field a/b/h.b:[S
+       848: iload_3
+       849: iconst_5
+       850: imul
+       851: iconst_3
+       852: iadd
+       853: saload
+       854: isub
+       855: istore        4
+       857: iinc          9, 4
+       860: goto          676
+       863: goto          1330
+       866: aload_0
+       867: getfield      #19                 // Field h:La/b/h;
+       870: getfield      #30                 // Field a/b/h.e:[[S
+       873: iload_1
+       874: aaload
+       875: iconst_0
+       876: saload
+       877: istore_3
+       878: aload_0
+       879: getfield      #19                 // Field h:La/b/h;
+       882: getfield      #30                 // Field a/b/h.e:[[S
+       885: iload_1
+       886: aaload
+       887: iconst_3
+       888: saload
+       889: iconst_2
+       890: irem
+       891: iconst_1
+       892: if_icmpne     954
+       895: aload_0
+       896: getfield      #19                 // Field h:La/b/h;
+       899: getfield      #30                 // Field a/b/h.e:[[S
+       902: iload_1
+       903: aaload
+       904: iconst_1
+       905: saload
+       906: ineg
+       907: aload_0
+       908: getfield      #19                 // Field h:La/b/h;
+       911: getfield      #27                 // Field a/b/h.b:[S
+       914: iload_3
+       915: iconst_5
+       916: imul
+       917: iconst_4
+       918: iadd
+       919: saload
+       920: isub
+       921: istore        4
+       923: aload_0
+       924: getfield      #19                 // Field h:La/b/h;
+       927: getfield      #30                 // Field a/b/h.e:[[S
+       930: iload_1
+       931: aaload
+       932: iconst_2
+       933: saload
+       934: ineg
+       935: aload_0
+       936: getfield      #19                 // Field h:La/b/h;
+       939: getfield      #27                 // Field a/b/h.b:[S
+       942: iload_3
+       943: iconst_5
+       944: imul
+       945: iconst_3
+       946: iadd
+       947: saload
+       948: isub
+       949: istore        5
+       951: goto          1010
+       954: aload_0
+       955: getfield      #19                 // Field h:La/b/h;
+       958: getfield      #30                 // Field a/b/h.e:[[S
+       961: iload_1
+       962: aaload
+       963: iconst_1
+       964: saload
+       965: ineg
+       966: aload_0
+       967: getfield      #19                 // Field h:La/b/h;
+       970: getfield      #27                 // Field a/b/h.b:[S
+       973: iload_3
+       974: iconst_5
+       975: imul
+       976: iconst_3
+       977: iadd
+       978: saload
+       979: isub
+       980: istore        4
+       982: aload_0
+       983: getfield      #19                 // Field h:La/b/h;
+       986: getfield      #30                 // Field a/b/h.e:[[S
+       989: iload_1
+       990: aaload
+       991: iconst_2
+       992: saload
+       993: ineg
+       994: aload_0
+       995: getfield      #19                 // Field h:La/b/h;
+       998: getfield      #27                 // Field a/b/h.b:[S
+      1001: iload_3
+      1002: iconst_5
+      1003: imul
+      1004: iconst_4
+      1005: iadd
+      1006: saload
+      1007: isub
+      1008: istore        5
+      1010: iconst_0
+      1011: istore        9
+      1013: iload         9
+      1015: aload_0
+      1016: getfield      #19                 // Field h:La/b/h;
+      1019: getfield      #30                 // Field a/b/h.e:[[S
+      1022: iload_1
+      1023: aaload
+      1024: arraylength
+      1025: if_icmpge     1330
+      1028: aload_0
+      1029: getfield      #19                 // Field h:La/b/h;
+      1032: getfield      #30                 // Field a/b/h.e:[[S
+      1035: iload_1
+      1036: aaload
+      1037: iload         9
+      1039: saload
+      1040: istore_3
+      1041: aload_0
+      1042: getfield      #19                 // Field h:La/b/h;
+      1045: getfield      #30                 // Field a/b/h.e:[[S
+      1048: iload_1
+      1049: aaload
+      1050: iload         9
+      1052: iconst_3
+      1053: iadd
+      1054: saload
+      1055: iconst_2
+      1056: irem
+      1057: iconst_1
+      1058: if_icmpne     1194
+      1061: aload_0
+      1062: getfield      #19                 // Field h:La/b/h;
+      1065: getfield      #30                 // Field a/b/h.e:[[S
+      1068: iload_1
+      1069: aaload
+      1070: iload         9
+      1072: iconst_1
+      1073: iadd
+      1074: saload
+      1075: ineg
+      1076: aload_0
+      1077: getfield      #19                 // Field h:La/b/h;
+      1080: getfield      #27                 // Field a/b/h.b:[S
+      1083: iload_3
+      1084: iconst_5
+      1085: imul
+      1086: iconst_4
+      1087: iadd
+      1088: saload
+      1089: isub
+      1090: iload         4
+      1092: if_icmpge     1126
+      1095: aload_0
+      1096: getfield      #19                 // Field h:La/b/h;
+      1099: getfield      #30                 // Field a/b/h.e:[[S
+      1102: iload_1
+      1103: aaload
+      1104: iload         9
+      1106: iconst_1
+      1107: iadd
+      1108: saload
+      1109: ineg
+      1110: aload_0
+      1111: getfield      #19                 // Field h:La/b/h;
+      1114: getfield      #27                 // Field a/b/h.b:[S
+      1117: iload_3
+      1118: iconst_5
+      1119: imul
+      1120: iconst_4
+      1121: iadd
+      1122: saload
+      1123: isub
+      1124: istore        4
+      1126: aload_0
+      1127: getfield      #19                 // Field h:La/b/h;
+      1130: getfield      #30                 // Field a/b/h.e:[[S
+      1133: iload_1
+      1134: aaload
+      1135: iload         9
+      1137: iconst_2
+      1138: iadd
+      1139: saload
+      1140: ineg
+      1141: aload_0
+      1142: getfield      #19                 // Field h:La/b/h;
+      1145: getfield      #27                 // Field a/b/h.b:[S
+      1148: iload_3
+      1149: iconst_5
+      1150: imul
+      1151: iconst_3
+      1152: iadd
+      1153: saload
+      1154: isub
+      1155: iload         5
+      1157: if_icmpge     1324
+      1160: aload_0
+      1161: getfield      #19                 // Field h:La/b/h;
+      1164: getfield      #30                 // Field a/b/h.e:[[S
+      1167: iload_1
+      1168: aaload
+      1169: iload         9
+      1171: iconst_2
+      1172: iadd
+      1173: saload
+      1174: ineg
+      1175: aload_0
+      1176: getfield      #19                 // Field h:La/b/h;
+      1179: getfield      #27                 // Field a/b/h.b:[S
+      1182: iload_3
+      1183: iconst_5
+      1184: imul
+      1185: iconst_3
+      1186: iadd
+      1187: saload
+      1188: isub
+      1189: istore        5
+      1191: goto          1324
+      1194: aload_0
+      1195: getfield      #19                 // Field h:La/b/h;
+      1198: getfield      #30                 // Field a/b/h.e:[[S
+      1201: iload_1
+      1202: aaload
+      1203: iload         9
+      1205: iconst_1
+      1206: iadd
+      1207: saload
+      1208: ineg
+      1209: aload_0
+      1210: getfield      #19                 // Field h:La/b/h;
+      1213: getfield      #27                 // Field a/b/h.b:[S
+      1216: iload_3
+      1217: iconst_5
+      1218: imul
+      1219: iconst_3
+      1220: iadd
+      1221: saload
+      1222: isub
+      1223: iload         4
+      1225: if_icmpge     1259
+      1228: aload_0
+      1229: getfield      #19                 // Field h:La/b/h;
+      1232: getfield      #30                 // Field a/b/h.e:[[S
+      1235: iload_1
+      1236: aaload
+      1237: iload         9
+      1239: iconst_1
+      1240: iadd
+      1241: saload
+      1242: ineg
+      1243: aload_0
+      1244: getfield      #19                 // Field h:La/b/h;
+      1247: getfield      #27                 // Field a/b/h.b:[S
+      1250: iload_3
+      1251: iconst_5
+      1252: imul
+      1253: iconst_3
+      1254: iadd
+      1255: saload
+      1256: isub
+      1257: istore        4
+      1259: aload_0
+      1260: getfield      #19                 // Field h:La/b/h;
+      1263: getfield      #30                 // Field a/b/h.e:[[S
+      1266: iload_1
+      1267: aaload
+      1268: iload         9
+      1270: iconst_2
+      1271: iadd
+      1272: saload
+      1273: ineg
+      1274: aload_0
+      1275: getfield      #19                 // Field h:La/b/h;
+      1278: getfield      #27                 // Field a/b/h.b:[S
+      1281: iload_3
+      1282: iconst_5
+      1283: imul
+      1284: iconst_4
+      1285: iadd
+      1286: saload
+      1287: isub
+      1288: iload         5
+      1290: if_icmpge     1324
+      1293: aload_0
+      1294: getfield      #19                 // Field h:La/b/h;
+      1297: getfield      #30                 // Field a/b/h.e:[[S
+      1300: iload_1
+      1301: aaload
+      1302: iload         9
+      1304: iconst_2
+      1305: iadd
+      1306: saload
+      1307: ineg
+      1308: aload_0
+      1309: getfield      #19                 // Field h:La/b/h;
+      1312: getfield      #27                 // Field a/b/h.b:[S
+      1315: iload_3
+      1316: iconst_5
+      1317: imul
+      1318: iconst_4
+      1319: iadd
+      1320: saload
+      1321: isub
+      1322: istore        5
+      1324: iinc          9, 4
+      1327: goto          1013
+      1330: iconst_4
+      1331: newarray       int
+      1333: dup
+      1334: iconst_0
+      1335: iload         4
+      1337: iastore
+      1338: dup
+      1339: iconst_1
+      1340: iload         5
+      1342: iastore
+      1343: dup
+      1344: iconst_2
+      1345: iload         7
+      1347: iastore
+      1348: dup
+      1349: iconst_3
+      1350: iload         8
+      1352: iastore
+      1353: areturn
+        StackMap: length = 0x221 (unknown attribute)
+         00 20 00 0F 00 03 07 00 05 01 01 00 00 00 38 00
+         07 07 00 05 01 01 01 01 01 01 00 00 00 77 00 07
+         07 00 05 01 01 01 01 01 01 00 00 00 9A 00 07 07
+         00 05 01 01 01 01 01 01 00 00 00 A0 00 06 07 00
+         05 01 01 01 01 01 00 00 00 C2 00 0A 07 00 05 01
+         01 00 01 01 07 00 01 01 01 01 00 00 00 FC 00 0A
+         07 00 05 01 01 00 01 01 07 00 01 01 01 01 00 00
+         01 0B 00 0A 07 00 05 01 01 00 01 01 07 00 01 01
+         01 01 00 00 01 11 00 09 07 00 05 01 01 00 01 01
+         00 01 01 00 00 01 30 00 09 07 00 05 01 00 00 01
+         00 00 01 01 00 00 01 6C 00 09 07 00 05 01 00 01
+         01 00 00 01 01 00 00 01 88 00 09 07 00 05 01 00
+         00 01 01 00 01 01 00 00 01 8B 00 0A 07 00 05 01
+         00 00 01 01 00 01 01 01 00 00 01 FF 00 0A 07 00
+         05 01 00 01 01 01 00 01 01 01 00 00 02 40 00 0A
+         07 00 05 01 00 00 01 01 00 01 01 01 00 00 02 46
+         00 09 00 00 00 00 01 01 00 01 01 00 00 02 49 00
+         09 07 00 05 01 00 00 00 01 00 01 01 00 00 02 85
+         00 09 07 00 05 01 00 01 00 01 00 01 01 00 00 02
+         A1 00 09 07 00 05 01 00 00 01 01 00 01 01 00 00
+         02 A4 00 0A 07 00 05 01 00 00 01 01 00 01 01 01
+         00 00 03 18 00 0A 07 00 05 01 00 01 01 01 00 01
+         01 01 00 00 03 59 00 0A 07 00 05 01 00 00 01 01
+         00 01 01 01 00 00 03 5F 00 09 00 00 00 00 01 01
+         00 01 01 00 00 03 62 00 09 07 00 05 01 00 00 00
+         00 00 01 01 00 00 03 BA 00 09 07 00 05 01 00 01
+         00 00 00 01 01 00 00 03 F2 00 09 07 00 05 01 00
+         00 01 01 00 01 01 00 00 03 F5 00 0A 07 00 05 01
+         00 00 01 01 00 01 01 01 00 00 04 66 00 0A 07 00
+         05 01 00 01 01 01 00 01 01 01 00 00 04 AA 00 0A
+         07 00 05 01 00 01 01 01 00 01 01 01 00 00 04 EB
+         00 0A 07 00 05 01 00 01 01 01 00 01 01 01 00 00
+         05 2C 00 0A 07 00 05 01 00 00 01 01 00 01 01 01
+         00 00 05 32 00 09 00 00 00 00 01 01 00 01 01 00
+         00
+
+  public final void a(javax.microedition.lcdui.Graphics, int, int, byte);
+    descriptor: (Ljavax/microedition/lcdui/Graphics;IIB)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=7, locals=5, args_size=5
+         0: aload_0
+         1: getfield      #19                 // Field h:La/b/h;
+         4: getfield      #32                 // Field a/b/h.g:Z
+         7: ifeq          43
+        10: aload_0
+        11: aload_1
+        12: aload_0
+        13: getfield      #19                 // Field h:La/b/h;
+        16: getfield      #31                 // Field a/b/h.f:[[S
+        19: aload_0
+        20: getfield      #13                 // Field b:B
+        23: aaload
+        24: aload_0
+        25: getfield      #24                 // Field m:I
+        28: iconst_2
+        29: ishl
+        30: iconst_1
+        31: iadd
+        32: saload
+        33: iload_2
+        34: iload_3
+        35: iload         4
+        37: bipush        20
+        39: invokevirtual #45                 // Method a:(Ljavax/microedition/lcdui/Graphics;IIIBI)V
+        42: return
+        43: aload_0
+        44: aload_1
+        45: aload_0
+        46: getfield      #19                 // Field h:La/b/h;
+        49: getfield      #31                 // Field a/b/h.f:[[S
+        52: aload_0
+        53: getfield      #13                 // Field b:B
+        56: aaload
+        57: aload_0
+        58: getfield      #24                 // Field m:I
+        61: iconst_1
+        62: ishl
+        63: iconst_1
+        64: iadd
+        65: saload
+        66: iload_2
+        67: iload_3
+        68: iload         4
+        70: bipush        20
+        72: invokevirtual #45                 // Method a:(Ljavax/microedition/lcdui/Graphics;IIIBI)V
+        75: return
+        StackMap: length = 0x11 (unknown attribute)
+         00 01 00 2B 00 05 07 00 05 07 00 09 01 01 01 00
+         00
+
+  public final void a(javax.microedition.lcdui.Graphics, int, int, int, byte, int);
+    descriptor: (Ljavax/microedition/lcdui/Graphics;IIIBI)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=9, locals=7, args_size=7
+         0: aload_0
+         1: getfield      #19                 // Field h:La/b/h;
+         4: getfield      #30                 // Field a/b/h.e:[[S
+         7: iload_2
+         8: aaload
+         9: arraylength
+        10: ifgt          14
+        13: return
+        14: iload         5
+        16: tableswitch   { // 0 to 4
+
+                       0: 52
+
+                       1: 147
+
+                       2: 910
+
+                       3: 385
+
+                       4: 673
+                 default: 910
+            }
+        52: iconst_0
+        53: istore        5
+        55: iload         5
+        57: aload_0
+        58: getfield      #19                 // Field h:La/b/h;
+        61: getfield      #30                 // Field a/b/h.e:[[S
+        64: iload_2
+        65: aaload
+        66: arraylength
+        67: if_icmpge     146
+        70: aload_0
+        71: aload_1
+        72: aload_0
+        73: getfield      #19                 // Field h:La/b/h;
+        76: getfield      #30                 // Field a/b/h.e:[[S
+        79: iload_2
+        80: aaload
+        81: iload         5
+        83: saload
+        84: iload_3
+        85: aload_0
+        86: getfield      #19                 // Field h:La/b/h;
+        89: getfield      #30                 // Field a/b/h.e:[[S
+        92: iload_2
+        93: aaload
+        94: iload         5
+        96: iconst_1
+        97: iadd
+        98: saload
+        99: iadd
+       100: iload         4
+       102: aload_0
+       103: getfield      #19                 // Field h:La/b/h;
+       106: getfield      #30                 // Field a/b/h.e:[[S
+       109: iload_2
+       110: aaload
+       111: iload         5
+       113: iconst_2
+       114: iadd
+       115: saload
+       116: iadd
+       117: getstatic     #14                 // Field c:[I
+       120: aload_0
+       121: getfield      #19                 // Field h:La/b/h;
+       124: getfield      #30                 // Field a/b/h.e:[[S
+       127: iload_2
+       128: aaload
+       129: iload         5
+       131: iconst_3
+       132: iadd
+       133: saload
+       134: iaload
+       135: bipush        20
+       137: invokespecial #46                 // Method a:(Ljavax/microedition/lcdui/Graphics;IIIII)V
+       140: iinc          5, 4
+       143: goto          55
+       146: return
+       147: iconst_0
+       148: istore        5
+       150: iload         5
+       152: aload_0
+       153: getfield      #19                 // Field h:La/b/h;
+       156: getfield      #30                 // Field a/b/h.e:[[S
+       159: iload_2
+       160: aaload
+       161: arraylength
+       162: if_icmpge     384
+       165: aload_0
+       166: getfield      #19                 // Field h:La/b/h;
+       169: getfield      #30                 // Field a/b/h.e:[[S
+       172: iload_2
+       173: aaload
+       174: iload         5
+       176: iconst_3
+       177: iadd
+       178: saload
+       179: iconst_2
+       180: irem
+       181: iconst_1
+       182: if_icmpne     283
+       185: aload_0
+       186: aload_1
+       187: aload_0
+       188: getfield      #19                 // Field h:La/b/h;
+       191: getfield      #30                 // Field a/b/h.e:[[S
+       194: iload_2
+       195: aaload
+       196: iload         5
+       198: saload
+       199: iload_3
+       200: aload_0
+       201: getfield      #19                 // Field h:La/b/h;
+       204: getfield      #30                 // Field a/b/h.e:[[S
+       207: iload_2
+       208: aaload
+       209: iload         5
+       211: iconst_1
+       212: iadd
+       213: saload
+       214: isub
+       215: aload_0
+       216: getfield      #19                 // Field h:La/b/h;
+       219: getfield      #27                 // Field a/b/h.b:[S
+       222: aload_0
+       223: getfield      #19                 // Field h:La/b/h;
+       226: getfield      #30                 // Field a/b/h.e:[[S
+       229: iload_2
+       230: aaload
+       231: iload         5
+       233: saload
+       234: iconst_5
+       235: imul
+       236: iconst_4
+       237: iadd
+       238: saload
+       239: isub
+       240: iload         4
+       242: aload_0
+       243: getfield      #19                 // Field h:La/b/h;
+       246: getfield      #30                 // Field a/b/h.e:[[S
+       249: iload_2
+       250: aaload
+       251: iload         5
+       253: iconst_2
+       254: iadd
+       255: saload
+       256: iadd
+       257: getstatic     #15                 // Field d:[I
+       260: aload_0
+       261: getfield      #19                 // Field h:La/b/h;
+       264: getfield      #30                 // Field a/b/h.e:[[S
+       267: iload_2
+       268: aaload
+       269: iload         5
+       271: iconst_3
+       272: iadd
+       273: saload
+       274: iaload
+       275: bipush        20
+       277: invokespecial #46                 // Method a:(Ljavax/microedition/lcdui/Graphics;IIIII)V
+       280: goto          378
+       283: aload_0
+       284: aload_1
+       285: aload_0
+       286: getfield      #19                 // Field h:La/b/h;
+       289: getfield      #30                 // Field a/b/h.e:[[S
+       292: iload_2
+       293: aaload
+       294: iload         5
+       296: saload
+       297: iload_3
+       298: aload_0
+       299: getfield      #19                 // Field h:La/b/h;
+       302: getfield      #30                 // Field a/b/h.e:[[S
+       305: iload_2
+       306: aaload
+       307: iload         5
+       309: iconst_1
+       310: iadd
+       311: saload
+       312: isub
+       313: aload_0
+       314: getfield      #19                 // Field h:La/b/h;
+       317: getfield      #27                 // Field a/b/h.b:[S
+       320: aload_0
+       321: getfield      #19                 // Field h:La/b/h;
+       324: getfield      #30                 // Field a/b/h.e:[[S
+       327: iload_2
+       328: aaload
+       329: iload         5
+       331: saload
+       332: iconst_5
+       333: imul
+       334: iconst_3
+       335: iadd
+       336: saload
+       337: isub
+       338: iload         4
+       340: aload_0
+       341: getfield      #19                 // Field h:La/b/h;
+       344: getfield      #30                 // Field a/b/h.e:[[S
+       347: iload_2
+       348: aaload
+       349: iload         5
+       351: iconst_2
+       352: iadd
+       353: saload
+       354: iadd
+       355: getstatic     #15                 // Field d:[I
+       358: aload_0
+       359: getfield      #19                 // Field h:La/b/h;
+       362: getfield      #30                 // Field a/b/h.e:[[S
+       365: iload_2
+       366: aaload
+       367: iload         5
+       369: iconst_3
+       370: iadd
+       371: saload
+       372: iaload
+       373: bipush        20
+       375: invokespecial #46                 // Method a:(Ljavax/microedition/lcdui/Graphics;IIIII)V
+       378: iinc          5, 4
+       381: goto          150
+       384: return
+       385: iconst_0
+       386: istore        5
+       388: iload         5
+       390: aload_0
+       391: getfield      #19                 // Field h:La/b/h;
+       394: getfield      #30                 // Field a/b/h.e:[[S
+       397: iload_2
+       398: aaload
+       399: arraylength
+       400: if_icmpge     672
+       403: aload_0
+       404: getfield      #19                 // Field h:La/b/h;
+       407: getfield      #30                 // Field a/b/h.e:[[S
+       410: iload_2
+       411: aaload
+       412: iload         5
+       414: iconst_3
+       415: iadd
+       416: saload
+       417: iconst_2
+       418: irem
+       419: iconst_1
+       420: if_icmpne     546
+       423: aload_0
+       424: aload_1
+       425: aload_0
+       426: getfield      #19                 // Field h:La/b/h;
+       429: getfield      #30                 // Field a/b/h.e:[[S
+       432: iload_2
+       433: aaload
+       434: iload         5
+       436: saload
+       437: iload_3
+       438: aload_0
+       439: getfield      #19                 // Field h:La/b/h;
+       442: getfield      #30                 // Field a/b/h.e:[[S
+       445: iload_2
+       446: aaload
+       447: iload         5
+       449: iconst_1
+       450: iadd
+       451: saload
+       452: isub
+       453: aload_0
+       454: getfield      #19                 // Field h:La/b/h;
+       457: getfield      #27                 // Field a/b/h.b:[S
+       460: aload_0
+       461: getfield      #19                 // Field h:La/b/h;
+       464: getfield      #30                 // Field a/b/h.e:[[S
+       467: iload_2
+       468: aaload
+       469: iload         5
+       471: saload
+       472: iconst_5
+       473: imul
+       474: iconst_4
+       475: iadd
+       476: saload
+       477: isub
+       478: iload         4
+       480: aload_0
+       481: getfield      #19                 // Field h:La/b/h;
+       484: getfield      #30                 // Field a/b/h.e:[[S
+       487: iload_2
+       488: aaload
+       489: iload         5
+       491: iconst_2
+       492: iadd
+       493: saload
+       494: isub
+       495: aload_0
+       496: getfield      #19                 // Field h:La/b/h;
+       499: getfield      #27                 // Field a/b/h.b:[S
+       502: aload_0
+       503: getfield      #19                 // Field h:La/b/h;
+       506: getfield      #30                 // Field a/b/h.e:[[S
+       509: iload_2
+       510: aaload
+       511: iload         5
+       513: saload
+       514: iconst_5
+       515: imul
+       516: iconst_3
+       517: iadd
+       518: saload
+       519: isub
+       520: getstatic     #16                 // Field e:[I
+       523: aload_0
+       524: getfield      #19                 // Field h:La/b/h;
+       527: getfield      #30                 // Field a/b/h.e:[[S
+       530: iload_2
+       531: aaload
+       532: iload         5
+       534: iconst_3
+       535: iadd
+       536: saload
+       537: iaload
+       538: bipush        20
+       540: invokespecial #46                 // Method a:(Ljavax/microedition/lcdui/Graphics;IIIII)V
+       543: goto          666
+       546: aload_0
+       547: aload_1
+       548: aload_0
+       549: getfield      #19                 // Field h:La/b/h;
+       552: getfield      #30                 // Field a/b/h.e:[[S
+       555: iload_2
+       556: aaload
+       557: iload         5
+       559: saload
+       560: iload_3
+       561: aload_0
+       562: getfield      #19                 // Field h:La/b/h;
+       565: getfield      #30                 // Field a/b/h.e:[[S
+       568: iload_2
+       569: aaload
+       570: iload         5
+       572: iconst_1
+       573: iadd
+       574: saload
+       575: isub
+       576: aload_0
+       577: getfield      #19                 // Field h:La/b/h;
+       580: getfield      #27                 // Field a/b/h.b:[S
+       583: aload_0
+       584: getfield      #19                 // Field h:La/b/h;
+       587: getfield      #30                 // Field a/b/h.e:[[S
+       590: iload_2
+       591: aaload
+       592: iload         5
+       594: saload
+       595: iconst_5
+       596: imul
+       597: iconst_3
+       598: iadd
+       599: saload
+       600: isub
+       601: iload         4
+       603: aload_0
+       604: getfield      #19                 // Field h:La/b/h;
+       607: getfield      #30                 // Field a/b/h.e:[[S
+       610: iload_2
+       611: aaload
+       612: iload         5
+       614: iconst_2
+       615: iadd
+       616: saload
+       617: isub
+       618: aload_0
+       619: getfield      #19                 // Field h:La/b/h;
+       622: getfield      #27                 // Field a/b/h.b:[S
+       625: aload_0
+       626: getfield      #19                 // Field h:La/b/h;
+       629: getfield      #30                 // Field a/b/h.e:[[S
+       632: iload_2
+       633: aaload
+       634: iload         5
+       636: saload
+       637: iconst_5
+       638: imul
+       639: iconst_4
+       640: iadd
+       641: saload
+       642: isub
+       643: getstatic     #16                 // Field e:[I
+       646: aload_0
+       647: getfield      #19                 // Field h:La/b/h;
+       650: getfield      #30                 // Field a/b/h.e:[[S
+       653: iload_2
+       654: aaload
+       655: iload         5
+       657: iconst_3
+       658: iadd
+       659: saload
+       660: iaload
+       661: bipush        20
+       663: invokespecial #46                 // Method a:(Ljavax/microedition/lcdui/Graphics;IIIII)V
+       666: iinc          5, 4
+       669: goto          388
+       672: return
+       673: iconst_0
+       674: istore        5
+       676: iload         5
+       678: aload_0
+       679: getfield      #19                 // Field h:La/b/h;
+       682: getfield      #30                 // Field a/b/h.e:[[S
+       685: iload_2
+       686: aaload
+       687: arraylength
+       688: if_icmpge     910
+       691: aload_0
+       692: getfield      #19                 // Field h:La/b/h;
+       695: getfield      #30                 // Field a/b/h.e:[[S
+       698: iload_2
+       699: aaload
+       700: iload         5
+       702: iconst_3
+       703: iadd
+       704: saload
+       705: iconst_2
+       706: irem
+       707: iconst_1
+       708: if_icmpne     809
+       711: aload_0
+       712: aload_1
+       713: aload_0
+       714: getfield      #19                 // Field h:La/b/h;
+       717: getfield      #30                 // Field a/b/h.e:[[S
+       720: iload_2
+       721: aaload
+       722: iload         5
+       724: saload
+       725: iload_3
+       726: aload_0
+       727: getfield      #19                 // Field h:La/b/h;
+       730: getfield      #30                 // Field a/b/h.e:[[S
+       733: iload_2
+       734: aaload
+       735: iload         5
+       737: iconst_1
+       738: iadd
+       739: saload
+       740: iadd
+       741: iload         4
+       743: aload_0
+       744: getfield      #19                 // Field h:La/b/h;
+       747: getfield      #30                 // Field a/b/h.e:[[S
+       750: iload_2
+       751: aaload
+       752: iload         5
+       754: iconst_2
+       755: iadd
+       756: saload
+       757: isub
+       758: aload_0
+       759: getfield      #19                 // Field h:La/b/h;
+       762: getfield      #27                 // Field a/b/h.b:[S
+       765: aload_0
+       766: getfield      #19                 // Field h:La/b/h;
+       769: getfield      #30                 // Field a/b/h.e:[[S
+       772: iload_2
+       773: aaload
+       774: iload         5
+       776: saload
+       777: iconst_5
+       778: imul
+       779: iconst_3
+       780: iadd
+       781: saload
+       782: isub
+       783: getstatic     #17                 // Field f:[I
+       786: aload_0
+       787: getfield      #19                 // Field h:La/b/h;
+       790: getfield      #30                 // Field a/b/h.e:[[S
+       793: iload_2
+       794: aaload
+       795: iload         5
+       797: iconst_3
+       798: iadd
+       799: saload
+       800: iaload
+       801: bipush        20
+       803: invokespecial #46                 // Method a:(Ljavax/microedition/lcdui/Graphics;IIIII)V
+       806: goto          904
+       809: aload_0
+       810: aload_1
+       811: aload_0
+       812: getfield      #19                 // Field h:La/b/h;
+       815: getfield      #30                 // Field a/b/h.e:[[S
+       818: iload_2
+       819: aaload
+       820: iload         5
+       822: saload
+       823: iload_3
+       824: aload_0
+       825: getfield      #19                 // Field h:La/b/h;
+       828: getfield      #30                 // Field a/b/h.e:[[S
+       831: iload_2
+       832: aaload
+       833: iload         5
+       835: iconst_1
+       836: iadd
+       837: saload
+       838: iadd
+       839: iload         4
+       841: aload_0
+       842: getfield      #19                 // Field h:La/b/h;
+       845: getfield      #30                 // Field a/b/h.e:[[S
+       848: iload_2
+       849: aaload
+       850: iload         5
+       852: iconst_2
+       853: iadd
+       854: saload
+       855: isub
+       856: aload_0
+       857: getfield      #19                 // Field h:La/b/h;
+       860: getfield      #27                 // Field a/b/h.b:[S
+       863: aload_0
+       864: getfield      #19                 // Field h:La/b/h;
+       867: getfield      #30                 // Field a/b/h.e:[[S
+       870: iload_2
+       871: aaload
+       872: iload         5
+       874: saload
+       875: iconst_5
+       876: imul
+       877: iconst_4
+       878: iadd
+       879: saload
+       880: isub
+       881: getstatic     #17                 // Field f:[I
+       884: aload_0
+       885: getfield      #19                 // Field h:La/b/h;
+       888: getfield      #30                 // Field a/b/h.e:[[S
+       891: iload_2
+       892: aaload
+       893: iload         5
+       895: iconst_3
+       896: iadd
+       897: saload
+       898: iaload
+       899: bipush        20
+       901: invokespecial #46                 // Method a:(Ljavax/microedition/lcdui/Graphics;IIIII)V
+       904: iinc          5, 4
+       907: goto          676
+       910: return
+        StackMap: length = 0x106 (unknown attribute)
+         00 13 00 0E 00 06 07 00 05 07 00 09 01 01 01 01
+         00 00 00 34 00 05 07 00 05 07 00 09 01 01 01 00
+         00 00 37 00 06 07 00 05 07 00 09 01 01 01 01 00
+         00 00 92 00 00 00 00 00 93 00 05 07 00 05 07 00
+         09 01 01 01 00 00 00 96 00 06 07 00 05 07 00 09
+         01 01 01 01 00 00 01 1B 00 06 07 00 05 07 00 09
+         01 01 01 01 00 00 01 7A 00 06 07 00 05 07 00 09
+         01 01 01 01 00 00 01 80 00 00 00 00 01 81 00 05
+         07 00 05 07 00 09 01 01 01 00 00 01 84 00 06 07
+         00 05 07 00 09 01 01 01 01 00 00 02 22 00 06 07
+         00 05 07 00 09 01 01 01 01 00 00 02 9A 00 06 07
+         00 05 07 00 09 01 01 01 01 00 00 02 A0 00 00 00
+         00 02 A1 00 05 07 00 05 07 00 09 01 01 01 00 00
+         02 A4 00 06 07 00 05 07 00 09 01 01 01 01 00 00
+         03 29 00 06 07 00 05 07 00 09 01 01 01 01 00 00
+         03 88 00 06 07 00 05 07 00 09 01 01 01 01 00 00
+         03 8E 00 00 00 00
+
+  public final boolean i();
+    descriptor: ()Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #19                 // Field h:La/b/h;
+         4: ifnull        17
+         7: aload_0
+         8: getfield      #19                 // Field h:La/b/h;
+        11: getfield      #28                 // Field a/b/h.c:[[S
+        14: ifnonnull     19
+        17: iconst_1
+        18: ireturn
+        19: iconst_0
+        20: ireturn
+        StackMap: length = 0xE (unknown attribute)
+         00 02 00 11 00 00 00 00 00 13 00 00 00 00
+
+  public final short[] j();
+    descriptor: ()[S
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #19                 // Field h:La/b/h;
+         4: getfield      #28                 // Field a/b/h.c:[[S
+         7: ifnonnull     12
+        10: aconst_null
+        11: areturn
+        12: aload_0
+        13: getfield      #19                 // Field h:La/b/h;
+        16: getfield      #32                 // Field a/b/h.g:Z
+        19: ifeq          52
+        22: aload_0
+        23: getfield      #19                 // Field h:La/b/h;
+        26: getfield      #28                 // Field a/b/h.c:[[S
+        29: aload_0
+        30: getfield      #19                 // Field h:La/b/h;
+        33: getfield      #31                 // Field a/b/h.f:[[S
+        36: aload_0
+        37: getfield      #13                 // Field b:B
+        40: aaload
+        41: aload_0
+        42: getfield      #24                 // Field m:I
+        45: iconst_2
+        46: ishl
+        47: iconst_1
+        48: iadd
+        49: saload
+        50: aaload
+        51: areturn
+        52: aload_0
+        53: getfield      #19                 // Field h:La/b/h;
+        56: getfield      #28                 // Field a/b/h.c:[[S
+        59: aload_0
+        60: getfield      #19                 // Field h:La/b/h;
+        63: getfield      #31                 // Field a/b/h.f:[[S
+        66: aload_0
+        67: getfield      #13                 // Field b:B
+        70: aaload
+        71: aload_0
+        72: getfield      #24                 // Field m:I
+        75: iconst_1
+        76: ishl
+        77: iconst_1
+        78: iadd
+        79: saload
+        80: aaload
+        81: areturn
+        StackMap: length = 0x14 (unknown attribute)
+         00 02 00 0C 00 01 07 00 05 00 00 00 34 00 01 07
+         00 05 00 00
+
+  public final short[] k();
+    descriptor: ()[S
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #19                 // Field h:La/b/h;
+         4: getfield      #29                 // Field a/b/h.d:[[S
+         7: ifnonnull     12
+        10: aconst_null
+        11: areturn
+        12: aload_0
+        13: getfield      #19                 // Field h:La/b/h;
+        16: getfield      #32                 // Field a/b/h.g:Z
+        19: ifeq          52
+        22: aload_0
+        23: getfield      #19                 // Field h:La/b/h;
+        26: getfield      #29                 // Field a/b/h.d:[[S
+        29: aload_0
+        30: getfield      #19                 // Field h:La/b/h;
+        33: getfield      #31                 // Field a/b/h.f:[[S
+        36: aload_0
+        37: getfield      #13                 // Field b:B
+        40: aaload
+        41: aload_0
+        42: getfield      #24                 // Field m:I
+        45: iconst_2
+        46: ishl
+        47: iconst_1
+        48: iadd
+        49: saload
+        50: aaload
+        51: areturn
+        52: aload_0
+        53: getfield      #19                 // Field h:La/b/h;
+        56: getfield      #29                 // Field a/b/h.d:[[S
+        59: aload_0
+        60: getfield      #19                 // Field h:La/b/h;
+        63: getfield      #31                 // Field a/b/h.f:[[S
+        66: aload_0
+        67: getfield      #13                 // Field b:B
+        70: aaload
+        71: aload_0
+        72: getfield      #24                 // Field m:I
+        75: iconst_1
+        76: ishl
+        77: iconst_1
+        78: iadd
+        79: saload
+        80: aaload
+        81: areturn
+        StackMap: length = 0x14 (unknown attribute)
+         00 02 00 0C 00 01 07 00 05 00 00 00 34 00 01 07
+         00 05 00 00
+
+  static {};
+    descriptor: ()V
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=4, locals=0, args_size=0
+         0: bipush        8
+         2: newarray       int
+         4: dup
+         5: iconst_0
+         6: iconst_0
+         7: iastore
+         8: dup
+         9: iconst_1
+        10: iconst_5
+        11: iastore
+        12: dup
+        13: iconst_2
+        14: iconst_3
+        15: iastore
+        16: dup
+        17: iconst_3
+        18: bipush        6
+        20: iastore
+        21: dup
+        22: iconst_4
+        23: iconst_2
+        24: iastore
+        25: dup
+        26: iconst_5
+        27: iconst_4
+        28: iastore
+        29: dup
+        30: bipush        6
+        32: iconst_1
+        33: iastore
+        34: dup
+        35: bipush        7
+        37: bipush        7
+        39: iastore
+        40: putstatic     #14                 // Field c:[I
+        43: bipush        8
+        45: newarray       int
+        47: dup
+        48: iconst_0
+        49: iconst_2
+        50: iastore
+        51: dup
+        52: iconst_1
+        53: iconst_4
+        54: iastore
+        55: dup
+        56: iconst_2
+        57: iconst_1
+        58: iastore
+        59: dup
+        60: iconst_3
+        61: bipush        7
+        63: iastore
+        64: dup
+        65: iconst_4
+        66: iconst_0
+        67: iastore
+        68: dup
+        69: iconst_5
+        70: iconst_5
+        71: iastore
+        72: dup
+        73: bipush        6
+        75: iconst_3
+        76: iastore
+        77: dup
+        78: bipush        7
+        80: bipush        6
+        82: iastore
+        83: putstatic     #15                 // Field d:[I
+        86: bipush        8
+        88: newarray       int
+        90: dup
+        91: iconst_0
+        92: iconst_3
+        93: iastore
+        94: dup
+        95: iconst_1
+        96: bipush        6
+        98: iastore
+        99: dup
+       100: iconst_2
+       101: iconst_0
+       102: iastore
+       103: dup
+       104: iconst_3
+       105: iconst_5
+       106: iastore
+       107: dup
+       108: iconst_4
+       109: iconst_1
+       110: iastore
+       111: dup
+       112: iconst_5
+       113: bipush        7
+       115: iastore
+       116: dup
+       117: bipush        6
+       119: iconst_2
+       120: iastore
+       121: dup
+       122: bipush        7
+       124: iconst_4
+       125: iastore
+       126: putstatic     #16                 // Field e:[I
+       129: bipush        8
+       131: newarray       int
+       133: dup
+       134: iconst_0
+       135: iconst_1
+       136: iastore
+       137: dup
+       138: iconst_1
+       139: bipush        7
+       141: iastore
+       142: dup
+       143: iconst_2
+       144: iconst_2
+       145: iastore
+       146: dup
+       147: iconst_3
+       148: iconst_4
+       149: iastore
+       150: dup
+       151: iconst_4
+       152: iconst_3
+       153: iastore
+       154: dup
+       155: iconst_5
+       156: bipush        6
+       158: iastore
+       159: dup
+       160: bipush        6
+       162: iconst_0
+       163: iastore
+       164: dup
+       165: bipush        7
+       167: iconst_5
+       168: iastore
+       169: putstatic     #17                 // Field f:[I
+       172: return
+}

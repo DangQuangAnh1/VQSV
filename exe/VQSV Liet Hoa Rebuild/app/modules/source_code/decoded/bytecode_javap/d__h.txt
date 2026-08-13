@@ -1,0 +1,363 @@
+Classfile <original-s60-classes>/d/h.class
+  Last modified Feb 1, 2013; size 3669 bytes
+  SHA-256 checksum badbcb8ee76aa66273204e9d5dd83a686bfd4d136b3faa7c2cdb026f2806ab6b
+public class d.h
+  minor version: 3
+  major version: 45
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #7                          // d/h
+  super_class: #11                        // java/lang/Object
+  interfaces: 0, fields: 6, methods: 20, attributes: 0
+Constant pool:
+    #1 = String             #118          // invalid key to \'next\'
+    #2 = String             #127          // table index is nil
+    #3 = Class              #101          // "[Ljava/lang/Object;"
+    #4 = Class              #106          // d/a
+    #5 = Class              #107          // d/b
+    #6 = Class              #108          // d/g
+    #7 = Class              #109          // d/h
+    #8 = Class              #119          // java/lang/ArrayIndexOutOfBoundsException
+    #9 = Class              #120          // java/lang/Boolean
+   #10 = Class              #121          // java/lang/Integer
+   #11 = Class              #122          // java/lang/Object
+   #12 = Class              #123          // java/lang/String
+   #13 = Class              #124          // java/lang/System
+   #14 = Class              #125          // java/lang/ref/Reference
+   #15 = Class              #126          // java/lang/ref/WeakReference
+   #16 = Fieldref           #7.#58        // d/h.a:[Ljava/lang/Object;
+   #17 = Fieldref           #7.#61        // d/h.b:[Ljava/lang/Object;
+   #18 = Fieldref           #7.#64        // d/h.c:[I
+   #19 = Fieldref           #7.#67        // d/h.d:I
+   #20 = Fieldref           #7.#69        // d/h.e:Z
+   #21 = Fieldref           #7.#72        // d/h.f:Z
+   #22 = Methodref          #4.#55        // d/a.a:(ZLjava/lang/String;)V
+   #23 = Methodref          #6.#50        // d/g.a:(I)Ljava/lang/Integer;
+   #24 = Methodref          #7.#48        // d/h."<init>":()V
+   #25 = Methodref          #7.#51        // d/h.a:(ILjava/lang/Object;)V
+   #26 = Methodref          #7.#52        // d/h.a:(Ljava/lang/Object;)Ljava/lang/Object;
+   #27 = Methodref          #7.#53        // d/h.a:(Ljava/lang/Object;I)I
+   #28 = Methodref          #7.#54        // d/h.a:(Ljava/lang/Object;Ljava/lang/Object;)V
+   #29 = Methodref          #7.#56        // d/h.a:(ZZ)V
+   #30 = Methodref          #7.#57        // d/h.a:([Ljava/lang/Object;Z)V
+   #31 = Methodref          #7.#59        // d/h.b:(I)I
+   #32 = Methodref          #7.#60        // d/h.b:(Ljava/lang/Object;I)I
+   #33 = Methodref          #7.#62        // d/h.c:(I)Ljava/lang/Object;
+   #34 = Methodref          #7.#63        // d/h.c:(Ljava/lang/Object;)I
+   #35 = Methodref          #7.#65        // d/h.d:(I)Ljava/lang/Object;
+   #36 = Methodref          #7.#66        // d/h.d:(Ljava/lang/Object;)Ljava/lang/Object;
+   #37 = Methodref          #7.#68        // d/h.e:(Ljava/lang/Object;)Ljava/lang/Object;
+   #38 = Methodref          #7.#71        // d/h.f:(Ljava/lang/Object;)Z
+   #39 = Methodref          #7.#73        // d/h.g:(Ljava/lang/Object;)V
+   #40 = Methodref          #10.#75       // java/lang/Integer.hashCode:()I
+   #41 = Methodref          #10.#77       // java/lang/Integer.intValue:()I
+   #42 = Methodref          #11.#48       // java/lang/Object."<init>":()V
+   #43 = Methodref          #11.#70       // java/lang/Object.equals:(Ljava/lang/Object;)Z
+   #44 = Methodref          #11.#75       // java/lang/Object.hashCode:()I
+   #45 = Methodref          #13.#76       // java/lang/System.identityHashCode:(Ljava/lang/Object;)I
+   #46 = Methodref          #14.#74       // java/lang/ref/Reference.get:()Ljava/lang/Object;
+   #47 = Methodref          #15.#49       // java/lang/ref/WeakReference."<init>":(Ljava/lang/Object;)V
+   #48 = NameAndType        #95:#80       // "<init>":()V
+   #49 = NameAndType        #95:#88       // "<init>":(Ljava/lang/Object;)V
+   #50 = NameAndType        #102:#83      // a:(I)Ljava/lang/Integer;
+   #51 = NameAndType        #102:#85      // a:(ILjava/lang/Object;)V
+   #52 = NameAndType        #102:#87      // a:(Ljava/lang/Object;)Ljava/lang/Object;
+   #53 = NameAndType        #102:#90      // a:(Ljava/lang/Object;I)I
+   #54 = NameAndType        #102:#91      // a:(Ljava/lang/Object;Ljava/lang/Object;)V
+   #55 = NameAndType        #102:#92      // a:(ZLjava/lang/String;)V
+   #56 = NameAndType        #102:#93      // a:(ZZ)V
+   #57 = NameAndType        #102:#94      // a:([Ljava/lang/Object;Z)V
+   #58 = NameAndType        #102:#101     // a:[Ljava/lang/Object;
+   #59 = NameAndType        #103:#82      // b:(I)I
+   #60 = NameAndType        #103:#90      // b:(Ljava/lang/Object;I)I
+   #61 = NameAndType        #103:#101     // b:[Ljava/lang/Object;
+   #62 = NameAndType        #104:#84      // c:(I)Ljava/lang/Object;
+   #63 = NameAndType        #104:#86      // c:(Ljava/lang/Object;)I
+   #64 = NameAndType        #104:#100     // c:[I
+   #65 = NameAndType        #105:#84      // d:(I)Ljava/lang/Object;
+   #66 = NameAndType        #105:#87      // d:(Ljava/lang/Object;)Ljava/lang/Object;
+   #67 = NameAndType        #105:#97      // d:I
+   #68 = NameAndType        #110:#87      // e:(Ljava/lang/Object;)Ljava/lang/Object;
+   #69 = NameAndType        #110:#99      // e:Z
+   #70 = NameAndType        #111:#89      // equals:(Ljava/lang/Object;)Z
+   #71 = NameAndType        #112:#89      // f:(Ljava/lang/Object;)Z
+   #72 = NameAndType        #112:#99      // f:Z
+   #73 = NameAndType        #113:#88      // g:(Ljava/lang/Object;)V
+   #74 = NameAndType        #114:#79      // get:()Ljava/lang/Object;
+   #75 = NameAndType        #115:#78      // hashCode:()I
+   #76 = NameAndType        #116:#86      // identityHashCode:(Ljava/lang/Object;)I
+   #77 = NameAndType        #117:#78      // intValue:()I
+   #78 = Utf8               ()I
+   #79 = Utf8               ()Ljava/lang/Object;
+   #80 = Utf8               ()V
+   #81 = Utf8               (B)V
+   #82 = Utf8               (I)I
+   #83 = Utf8               (I)Ljava/lang/Integer;
+   #84 = Utf8               (I)Ljava/lang/Object;
+   #85 = Utf8               (ILjava/lang/Object;)V
+   #86 = Utf8               (Ljava/lang/Object;)I
+   #87 = Utf8               (Ljava/lang/Object;)Ljava/lang/Object;
+   #88 = Utf8               (Ljava/lang/Object;)V
+   #89 = Utf8               (Ljava/lang/Object;)Z
+   #90 = Utf8               (Ljava/lang/Object;I)I
+   #91 = Utf8               (Ljava/lang/Object;Ljava/lang/Object;)V
+   #92 = Utf8               (ZLjava/lang/String;)V
+   #93 = Utf8               (ZZ)V
+   #94 = Utf8               ([Ljava/lang/Object;Z)V
+   #95 = Utf8               <init>
+   #96 = Utf8               Code
+   #97 = Utf8               I
+   #98 = Utf8               StackMap
+   #99 = Utf8               Z
+  #100 = Utf8               [I
+  #101 = Utf8               [Ljava/lang/Object;
+  #102 = Utf8               a
+  #103 = Utf8               b
+  #104 = Utf8               c
+  #105 = Utf8               d
+  #106 = Utf8               d/a
+  #107 = Utf8               d/b
+  #108 = Utf8               d/g
+  #109 = Utf8               d/h
+  #110 = Utf8               e
+  #111 = Utf8               equals
+  #112 = Utf8               f
+  #113 = Utf8               g
+  #114 = Utf8               get
+  #115 = Utf8               hashCode
+  #116 = Utf8               identityHashCode
+  #117 = Utf8               intValue
+  #118 = Utf8               invalid key to \'next\'
+  #119 = Utf8               java/lang/ArrayIndexOutOfBoundsException
+  #120 = Utf8               java/lang/Boolean
+  #121 = Utf8               java/lang/Integer
+  #122 = Utf8               java/lang/Object
+  #123 = Utf8               java/lang/String
+  #124 = Utf8               java/lang/System
+  #125 = Utf8               java/lang/ref/Reference
+  #126 = Utf8               java/lang/ref/WeakReference
+  #127 = Utf8               table index is nil
+{
+  public void a(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=5, args_size=3
+         0: aload_1
+         1: invokestatic  #39                 // Method g:(Ljava/lang/Object;)V
+         4: aload_0
+         5: aload_1
+         6: invokespecial #34                 // Method c:(Ljava/lang/Object;)I
+         9: istore_3
+        10: aload_0
+        11: aload_1
+        12: iload_3
+        13: invokespecial #27                 // Method a:(Ljava/lang/Object;I)I
+        16: dup
+        17: istore        4
+        19: ifge          30
+        22: aload_0
+        23: aload_1
+        24: iload_3
+        25: invokespecial #32                 // Method b:(Ljava/lang/Object;I)I
+        28: istore        4
+        30: aload_0
+        31: iload         4
+        33: aload_2
+        34: astore_3
+        35: istore_2
+        36: dup
+        37: astore_1
+        38: getfield      #21                 // Field f:Z
+        41: ifeq          49
+        44: aload_3
+        45: invokestatic  #37                 // Method e:(Ljava/lang/Object;)Ljava/lang/Object;
+        48: astore_3
+        49: aload_1
+        50: getfield      #17                 // Field b:[Ljava/lang/Object;
+        53: iload_2
+        54: aload_3
+        55: aastore
+        56: return
+        StackMap: length = 0x1F (unknown attribute)
+         00 02 00 1E 00 05 07 00 07 00 07 00 0B 00 01 00
+         00 00 31 00 04 00 07 00 07 01 07 00 0B 00 00
+
+  public java.lang.Object a(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=3, args_size=2
+         0: aload_1
+         1: invokestatic  #39                 // Method g:(Ljava/lang/Object;)V
+         4: aload_0
+         5: aload_1
+         6: invokespecial #34                 // Method c:(Ljava/lang/Object;)I
+         9: istore_2
+        10: aload_0
+        11: aload_1
+        12: iload_2
+        13: invokespecial #27                 // Method a:(Ljava/lang/Object;I)I
+        16: dup
+        17: istore_1
+        18: iflt          27
+        21: aload_0
+        22: iload_1
+        23: invokespecial #35                 // Method d:(I)Ljava/lang/Object;
+        26: areturn
+        27: aconst_null
+        28: areturn
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 1B 00 00 00 00
+
+  public java.lang.Object a(int);
+    descriptor: (I)Ljava/lang/Object;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: iload_1
+         2: invokestatic  #23                 // Method d/g.a:(I)Ljava/lang/Integer;
+         5: invokevirtual #26                 // Method a:(Ljava/lang/Object;)Ljava/lang/Object;
+         8: areturn
+
+  public java.lang.Object b(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=4, args_size=2
+         0: iconst_0
+         1: istore_2
+         2: aload_1
+         3: ifnull        35
+         6: aload_0
+         7: aload_1
+         8: invokespecial #34                 // Method c:(Ljava/lang/Object;)I
+        11: istore_3
+        12: iconst_1
+        13: aload_0
+        14: aload_1
+        15: iload_3
+        16: invokespecial #27                 // Method a:(Ljava/lang/Object;I)I
+        19: iadd
+        20: dup
+        21: istore_2
+        22: ifle          29
+        25: iconst_1
+        26: goto          30
+        29: iconst_0
+        30: ldc           #1                  // String invalid key to \'next\'
+        32: invokestatic  #22                 // Method d/a.a:(ZLjava/lang/String;)V
+        35: iload_2
+        36: aload_0
+        37: getfield      #16                 // Field a:[Ljava/lang/Object;
+        40: arraylength
+        41: if_icmpne     46
+        44: aconst_null
+        45: areturn
+        46: aload_0
+        47: iload_2
+        48: invokespecial #33                 // Method c:(I)Ljava/lang/Object;
+        51: dup
+        52: astore_3
+        53: ifnull        66
+        56: aload_0
+        57: iload_2
+        58: invokespecial #35                 // Method d:(I)Ljava/lang/Object;
+        61: ifnull        66
+        64: aload_3
+        65: areturn
+        66: iinc          2, 1
+        69: goto          35
+        StackMap: length = 0x3A (unknown attribute)
+         00 05 00 1D 00 03 07 00 07 00 01 00 00 00 1E 00
+         03 07 00 07 00 01 00 01 01 00 23 00 03 07 00 07
+         00 01 00 00 00 2E 00 03 07 00 07 00 01 00 00 00
+         42 00 03 07 00 07 00 01 00 00
+
+  public int a();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=5, args_size=1
+         0: aload_0
+         1: getfield      #16                 // Field a:[Ljava/lang/Object;
+         4: arraylength
+         5: istore_1
+         6: iconst_0
+         7: istore_2
+         8: goto          43
+        11: iload_1
+        12: iload_2
+        13: iadd
+        14: iconst_1
+        15: iadd
+        16: iconst_1
+        17: ishr
+        18: dup
+        19: istore_3
+        20: invokestatic  #23                 // Method d/g.a:(I)Ljava/lang/Integer;
+        23: astore        4
+        25: aload_0
+        26: aload         4
+        28: invokevirtual #26                 // Method a:(Ljava/lang/Object;)Ljava/lang/Object;
+        31: ifnonnull     41
+        34: iload_3
+        35: iconst_1
+        36: isub
+        37: istore_1
+        38: goto          43
+        41: iload_3
+        42: istore_2
+        43: iload_2
+        44: iload_1
+        45: if_icmplt     11
+        48: iload_2
+        49: ireturn
+        StackMap: length = 0x24 (unknown attribute)
+         00 03 00 0B 00 03 07 00 07 01 01 00 00 00 29 00
+         04 07 00 07 01 00 01 00 00 00 2B 00 03 07 00 07
+         01 01 00 00
+
+  public d.h(byte);
+    descriptor: (B)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=2, args_size=2
+         0: aload_0
+         1: invokespecial #24                 // Method "<init>":()V
+         4: return
+
+  public void a(boolean, boolean);
+    descriptor: (ZZ)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=3, args_size=3
+         0: iload_1
+         1: aload_0
+         2: getfield      #20                 // Field e:Z
+         5: if_icmpeq     22
+         8: aload_0
+         9: aload_0
+        10: getfield      #16                 // Field a:[Ljava/lang/Object;
+        13: iload_1
+        14: invokespecial #30                 // Method a:([Ljava/lang/Object;Z)V
+        17: aload_0
+        18: iload_1
+        19: putfield      #20                 // Field e:Z
+        22: iload_2
+        23: aload_0
+        24: getfield      #21                 // Field f:Z
+        27: if_icmpeq     44
+        30: aload_0
+        31: aload_0
+        32: getfield      #17                 // Field b:[Ljava/lang/Object;
+        35: iload_2
+        36: invokespecial #30                 // Method a:([Ljava/lang/Object;Z)V
+        39: aload_0
+        40: iload_2
+        41: putfield      #21                 // Field f:Z
+        44: return
+        StackMap: length = 0x13 (unknown attribute)
+         00 02 00 16 00 03 07 00 07 00 01 00 00 00 2C 00
+         00 00 00
+}

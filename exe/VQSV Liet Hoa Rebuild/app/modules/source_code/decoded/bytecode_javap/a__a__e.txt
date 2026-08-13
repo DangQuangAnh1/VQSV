@@ -1,0 +1,886 @@
+Classfile <original-s60-classes>/a/a/e.class
+  Last modified Feb 1, 2013; size 4535 bytes
+  SHA-256 checksum dde0d18faf778b6d01b47748142d0bc74f793ab34e10aecd7717ccbef3ecfb8b
+public final class a.a.e
+  minor version: 0
+  major version: 47
+  flags: (0x0031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER
+  this_class: #9                          // a/a/e
+  super_class: #14                        // java/lang/Object
+  interfaces: 0, fields: 13, methods: 16, attributes: 0
+Constant pool:
+    #1 = String             #104          //
+    #2 = String             #129          // .mid
+    #3 = String             #140          // VolumeControl
+    #4 = String             #150          // audio/amr
+    #5 = String             #151          // audio/midi
+    #6 = String             #152          // audio/x-tone-seq
+    #7 = String             #153          // audio/x-wav
+    #8 = Class              #141          // "[B"
+    #9 = Class              #146          // a/a/e
+   #10 = Class              #147          // a/a/i
+   #11 = Class              #154          // b
+   #12 = Class              #169          // java/io/InputStream
+   #13 = Class              #170          // java/lang/Exception
+   #14 = Class              #171          // java/lang/Object
+   #15 = Class              #172          // java/lang/String
+   #16 = Class              #173          // java/lang/StringBuffer
+   #17 = Class              #174          // javax/microedition/media/Manager
+   #18 = Class              #175          // javax/microedition/media/Player
+   #19 = Class              #176          // javax/microedition/media/control/VolumeControl
+   #20 = Fieldref           #9.#72        // a/a/e.a:[B
+   #21 = Fieldref           #9.#76        // a/a/e.b:Ljava/lang/String;
+   #22 = Fieldref           #9.#77        // a/a/e.c:[[B
+   #23 = Fieldref           #9.#80        // a/a/e.d:I
+   #24 = Fieldref           #9.#82        // a/a/e.e:I
+   #25 = Fieldref           #9.#83        // a/a/e.f:[Ljavax/microedition/media/Player;
+   #26 = Fieldref           #9.#84        // a/a/e.g:S
+   #27 = Fieldref           #9.#88        // a/a/e.h:[Ljavax/microedition/media/Player;
+   #28 = Fieldref           #9.#89        // a/a/e.i:[Ljava/lang/String;
+   #29 = Fieldref           #9.#90        // a/a/e.j:Ljavax/microedition/media/control/VolumeControl;
+   #30 = Fieldref           #9.#91        // a/a/e.k:B
+   #31 = Fieldref           #9.#92        // a/a/e.l:Ljavax/microedition/media/PlayerListener;
+   #32 = Fieldref           #9.#93        // a/a/e.m:Ljavax/microedition/media/PlayerListener;
+   #33 = Methodref          #9.#65        // a/a/e.a:(I)V
+   #34 = Methodref          #9.#67        // a/a/e.a:(Ljava/lang/String;I)Ljavax/microedition/media/Player;
+   #35 = Methodref          #9.#68        // a/a/e.a:(Ljavax/microedition/media/Player;)Z
+   #36 = Methodref          #9.#69        // a/a/e.a:(Ljavax/microedition/media/Player;I)V
+   #37 = Methodref          #9.#70        // a/a/e.a:(Ljavax/microedition/media/Player;IIZZ)V
+   #38 = Methodref          #9.#71        // a/a/e.a:(Ljavax/microedition/media/Player;Z)V
+   #39 = Methodref          #10.#64       // a/a/i."<init>":(La/a/e;)V
+   #40 = Methodref          #11.#66       // b.a:(Ljava/lang/String;)Ljava/io/InputStream;
+   #41 = Methodref          #12.#78       // java/io/InputStream.close:()V
+   #42 = Methodref          #13.#95       // java/lang/Exception.printStackTrace:()V
+   #43 = Methodref          #14.#63       // java/lang/Object."<init>":()V
+   #44 = Methodref          #14.#85       // java/lang/Object.getClass:()Ljava/lang/Class;
+   #45 = Methodref          #16.#63       // java/lang/StringBuffer."<init>":()V
+   #46 = Methodref          #16.#74       // java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+   #47 = Methodref          #16.#75       // java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+   #48 = Methodref          #16.#103      // java/lang/StringBuffer.toString:()Ljava/lang/String;
+   #49 = Methodref          #17.#79       // javax/microedition/media/Manager.createPlayer:(Ljava/io/InputStream;Ljava/lang/String;)Ljavax/microedition/media/Player;
+   #50 = InterfaceMethodref #18.#73       // javax/microedition/media/Player.addPlayerListener:(Ljavax/microedition/media/PlayerListener;)V
+   #51 = InterfaceMethodref #18.#78       // javax/microedition/media/Player.close:()V
+   #52 = InterfaceMethodref #18.#81       // javax/microedition/media/Player.deallocate:()V
+   #53 = InterfaceMethodref #18.#86       // javax/microedition/media/Player.getControl:(Ljava/lang/String;)Ljavax/microedition/media/Control;
+   #54 = InterfaceMethodref #18.#87       // javax/microedition/media/Player.getState:()I
+   #55 = InterfaceMethodref #18.#94       // javax/microedition/media/Player.prefetch:()V
+   #56 = InterfaceMethodref #18.#96       // javax/microedition/media/Player.realize:()V
+   #57 = InterfaceMethodref #18.#97       // javax/microedition/media/Player.removePlayerListener:(Ljavax/microedition/media/PlayerListener;)V
+   #58 = InterfaceMethodref #18.#99       // javax/microedition/media/Player.setLoopCount:(I)V
+   #59 = InterfaceMethodref #18.#100      // javax/microedition/media/Player.setMediaTime:(J)J
+   #60 = InterfaceMethodref #18.#101      // javax/microedition/media/Player.start:()V
+   #61 = InterfaceMethodref #18.#102      // javax/microedition/media/Player.stop:()V
+   #62 = InterfaceMethodref #19.#98       // javax/microedition/media/control/VolumeControl.setLevel:(I)I
+   #63 = NameAndType        #131:#108     // "<init>":()V
+   #64 = NameAndType        #131:#116     // "<init>":(La/a/e;)V
+   #65 = NameAndType        #145:#112     // a:(I)V
+   #66 = NameAndType        #145:#119     // a:(Ljava/lang/String;)Ljava/io/InputStream;
+   #67 = NameAndType        #145:#122     // a:(Ljava/lang/String;I)Ljavax/microedition/media/Player;
+   #68 = NameAndType        #145:#123     // a:(Ljavax/microedition/media/Player;)Z
+   #69 = NameAndType        #145:#124     // a:(Ljavax/microedition/media/Player;I)V
+   #70 = NameAndType        #145:#125     // a:(Ljavax/microedition/media/Player;IIZZ)V
+   #71 = NameAndType        #145:#126     // a:(Ljavax/microedition/media/Player;Z)V
+   #72 = NameAndType        #145:#141     // a:[B
+   #73 = NameAndType        #148:#127     // addPlayerListener:(Ljavax/microedition/media/PlayerListener;)V
+   #74 = NameAndType        #149:#111     // append:(I)Ljava/lang/StringBuffer;
+   #75 = NameAndType        #149:#120     // append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+   #76 = NameAndType        #154:#135     // b:Ljava/lang/String;
+   #77 = NameAndType        #155:#144     // c:[[B
+   #78 = NameAndType        #156:#108     // close:()V
+   #79 = NameAndType        #157:#118     // createPlayer:(Ljava/io/InputStream;Ljava/lang/String;)Ljavax/microedition/media/Player;
+   #80 = NameAndType        #158:#134     // d:I
+   #81 = NameAndType        #159:#108     // deallocate:()V
+   #82 = NameAndType        #160:#134     // e:I
+   #83 = NameAndType        #161:#143     // f:[Ljavax/microedition/media/Player;
+   #84 = NameAndType        #162:#138     // g:S
+   #85 = NameAndType        #163:#106     // getClass:()Ljava/lang/Class;
+   #86 = NameAndType        #164:#121     // getControl:(Ljava/lang/String;)Ljavax/microedition/media/Control;
+   #87 = NameAndType        #165:#105     // getState:()I
+   #88 = NameAndType        #166:#143     // h:[Ljavax/microedition/media/Player;
+   #89 = NameAndType        #167:#142     // i:[Ljava/lang/String;
+   #90 = NameAndType        #168:#137     // j:Ljavax/microedition/media/control/VolumeControl;
+   #91 = NameAndType        #177:#132     // k:B
+   #92 = NameAndType        #178:#136     // l:Ljavax/microedition/media/PlayerListener;
+   #93 = NameAndType        #179:#136     // m:Ljavax/microedition/media/PlayerListener;
+   #94 = NameAndType        #180:#108     // prefetch:()V
+   #95 = NameAndType        #181:#108     // printStackTrace:()V
+   #96 = NameAndType        #182:#108     // realize:()V
+   #97 = NameAndType        #183:#127     // removePlayerListener:(Ljavax/microedition/media/PlayerListener;)V
+   #98 = NameAndType        #184:#110     // setLevel:(I)I
+   #99 = NameAndType        #185:#112     // setLoopCount:(I)V
+  #100 = NameAndType        #186:#115     // setMediaTime:(J)J
+  #101 = NameAndType        #187:#108     // start:()V
+  #102 = NameAndType        #188:#108     // stop:()V
+  #103 = NameAndType        #189:#107     // toString:()Ljava/lang/String;
+  #104 = Utf8
+  #105 = Utf8               ()I
+  #106 = Utf8               ()Ljava/lang/Class;
+  #107 = Utf8               ()Ljava/lang/String;
+  #108 = Utf8               ()V
+  #109 = Utf8               (B)V
+  #110 = Utf8               (I)I
+  #111 = Utf8               (I)Ljava/lang/StringBuffer;
+  #112 = Utf8               (I)V
+  #113 = Utf8               (II)V
+  #114 = Utf8               (IIBLjava/lang/String;)V
+  #115 = Utf8               (J)J
+  #116 = Utf8               (La/a/e;)V
+  #117 = Utf8               (La/a/e;)[[B
+  #118 = Utf8               (Ljava/io/InputStream;Ljava/lang/String;)Ljavax/microedition/media/Player;
+  #119 = Utf8               (Ljava/lang/String;)Ljava/io/InputStream;
+  #120 = Utf8               (Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #121 = Utf8               (Ljava/lang/String;)Ljavax/microedition/media/Control;
+  #122 = Utf8               (Ljava/lang/String;I)Ljavax/microedition/media/Player;
+  #123 = Utf8               (Ljavax/microedition/media/Player;)Z
+  #124 = Utf8               (Ljavax/microedition/media/Player;I)V
+  #125 = Utf8               (Ljavax/microedition/media/Player;IIZZ)V
+  #126 = Utf8               (Ljavax/microedition/media/Player;Z)V
+  #127 = Utf8               (Ljavax/microedition/media/PlayerListener;)V
+  #128 = Utf8               ([B)V
+  #129 = Utf8               .mid
+  #130 = Utf8               <clinit>
+  #131 = Utf8               <init>
+  #132 = Utf8               B
+  #133 = Utf8               Code
+  #134 = Utf8               I
+  #135 = Utf8               Ljava/lang/String;
+  #136 = Utf8               Ljavax/microedition/media/PlayerListener;
+  #137 = Utf8               Ljavax/microedition/media/control/VolumeControl;
+  #138 = Utf8               S
+  #139 = Utf8               StackMap
+  #140 = Utf8               VolumeControl
+  #141 = Utf8               [B
+  #142 = Utf8               [Ljava/lang/String;
+  #143 = Utf8               [Ljavax/microedition/media/Player;
+  #144 = Utf8               [[B
+  #145 = Utf8               a
+  #146 = Utf8               a/a/e
+  #147 = Utf8               a/a/i
+  #148 = Utf8               addPlayerListener
+  #149 = Utf8               append
+  #150 = Utf8               audio/amr
+  #151 = Utf8               audio/midi
+  #152 = Utf8               audio/x-tone-seq
+  #153 = Utf8               audio/x-wav
+  #154 = Utf8               b
+  #155 = Utf8               c
+  #156 = Utf8               close
+  #157 = Utf8               createPlayer
+  #158 = Utf8               d
+  #159 = Utf8               deallocate
+  #160 = Utf8               e
+  #161 = Utf8               f
+  #162 = Utf8               g
+  #163 = Utf8               getClass
+  #164 = Utf8               getControl
+  #165 = Utf8               getState
+  #166 = Utf8               h
+  #167 = Utf8               i
+  #168 = Utf8               j
+  #169 = Utf8               java/io/InputStream
+  #170 = Utf8               java/lang/Exception
+  #171 = Utf8               java/lang/Object
+  #172 = Utf8               java/lang/String
+  #173 = Utf8               java/lang/StringBuffer
+  #174 = Utf8               javax/microedition/media/Manager
+  #175 = Utf8               javax/microedition/media/Player
+  #176 = Utf8               javax/microedition/media/control/VolumeControl
+  #177 = Utf8               k
+  #178 = Utf8               l
+  #179 = Utf8               m
+  #180 = Utf8               prefetch
+  #181 = Utf8               printStackTrace
+  #182 = Utf8               realize
+  #183 = Utf8               removePlayerListener
+  #184 = Utf8               setLevel
+  #185 = Utf8               setLoopCount
+  #186 = Utf8               setMediaTime
+  #187 = Utf8               start
+  #188 = Utf8               stop
+  #189 = Utf8               toString
+{
+  public a.a.e(int, int, byte, java.lang.String);
+    descriptor: (IIBLjava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=9, locals=5, args_size=5
+         0: aload_0
+         1: invokespecial #43                 // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: bipush        6
+         7: newarray       byte
+         9: dup
+        10: iconst_0
+        11: iconst_0
+        12: bastore
+        13: dup
+        14: iconst_1
+        15: bipush        20
+        17: bastore
+        18: dup
+        19: iconst_2
+        20: bipush        40
+        22: bastore
+        23: dup
+        24: iconst_3
+        25: bipush        60
+        27: bastore
+        28: dup
+        29: iconst_4
+        30: bipush        80
+        32: bastore
+        33: dup
+        34: iconst_5
+        35: bipush        100
+        37: bastore
+        38: putfield      #20                 // Field a:[B
+        41: aload_0
+        42: ldc           #1                  // String
+        44: putfield      #21                 // Field b:Ljava/lang/String;
+        47: aload_0
+        48: iconst_4
+        49: anewarray     #8                  // class "[B"
+        52: dup
+        53: iconst_0
+        54: iconst_3
+        55: newarray       byte
+        57: dup
+        58: iconst_0
+        59: iconst_2
+        60: bastore
+        61: dup
+        62: iconst_1
+        63: iconst_2
+        64: bastore
+        65: dup
+        66: iconst_2
+        67: iconst_0
+        68: bastore
+        69: aastore
+        70: dup
+        71: iconst_1
+        72: iconst_3
+        73: newarray       byte
+        75: dup
+        76: iconst_0
+        77: aload_0
+        78: getfield      #20                 // Field a:[B
+        81: arraylength
+        82: iconst_1
+        83: isub
+        84: i2b
+        85: bastore
+        86: dup
+        87: iconst_1
+        88: aload_0
+        89: getfield      #20                 // Field a:[B
+        92: arraylength
+        93: iconst_1
+        94: isub
+        95: i2b
+        96: bastore
+        97: dup
+        98: iconst_2
+        99: iconst_1
+       100: bastore
+       101: aastore
+       102: dup
+       103: iconst_2
+       104: iconst_3
+       105: newarray       byte
+       107: dup
+       108: iconst_0
+       109: iconst_m1
+       110: bastore
+       111: dup
+       112: iconst_1
+       113: iconst_m1
+       114: bastore
+       115: dup
+       116: iconst_2
+       117: iconst_m1
+       118: bastore
+       119: aastore
+       120: dup
+       121: iconst_3
+       122: iconst_3
+       123: newarray       byte
+       125: dup
+       126: iconst_0
+       127: iconst_0
+       128: bastore
+       129: dup
+       130: iconst_1
+       131: iconst_0
+       132: bastore
+       133: dup
+       134: iconst_2
+       135: iconst_0
+       136: bastore
+       137: aastore
+       138: putfield      #22                 // Field c:[[B
+       141: aload_0
+       142: iconst_0
+       143: putfield      #23                 // Field d:I
+       146: aload_0
+       147: iconst_0
+       148: putfield      #24                 // Field e:I
+       151: aload_0
+       152: aconst_null
+       153: putfield      #29                 // Field j:Ljavax/microedition/media/control/VolumeControl;
+       156: aload_0
+       157: iconst_0
+       158: putfield      #30                 // Field k:B
+       161: aload_0
+       162: new           #10                 // class a/a/i
+       165: dup
+       166: aload_0
+       167: invokespecial #39                 // Method a/a/i."<init>":(La/a/e;)V
+       170: putfield      #31                 // Field l:Ljavax/microedition/media/PlayerListener;
+       173: aload_0
+       174: aload_0
+       175: getfield      #31                 // Field l:Ljavax/microedition/media/PlayerListener;
+       178: putfield      #32                 // Field m:Ljavax/microedition/media/PlayerListener;
+       181: aload_0
+       182: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+       185: ifnonnull     203
+       188: aload_0
+       189: bipush        7
+       191: putfield      #26                 // Field g:S
+       194: aload_0
+       195: bipush        7
+       197: anewarray     #18                 // class javax/microedition/media/Player
+       200: putfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+       203: aload_0
+       204: getfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+       207: pop
+       208: aload_0
+       209: iconst_0
+       210: putfield      #30                 // Field k:B
+       213: aload_0
+       214: aload         4
+       216: putfield      #21                 // Field b:Ljava/lang/String;
+       219: return
+        StackMap: length = 0x11 (unknown attribute)
+         00 01 00 CB 00 05 07 00 09 00 00 00 07 00 0F 00
+         00
+
+  public final void a();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=2, args_size=1
+         0: aload_0
+         1: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+         4: ifnull        31
+         7: iconst_0
+         8: istore_1
+         9: iload_1
+        10: aload_0
+        11: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        14: arraylength
+        15: if_icmpge     31
+        18: aload_0
+        19: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        22: iload_1
+        23: aconst_null
+        24: aastore
+        25: iinc          1, 1
+        28: goto          9
+        31: aload_0
+        32: getfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+        35: ifnull        62
+        38: iconst_0
+        39: istore_1
+        40: iload_1
+        41: aload_0
+        42: getfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+        45: arraylength
+        46: if_icmpge     62
+        49: aload_0
+        50: getfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+        53: iload_1
+        54: aconst_null
+        55: aastore
+        56: iinc          1, 1
+        59: goto          40
+        62: aload_0
+        63: aconst_null
+        64: putfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        67: aload_0
+        68: aconst_null
+        69: putfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+        72: return
+        StackMap: length = 0x28 (unknown attribute)
+         00 04 00 09 00 02 07 00 09 01 00 00 00 1F 00 01
+         07 00 09 00 00 00 28 00 02 07 00 09 01 00 00 00
+         3E 00 01 07 00 09 00 00
+
+  public final void a(byte[]);
+    descriptor: ([B)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=3, args_size=2
+         0: iconst_0
+         1: istore_2
+         2: iload_2
+         3: aload_1
+         4: arraylength
+         5: if_icmpge     72
+         8: aload_1
+         9: iload_2
+        10: baload
+        11: iconst_m1
+        12: if_icmpeq     66
+        15: aload_0
+        16: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        19: aload_1
+        20: iload_2
+        21: baload
+        22: aaload
+        23: ifnonnull     66
+        26: aload_0
+        27: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        30: aload_1
+        31: iload_2
+        32: baload
+        33: new           #16                 // class java/lang/StringBuffer
+        36: dup
+        37: invokespecial #45                 // Method java/lang/StringBuffer."<init>":()V
+        40: aload_0
+        41: getfield      #21                 // Field b:Ljava/lang/String;
+        44: invokevirtual #47                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        47: aload_1
+        48: iload_2
+        49: baload
+        50: invokevirtual #46                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+        53: ldc           #2                  // String .mid
+        55: invokevirtual #47                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        58: invokevirtual #48                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+        61: iconst_1
+        62: invokestatic  #34                 // Method a:(Ljava/lang/String;I)Ljavax/microedition/media/Player;
+        65: aastore
+        66: iinc          2, 1
+        69: goto          2
+        72: return
+        StackMap: length = 0x22 (unknown attribute)
+         00 03 00 02 00 03 07 00 09 07 00 08 01 00 00 00
+         42 00 03 07 00 09 07 00 08 01 00 00 00 48 00 00
+         00 00
+
+  public final void a(byte);
+    descriptor: (B)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=3, args_size=2
+         0: aload_0
+         1: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+         4: ifnull        48
+         7: iconst_0
+         8: istore_1
+         9: iload_1
+        10: aload_0
+        11: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        14: arraylength
+        15: if_icmpge     47
+        18: aload_0
+        19: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        22: iload_1
+        23: aaload
+        24: dup
+        25: astore_2
+        26: ifnull        41
+        29: aload_2
+        30: invokeinterface #52,  1           // InterfaceMethod javax/microedition/media/Player.deallocate:()V
+        35: aload_2
+        36: invokeinterface #51,  1           // InterfaceMethod javax/microedition/media/Player.close:()V
+        41: iinc          1, 1
+        44: goto          9
+        47: return
+        48: return
+        StackMap: length = 0x22 (unknown attribute)
+         00 04 00 09 00 02 07 00 09 01 00 00 00 29 00 02
+         07 00 09 01 00 00 00 2F 00 00 00 00 00 30 00 00
+         00 00
+
+  public final void b(byte);
+    descriptor: (B)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=5, locals=2, args_size=2
+         0: iload_1
+         1: aload_0
+         2: getfield      #20                 // Field a:[B
+         5: arraylength
+         6: if_icmplt     18
+         9: aload_0
+        10: getfield      #20                 // Field a:[B
+        13: arraylength
+        14: iconst_1
+        15: isub
+        16: i2b
+        17: istore_1
+        18: aload_0
+        19: getfield      #22                 // Field c:[[B
+        22: iconst_2
+        23: aaload
+        24: iconst_1
+        25: aload_0
+        26: getfield      #23                 // Field d:I
+        29: i2b
+        30: bastore
+        31: aload_0
+        32: getfield      #22                 // Field c:[[B
+        35: iconst_0
+        36: aaload
+        37: iconst_1
+        38: iload_1
+        39: bastore
+        40: aload_0
+        41: getfield      #22                 // Field c:[[B
+        44: iconst_0
+        45: aaload
+        46: iconst_0
+        47: iload_1
+        48: bastore
+        49: aload_0
+        50: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        53: ifnull        94
+        56: aload_0
+        57: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        60: aload_0
+        61: getfield      #23                 // Field d:I
+        64: aaload
+        65: ifnull        94
+        68: aload_0
+        69: aload_0
+        70: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        73: aload_0
+        74: getfield      #23                 // Field d:I
+        77: aaload
+        78: aload_0
+        79: getfield      #20                 // Field a:[B
+        82: aload_0
+        83: getfield      #22                 // Field c:[[B
+        86: iconst_0
+        87: aaload
+        88: iconst_1
+        89: baload
+        90: baload
+        91: invokespecial #36                 // Method a:(Ljavax/microedition/media/Player;I)V
+        94: aload_0
+        95: getfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+        98: ifnull        150
+       101: iconst_0
+       102: istore_1
+       103: iload_1
+       104: aload_0
+       105: getfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+       108: arraylength
+       109: if_icmpge     150
+       112: aload_0
+       113: getfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+       116: iload_1
+       117: aaload
+       118: ifnull        144
+       121: aload_0
+       122: aload_0
+       123: getfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+       126: iload_1
+       127: aaload
+       128: aload_0
+       129: getfield      #20                 // Field a:[B
+       132: aload_0
+       133: getfield      #22                 // Field c:[[B
+       136: iconst_0
+       137: aaload
+       138: iconst_0
+       139: baload
+       140: baload
+       141: invokespecial #36                 // Method a:(Ljavax/microedition/media/Player;I)V
+       144: iinc          1, 1
+       147: goto          103
+       150: return
+        StackMap: length = 0x2F (unknown attribute)
+         00 05 00 12 00 02 07 00 09 01 00 00 00 5E 00 01
+         07 00 09 00 00 00 67 00 02 07 00 09 01 00 00 00
+         90 00 02 07 00 09 01 00 00 00 96 00 00 00 00
+
+  public final void a(int, int);
+    descriptor: (II)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=6, locals=6, args_size=3
+         0: aload_0
+         1: aload_0
+         2: getfield      #23                 // Field d:I
+         5: putfield      #24                 // Field e:I
+         8: aload_0
+         9: iload_1
+        10: putfield      #23                 // Field d:I
+        13: iload_1
+        14: iflt          207
+        17: iload_1
+        18: aload_0
+        19: getfield      #26                 // Field g:S
+        22: if_icmpge     207
+        25: aload_0
+        26: getfield      #22                 // Field c:[[B
+        29: iconst_2
+        30: aaload
+        31: iconst_1
+        32: baload
+        33: iconst_m1
+        34: if_icmpeq     49
+        37: iload_1
+        38: aload_0
+        39: getfield      #22                 // Field c:[[B
+        42: iconst_2
+        43: aaload
+        44: iconst_1
+        45: baload
+        46: if_icmpeq     224
+        49: aload_0
+        50: iconst_1
+        51: istore_3
+        52: dup
+        53: astore_2
+        54: getfield      #22                 // Field c:[[B
+        57: iconst_0
+        58: aaload
+        59: iload_3
+        60: baload
+        61: ifne          68
+        64: iconst_1
+        65: goto          69
+        68: iconst_0
+        69: ifeq          73
+        72: return
+        73: aload_0
+        74: iconst_1
+        75: invokespecial #33                 // Method a:(I)V
+        78: aload_0
+        79: getfield      #24                 // Field e:I
+        82: iload_1
+        83: if_icmpeq     108
+        86: aload_0
+        87: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        90: aload_0
+        91: getfield      #24                 // Field e:I
+        94: aaload
+        95: ifnull        108
+        98: aload_0
+        99: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+       102: aload_0
+       103: getfield      #24                 // Field e:I
+       106: aconst_null
+       107: aastore
+       108: aload_0
+       109: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+       112: iload_1
+       113: aaload
+       114: ifnonnull     153
+       117: aload_0
+       118: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+       121: iload_1
+       122: new           #16                 // class java/lang/StringBuffer
+       125: dup
+       126: invokespecial #45                 // Method java/lang/StringBuffer."<init>":()V
+       129: aload_0
+       130: getfield      #21                 // Field b:Ljava/lang/String;
+       133: invokevirtual #47                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+       136: iload_1
+       137: invokevirtual #46                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+       140: ldc           #2                  // String .mid
+       142: invokevirtual #47                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+       145: invokevirtual #48                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+       148: iconst_1
+       149: invokestatic  #34                 // Method a:(Ljava/lang/String;I)Ljavax/microedition/media/Player;
+       152: aastore
+       153: aload_0
+       154: iload_1
+       155: iconst_m1
+       156: iconst_1
+       157: istore        5
+       159: istore        4
+       161: istore_3
+       162: dup
+       163: astore_2
+       164: iload         5
+       166: invokespecial #33                 // Method a:(I)V
+       169: aload_2
+       170: getfield      #22                 // Field c:[[B
+       173: iconst_2
+       174: aaload
+       175: iload         5
+       177: iload_3
+       178: i2b
+       179: bastore
+       180: aload_2
+       181: getfield      #22                 // Field c:[[B
+       184: iconst_3
+       185: aaload
+       186: iload         5
+       188: iload         4
+       190: i2b
+       191: bastore
+       192: aload_0
+       193: aload_0
+       194: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+       197: iload_1
+       198: aaload
+       199: iconst_1
+       200: iconst_m1
+       201: iconst_0
+       202: iconst_1
+       203: invokespecial #37                 // Method a:(Ljavax/microedition/media/Player;IIZZ)V
+       206: return
+       207: iload_1
+       208: bipush        -2
+       210: if_icmpeq     218
+       213: iload_1
+       214: iconst_m1
+       215: if_icmpne     224
+       218: aload_0
+       219: iconst_1
+       220: invokespecial #33                 // Method a:(I)V
+       223: return
+       224: return
+        StackMap: length = 0x58 (unknown attribute)
+         00 09 00 31 00 02 07 00 09 01 00 00 00 44 00 02
+         07 00 09 01 00 00 00 45 00 02 07 00 09 01 00 01
+         01 00 49 00 02 07 00 09 01 00 00 00 6C 00 02 07
+         00 09 01 00 00 00 99 00 02 07 00 09 01 00 00 00
+         CF 00 02 07 00 09 01 00 00 00 DA 00 01 07 00 09
+         00 00 00 E0 00 00 00 00
+
+  public final void b();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: iconst_0
+         2: invokespecial #33                 // Method a:(I)V
+         5: aload_0
+         6: iconst_1
+         7: invokespecial #33                 // Method a:(I)V
+        10: return
+
+  public final void c();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=6, locals=2, args_size=1
+         0: aload_0
+         1: dup
+         2: astore_1
+         3: getfield      #22                 // Field c:[[B
+         6: iconst_2
+         7: aaload
+         8: iconst_1
+         9: baload
+        10: iconst_m1
+        11: if_icmpeq     53
+        14: aload_1
+        15: aload_1
+        16: getfield      #25                 // Field f:[Ljavax/microedition/media/Player;
+        19: aload_1
+        20: getfield      #22                 // Field c:[[B
+        23: iconst_2
+        24: aaload
+        25: iconst_1
+        26: baload
+        27: aaload
+        28: iconst_1
+        29: aload_1
+        30: getfield      #22                 // Field c:[[B
+        33: iconst_3
+        34: aaload
+        35: iconst_1
+        36: baload
+        37: aload_1
+        38: getfield      #30                 // Field k:B
+        41: ifne          48
+        44: iconst_1
+        45: goto          49
+        48: iconst_0
+        49: iconst_1
+        50: invokespecial #37                 // Method a:(Ljavax/microedition/media/Player;IIZZ)V
+        53: aload_1
+        54: getfield      #22                 // Field c:[[B
+        57: iconst_2
+        58: aaload
+        59: iconst_0
+        60: baload
+        61: iconst_m1
+        62: if_icmpeq     104
+        65: aload_1
+        66: aload_1
+        67: getfield      #27                 // Field h:[Ljavax/microedition/media/Player;
+        70: aload_1
+        71: getfield      #22                 // Field c:[[B
+        74: iconst_2
+        75: aaload
+        76: iconst_0
+        77: baload
+        78: aaload
+        79: iconst_0
+        80: aload_1
+        81: getfield      #22                 // Field c:[[B
+        84: iconst_3
+        85: aaload
+        86: iconst_0
+        87: baload
+        88: aload_1
+        89: getfield      #30                 // Field k:B
+        92: ifne          99
+        95: iconst_1
+        96: goto          100
+        99: iconst_0
+       100: iconst_0
+       101: invokespecial #37                 // Method a:(Ljavax/microedition/media/Player;IIZZ)V
+       104: return
+        StackMap: length = 0x54 (unknown attribute)
+         00 06 00 30 00 02 00 07 00 09 00 04 07 00 09 07
+         00 12 01 01 00 31 00 02 00 07 00 09 00 05 07 00
+         09 07 00 12 01 01 01 00 35 00 02 00 07 00 09 00
+         00 00 63 00 00 00 04 07 00 09 07 00 12 01 01 00
+         64 00 00 00 05 07 00 09 07 00 12 01 01 01 00 68
+         00 00 00 00
+
+  static byte[][] a(a.a.e);
+    descriptor: (La/a/e;)[[B
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #22                 // Field c:[[B
+         4: areturn
+
+  static {};
+    descriptor: ()V
+    flags: (0x0008) ACC_STATIC
+    Code:
+      stack=4, locals=0, args_size=0
+         0: iconst_4
+         1: anewarray     #15                 // class java/lang/String
+         4: dup
+         5: iconst_0
+         6: ldc           #6                  // String audio/x-tone-seq
+         8: aastore
+         9: dup
+        10: iconst_1
+        11: ldc           #5                  // String audio/midi
+        13: aastore
+        14: dup
+        15: iconst_2
+        16: ldc           #7                  // String audio/x-wav
+        18: aastore
+        19: dup
+        20: iconst_3
+        21: ldc           #4                  // String audio/amr
+        23: aastore
+        24: putstatic     #28                 // Field i:[Ljava/lang/String;
+        27: return
+}

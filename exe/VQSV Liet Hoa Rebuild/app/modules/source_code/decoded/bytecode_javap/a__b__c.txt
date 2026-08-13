@@ -1,0 +1,469 @@
+Classfile <original-s60-classes>/a/b/c.class
+  Last modified Feb 1, 2013; size 3472 bytes
+  SHA-256 checksum aab85716cbb7a53d9402cc7957ced825ad04d8249d351cded7bf3a8bfafb091a
+public class a.b.c
+  minor version: 0
+  major version: 47
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #19                         // a/b/c
+  super_class: #28                        // java/lang/Object
+  interfaces: 0, fields: 10, methods: 12, attributes: 0
+Constant pool:
+    #1 = Integer            50000
+    #2 = String             #112          //
+    #3 = String             #136          // /data/event/worldEvt.mid
+    #4 = String             #137          // /data/img/
+    #5 = String             #138          // /data/mod/modInfo.mid
+    #6 = String             #139          // /data/script/chs.mid
+    #7 = String             #140          // /data/script/db.mid
+    #8 = String             #141          // /data/script/npcDialog.mid
+    #9 = String             #142          // /data/script/sprite.mid
+   #10 = String             #143          // /data/tex/
+   #11 = String             #167          // bk
+   #12 = String             #179          // img_
+   #13 = String             #195          // tex_
+   #14 = Class              #150          // "[I"
+   #15 = Class              #152          // "[Ljava/lang/String;"
+   #16 = Class              #154          // "[S"
+   #17 = Class              #156          // "[[Ljava/lang/String;"
+   #18 = Class              #157          // "[[S"
+   #19 = Class              #160          // a/b/c
+   #20 = Class              #161          // a/e
+   #21 = Class              #165          // b
+   #22 = Class              #166          // b/a
+   #23 = Class              #175          // game/l
+   #24 = Class              #181          // java/io/DataInputStream
+   #25 = Class              #182          // java/io/IOException
+   #26 = Class              #183          // java/io/InputStream
+   #27 = Class              #184          // java/lang/Exception
+   #28 = Class              #185          // java/lang/Object
+   #29 = Class              #186          // java/lang/String
+   #30 = Class              #187          // java/lang/StringBuffer
+   #31 = Class              #188          // java/lang/System
+   #32 = Class              #189          // javax/microedition/lcdui/Image
+   #33 = Fieldref           #19.#82       // a/b/c.a:[[S
+   #34 = Fieldref           #19.#90       // a/b/c.b:[[S
+   #35 = Fieldref           #19.#94       // a/b/c.c:[[[S
+   #36 = Fieldref           #19.#97       // a/b/c.d:[Ljava/lang/String;
+   #37 = Fieldref           #19.#99       // a/b/c.e:[[I
+   #38 = Fieldref           #19.#100      // a/b/c.f:Ljavax/microedition/lcdui/Image;
+   #39 = Fieldref           #19.#101      // a/b/c.g:[Lb/a;
+   #40 = Fieldref           #19.#103      // a/b/c.h:[Ljavax/microedition/lcdui/Image;
+   #41 = Fieldref           #19.#104      // a/b/c.i:[B
+   #42 = Fieldref           #19.#105      // a/b/c.j:I
+   #43 = Fieldref           #23.#83       // game/l.aa:[Ljava/lang/String;
+   #44 = Methodref          #19.#80       // a/b/c.a:(Ljava/lang/String;)V
+   #45 = Methodref          #19.#88       // a/b/c.b:(Ljava/lang/String;)V
+   #46 = Methodref          #19.#91       // a/b/c.c:()V
+   #47 = Methodref          #19.#93       // a/b/c.c:(Ljava/lang/String;)V
+   #48 = Methodref          #19.#96       // a/b/c.d:(Ljava/lang/String;)V
+   #49 = Methodref          #20.#78       // a/e.a:(Ljava/io/InputStream;)[[S
+   #50 = Methodref          #20.#79       // a/e.a:(Ljava/lang/String;)Ljava/io/InputStream;
+   #51 = Methodref          #20.#81       // a/e.a:(Ljavax/microedition/lcdui/Image;)[I
+   #52 = Methodref          #20.#89       // a/e.b:(Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+   #53 = Methodref          #20.#92       // a/e.c:(Ljava/io/InputStream;)[[Ljava/lang/String;
+   #54 = Methodref          #21.#79       // b.a:(Ljava/lang/String;)Ljava/io/InputStream;
+   #55 = Methodref          #22.#74       // b/a."<init>":()V
+   #56 = Methodref          #22.#77       // b/a.a:(Ljava/io/DataInputStream;BI[Ljava/lang/String;)V
+   #57 = Methodref          #24.#75       // java/io/DataInputStream."<init>":(Ljava/io/InputStream;)V
+   #58 = Methodref          #24.#95       // java/io/DataInputStream.close:()V
+   #59 = Methodref          #24.#108      // java/io/DataInputStream.read:()I
+   #60 = Methodref          #24.#109      // java/io/DataInputStream.readByte:()B
+   #61 = Methodref          #24.#110      // java/io/DataInputStream.readShort:()S
+   #62 = Methodref          #25.#107      // java/io/IOException.printStackTrace:()V
+   #63 = Methodref          #26.#95       // java/io/InputStream.close:()V
+   #64 = Methodref          #28.#102      // java/lang/Object.getClass:()Ljava/lang/Class;
+   #65 = Methodref          #30.#74       // java/lang/StringBuffer."<init>":()V
+   #66 = Methodref          #30.#76       // java/lang/StringBuffer."<init>":(Ljava/lang/String;)V
+   #67 = Methodref          #30.#84       // java/lang/StringBuffer.append:(C)Ljava/lang/StringBuffer;
+   #68 = Methodref          #30.#85       // java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+   #69 = Methodref          #30.#86       // java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+   #70 = Methodref          #30.#98       // java/lang/StringBuffer.delete:(II)Ljava/lang/StringBuffer;
+   #71 = Methodref          #30.#106      // java/lang/StringBuffer.length:()I
+   #72 = Methodref          #30.#111      // java/lang/StringBuffer.toString:()Ljava/lang/String;
+   #73 = Methodref          #31.#87       // java/lang/System.arraycopy:(Ljava/lang/Object;ILjava/lang/Object;II)V
+   #74 = NameAndType        #144:#118     // "<init>":()V
+   #75 = NameAndType        #144:#127     // "<init>":(Ljava/io/InputStream;)V
+   #76 = NameAndType        #144:#133     // "<init>":(Ljava/lang/String;)V
+   #77 = NameAndType        #159:#126     // a:(Ljava/io/DataInputStream;BI[Ljava/lang/String;)V
+   #78 = NameAndType        #159:#129     // a:(Ljava/io/InputStream;)[[S
+   #79 = NameAndType        #159:#131     // a:(Ljava/lang/String;)Ljava/io/InputStream;
+   #80 = NameAndType        #159:#133     // a:(Ljava/lang/String;)V
+   #81 = NameAndType        #159:#135     // a:(Ljavax/microedition/lcdui/Image;)[I
+   #82 = NameAndType        #159:#157     // a:[[S
+   #83 = NameAndType        #162:#152     // aa:[Ljava/lang/String;
+   #84 = NameAndType        #163:#120     // append:(C)Ljava/lang/StringBuffer;
+   #85 = NameAndType        #163:#121     // append:(I)Ljava/lang/StringBuffer;
+   #86 = NameAndType        #163:#132     // append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+   #87 = NameAndType        #164:#130     // arraycopy:(Ljava/lang/Object;ILjava/lang/Object;II)V
+   #88 = NameAndType        #165:#133     // b:(Ljava/lang/String;)V
+   #89 = NameAndType        #165:#134     // b:(Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+   #90 = NameAndType        #165:#157     // b:[[S
+   #91 = NameAndType        #168:#118     // c:()V
+   #92 = NameAndType        #168:#128     // c:(Ljava/io/InputStream;)[[Ljava/lang/String;
+   #93 = NameAndType        #168:#133     // c:(Ljava/lang/String;)V
+   #94 = NameAndType        #168:#158     // c:[[[S
+   #95 = NameAndType        #169:#118     // close:()V
+   #96 = NameAndType        #170:#133     // d:(Ljava/lang/String;)V
+   #97 = NameAndType        #170:#152     // d:[Ljava/lang/String;
+   #98 = NameAndType        #171:#125     // delete:(II)Ljava/lang/StringBuffer;
+   #99 = NameAndType        #172:#155     // e:[[I
+  #100 = NameAndType        #173:#147     // f:Ljavax/microedition/lcdui/Image;
+  #101 = NameAndType        #174:#151     // g:[Lb/a;
+  #102 = NameAndType        #176:#115     // getClass:()Ljava/lang/Class;
+  #103 = NameAndType        #177:#153     // h:[Ljavax/microedition/lcdui/Image;
+  #104 = NameAndType        #178:#149     // i:[B
+  #105 = NameAndType        #180:#146     // j:I
+  #106 = NameAndType        #190:#114     // length:()I
+  #107 = NameAndType        #191:#118     // printStackTrace:()V
+  #108 = NameAndType        #192:#114     // read:()I
+  #109 = NameAndType        #193:#113     // readByte:()B
+  #110 = NameAndType        #194:#117     // readShort:()S
+  #111 = NameAndType        #196:#116     // toString:()Ljava/lang/String;
+  #112 = Utf8
+  #113 = Utf8               ()B
+  #114 = Utf8               ()I
+  #115 = Utf8               ()Ljava/lang/Class;
+  #116 = Utf8               ()Ljava/lang/String;
+  #117 = Utf8               ()S
+  #118 = Utf8               ()V
+  #119 = Utf8               (BSB)S
+  #120 = Utf8               (C)Ljava/lang/StringBuffer;
+  #121 = Utf8               (I)Ljava/lang/StringBuffer;
+  #122 = Utf8               (I)Ljavax/microedition/lcdui/Image;
+  #123 = Utf8               (I)V
+  #124 = Utf8               (I)Z
+  #125 = Utf8               (II)Ljava/lang/StringBuffer;
+  #126 = Utf8               (Ljava/io/DataInputStream;BI[Ljava/lang/String;)V
+  #127 = Utf8               (Ljava/io/InputStream;)V
+  #128 = Utf8               (Ljava/io/InputStream;)[[Ljava/lang/String;
+  #129 = Utf8               (Ljava/io/InputStream;)[[S
+  #130 = Utf8               (Ljava/lang/Object;ILjava/lang/Object;II)V
+  #131 = Utf8               (Ljava/lang/String;)Ljava/io/InputStream;
+  #132 = Utf8               (Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #133 = Utf8               (Ljava/lang/String;)V
+  #134 = Utf8               (Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+  #135 = Utf8               (Ljavax/microedition/lcdui/Image;)[I
+  #136 = Utf8               /data/event/worldEvt.mid
+  #137 = Utf8               /data/img/
+  #138 = Utf8               /data/mod/modInfo.mid
+  #139 = Utf8               /data/script/chs.mid
+  #140 = Utf8               /data/script/db.mid
+  #141 = Utf8               /data/script/npcDialog.mid
+  #142 = Utf8               /data/script/sprite.mid
+  #143 = Utf8               /data/tex/
+  #144 = Utf8               <init>
+  #145 = Utf8               Code
+  #146 = Utf8               I
+  #147 = Utf8               Ljavax/microedition/lcdui/Image;
+  #148 = Utf8               StackMap
+  #149 = Utf8               [B
+  #150 = Utf8               [I
+  #151 = Utf8               [Lb/a;
+  #152 = Utf8               [Ljava/lang/String;
+  #153 = Utf8               [Ljavax/microedition/lcdui/Image;
+  #154 = Utf8               [S
+  #155 = Utf8               [[I
+  #156 = Utf8               [[Ljava/lang/String;
+  #157 = Utf8               [[S
+  #158 = Utf8               [[[S
+  #159 = Utf8               a
+  #160 = Utf8               a/b/c
+  #161 = Utf8               a/e
+  #162 = Utf8               aa
+  #163 = Utf8               append
+  #164 = Utf8               arraycopy
+  #165 = Utf8               b
+  #166 = Utf8               b/a
+  #167 = Utf8               bk
+  #168 = Utf8               c
+  #169 = Utf8               close
+  #170 = Utf8               d
+  #171 = Utf8               delete
+  #172 = Utf8               e
+  #173 = Utf8               f
+  #174 = Utf8               g
+  #175 = Utf8               game/l
+  #176 = Utf8               getClass
+  #177 = Utf8               h
+  #178 = Utf8               i
+  #179 = Utf8               img_
+  #180 = Utf8               j
+  #181 = Utf8               java/io/DataInputStream
+  #182 = Utf8               java/io/IOException
+  #183 = Utf8               java/io/InputStream
+  #184 = Utf8               java/lang/Exception
+  #185 = Utf8               java/lang/Object
+  #186 = Utf8               java/lang/String
+  #187 = Utf8               java/lang/StringBuffer
+  #188 = Utf8               java/lang/System
+  #189 = Utf8               javax/microedition/lcdui/Image
+  #190 = Utf8               length
+  #191 = Utf8               printStackTrace
+  #192 = Utf8               read
+  #193 = Utf8               readByte
+  #194 = Utf8               readShort
+  #195 = Utf8               tex_
+  #196 = Utf8               toString
+{
+  public static short[][] a;
+    descriptor: [[S
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+
+  public static short[][] b;
+    descriptor: [[S
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+
+  public static short[][][] c;
+    descriptor: [[[S
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+
+  public static java.lang.String[] d;
+    descriptor: [Ljava/lang/String;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+
+  public static int[][] e;
+    descriptor: [[I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+
+  public static javax.microedition.lcdui.Image f;
+    descriptor: Ljavax/microedition/lcdui/Image;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+
+  public static void a();
+    descriptor: ()V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=7, args_size=0
+         0: ldc           #9                  // String /data/script/sprite.mid
+         2: aconst_null
+         3: astore_0
+         4: invokestatic  #50                 // Method a/e.a:(Ljava/lang/String;)Ljava/io/InputStream;
+         7: invokestatic  #49                 // Method a/e.a:(Ljava/io/InputStream;)[[S
+        10: putstatic     #33                 // Field a:[[S
+        13: ldc           #5                  // String /data/mod/modInfo.mid
+        15: astore_0
+        16: ldc           #2                  // String
+        18: invokevirtual #64                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+        21: pop
+        22: aload_0
+        23: invokestatic  #54                 // Method b.a:(Ljava/lang/String;)Ljava/io/InputStream;
+        26: astore_0
+        27: new           #24                 // class java/io/DataInputStream
+        30: dup
+        31: aload_0
+        32: invokespecial #57                 // Method java/io/DataInputStream."<init>":(Ljava/io/InputStream;)V
+        35: dup
+        36: astore_1
+        37: invokevirtual #60                 // Method java/io/DataInputStream.readByte:()B
+        40: dup
+        41: istore_2
+        42: anewarray     #16                 // class "[S"
+        45: putstatic     #34                 // Field b:[[S
+        48: iconst_0
+        49: istore_3
+        50: iload_3
+        51: iload_2
+        52: if_icmpge     108
+        55: aload_1
+        56: invokevirtual #60                 // Method java/io/DataInputStream.readByte:()B
+        59: istore        4
+        61: getstatic     #34                 // Field b:[[S
+        64: iload_3
+        65: iload         4
+        67: newarray       short
+        69: aastore
+        70: iconst_0
+        71: istore        5
+        73: iload         5
+        75: iload         4
+        77: if_icmpge     102
+        80: aload_1
+        81: invokevirtual #61                 // Method java/io/DataInputStream.readShort:()S
+        84: istore        6
+        86: getstatic     #34                 // Field b:[[S
+        89: iload_3
+        90: aaload
+        91: iload         5
+        93: iload         6
+        95: sastore
+        96: iinc          5, 1
+        99: goto          73
+       102: iinc          3, 1
+       105: goto          50
+       108: aload_1
+       109: invokevirtual #58                 // Method java/io/DataInputStream.close:()V
+       112: aload_0
+       113: invokevirtual #63                 // Method java/io/InputStream.close:()V
+       116: goto          122
+       119: invokevirtual #62                 // Method java/io/IOException.printStackTrace:()V
+       122: ldc           #6                  // String /data/script/chs.mid
+       124: invokestatic  #47                 // Method c:(Ljava/lang/String;)V
+       127: ldc           #8                  // String /data/script/npcDialog.mid
+       129: invokestatic  #44                 // Method a:(Ljava/lang/String;)V
+       132: invokestatic  #46                 // Method c:()V
+       135: ldc           #3                  // String /data/event/worldEvt.mid
+       137: invokestatic  #48                 // Method d:(Ljava/lang/String;)V
+       140: ldc           #7                  // String /data/script/db.mid
+       142: invokestatic  #45                 // Method b:(Ljava/lang/String;)V
+       145: ldc           #10                 // String /data/tex/
+       147: ldc           #11                 // String bk
+       149: invokestatic  #52                 // Method a/e.b:(Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+       152: putstatic     #38                 // Field f:Ljavax/microedition/lcdui/Image;
+       155: return
+      Exception table:
+         from    to  target type
+            16   119   119   Class java/io/IOException
+        StackMap: length = 0x49 (unknown attribute)
+         00 06 00 32 00 04 07 00 1A 07 00 18 01 01 00 00
+         00 49 00 06 07 00 1A 07 00 18 01 01 01 01 00 00
+         00 66 00 04 07 00 1A 07 00 18 01 01 00 00 00 6C
+         00 02 07 00 1A 07 00 18 00 00 00 77 00 00 00 01
+         07 00 19 00 7A 00 00 00 00
+
+  public static short a(byte, short, byte);
+    descriptor: (BSB)S
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=3, args_size=3
+         0: getstatic     #35                 // Field c:[[[S
+         3: iload_0
+         4: aaload
+         5: iload_1
+         6: aaload
+         7: iload_2
+         8: saload
+         9: ireturn
+
+  public static void a(int);
+    descriptor: (I)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: ldc           #1                  // int 50000
+         2: dup
+         3: putstatic     #42                 // Field j:I
+         6: anewarray     #32                 // class javax/microedition/lcdui/Image
+         9: putstatic     #40                 // Field h:[Ljavax/microedition/lcdui/Image;
+        12: getstatic     #42                 // Field j:I
+        15: newarray       byte
+        17: putstatic     #41                 // Field i:[B
+        20: return
+
+  public static javax.microedition.lcdui.Image b(int);
+    descriptor: (I)Ljavax/microedition/lcdui/Image;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=6, locals=1, args_size=1
+         0: getstatic     #40                 // Field h:[Ljavax/microedition/lcdui/Image;
+         3: iload_0
+         4: aaload
+         5: ifnonnull     34
+         8: getstatic     #40                 // Field h:[Ljavax/microedition/lcdui/Image;
+        11: iload_0
+        12: ldc           #4                  // String /data/img/
+        14: new           #30                 // class java/lang/StringBuffer
+        17: dup
+        18: ldc           #12                 // String img_
+        20: invokespecial #66                 // Method java/lang/StringBuffer."<init>":(Ljava/lang/String;)V
+        23: iload_0
+        24: invokevirtual #68                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+        27: invokevirtual #72                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+        30: invokestatic  #52                 // Method a/e.b:(Ljava/lang/String;Ljava/lang/String;)Ljavax/microedition/lcdui/Image;
+        33: aastore
+        34: getstatic     #41                 // Field i:[B
+        37: iload_0
+        38: dup2
+        39: baload
+        40: iconst_1
+        41: iadd
+        42: i2b
+        43: bastore
+        44: getstatic     #40                 // Field h:[Ljavax/microedition/lcdui/Image;
+        47: iload_0
+        48: aaload
+        49: areturn
+        StackMap: length = 0x9 (unknown attribute)
+         00 01 00 22 00 01 01 00 00
+
+  public static void c(int);
+    descriptor: (I)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: getstatic     #41                 // Field i:[B
+         3: iload_0
+         4: dup2
+         5: baload
+         6: iconst_1
+         7: isub
+         8: i2b
+         9: bastore
+        10: getstatic     #41                 // Field i:[B
+        13: iload_0
+        14: baload
+        15: ifgt          24
+        18: getstatic     #41                 // Field i:[B
+        21: iload_0
+        22: iconst_0
+        23: bastore
+        24: return
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 18 00 00 00 00
+
+  public static boolean d(int);
+    descriptor: (I)Z
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: getstatic     #41                 // Field i:[B
+         3: iload_0
+         4: dup2
+         5: baload
+         6: iconst_1
+         7: isub
+         8: i2b
+         9: bastore
+        10: getstatic     #41                 // Field i:[B
+        13: iload_0
+        14: baload
+        15: ifgt          32
+        18: getstatic     #41                 // Field i:[B
+        21: iload_0
+        22: iconst_0
+        23: bastore
+        24: getstatic     #40                 // Field h:[Ljavax/microedition/lcdui/Image;
+        27: iload_0
+        28: aconst_null
+        29: aastore
+        30: iconst_1
+        31: ireturn
+        32: iconst_0
+        33: ireturn
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 20 00 00 00 00
+
+  public static void b();
+    descriptor: ()V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=1, args_size=0
+         0: iconst_0
+         1: istore_0
+         2: iload_0
+         3: getstatic     #42                 // Field j:I
+         6: if_icmpge     27
+         9: getstatic     #41                 // Field i:[B
+        12: iload_0
+        13: iconst_0
+        14: bastore
+        15: getstatic     #40                 // Field h:[Ljavax/microedition/lcdui/Image;
+        18: iload_0
+        19: aconst_null
+        20: aastore
+        21: iinc          0, 1
+        24: goto          2
+        27: return
+        StackMap: length = 0xF (unknown attribute)
+         00 02 00 02 00 01 01 00 00 00 1B 00 00 00 00
+}

@@ -1,0 +1,267 @@
+Classfile <original-s60-classes>/a/b/f.class
+  Last modified Feb 1, 2013; size 1222 bytes
+  SHA-256 checksum 680cdc930667884082eed24da56b7de910955d3b5cdd5c57905d56d81361e033
+public final class a.b.f
+  minor version: 0
+  major version: 47
+  flags: (0x0031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER
+  this_class: #5                          // a/b/f
+  super_class: #8                         // java/lang/Object
+  interfaces: 0, fields: 1, methods: 5, attributes: 0
+Constant pool:
+   #1 = String             #57            // /data/spr/spr_
+   #2 = String             #65            // _all(r)
+   #3 = Class              #63            // "[S"
+   #4 = Class              #64            // "[[S"
+   #5 = Class              #67            // a/b/f
+   #6 = Class              #68            // a/b/h
+   #7 = Class              #69            // a/e
+   #8 = Class              #76            // java/lang/Object
+   #9 = Class              #77            // java/lang/StringBuffer
+  #10 = Fieldref           #5.#34         // a/b/f.a:[La/b/h;
+  #11 = Fieldref           #6.#33         // a/b/h.a:I
+  #12 = Fieldref           #6.#38         // a/b/h.b:[S
+  #13 = Fieldref           #6.#39         // a/b/h.c:[[S
+  #14 = Fieldref           #6.#40         // a/b/h.d:[[S
+  #15 = Fieldref           #6.#41         // a/b/h.e:[[S
+  #16 = Fieldref           #6.#42         // a/b/h.f:[[S
+  #17 = Methodref          #5.#31         // a/b/f.a:([SI)[[S
+  #18 = Methodref          #6.#27         // a/b/h."<init>":()V
+  #19 = Methodref          #7.#29         // a/e.a:([BLjava/lang/String;I)V
+  #20 = Methodref          #7.#30         // a/e.a:([B[I)[S
+  #21 = Methodref          #7.#32         // a/e.a:([S[S)[S
+  #22 = Methodref          #7.#37         // a/e.b:([B[I)[[S
+  #23 = Methodref          #9.#28         // java/lang/StringBuffer."<init>":(Ljava/lang/String;)V
+  #24 = Methodref          #9.#35         // java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+  #25 = Methodref          #9.#36         // java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #26 = Methodref          #9.#43         // java/lang/StringBuffer.toString:()Ljava/lang/String;
+  #27 = NameAndType        #58:#45        // "<init>":()V
+  #28 = NameAndType        #58:#51        // "<init>":(Ljava/lang/String;)V
+  #29 = NameAndType        #66:#52        // a:([BLjava/lang/String;I)V
+  #30 = NameAndType        #66:#53        // a:([B[I)[S
+  #31 = NameAndType        #66:#55        // a:([SI)[[S
+  #32 = NameAndType        #66:#56        // a:([S[S)[S
+  #33 = NameAndType        #66:#60        // a:I
+  #34 = NameAndType        #66:#62        // a:[La/b/h;
+  #35 = NameAndType        #70:#47        // append:(I)Ljava/lang/StringBuffer;
+  #36 = NameAndType        #70:#50        // append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #37 = NameAndType        #71:#54        // b:([B[I)[[S
+  #38 = NameAndType        #71:#63        // b:[S
+  #39 = NameAndType        #72:#64        // c:[[S
+  #40 = NameAndType        #73:#64        // d:[[S
+  #41 = NameAndType        #74:#64        // e:[[S
+  #42 = NameAndType        #75:#64        // f:[[S
+  #43 = NameAndType        #78:#44        // toString:()Ljava/lang/String;
+  #44 = Utf8               ()Ljava/lang/String;
+  #45 = Utf8               ()V
+  #46 = Utf8               (I)La/b/h;
+  #47 = Utf8               (I)Ljava/lang/StringBuffer;
+  #48 = Utf8               (I)V
+  #49 = Utf8               (I)Z
+  #50 = Utf8               (Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #51 = Utf8               (Ljava/lang/String;)V
+  #52 = Utf8               ([BLjava/lang/String;I)V
+  #53 = Utf8               ([B[I)[S
+  #54 = Utf8               ([B[I)[[S
+  #55 = Utf8               ([SI)[[S
+  #56 = Utf8               ([S[S)[S
+  #57 = Utf8               /data/spr/spr_
+  #58 = Utf8               <init>
+  #59 = Utf8               Code
+  #60 = Utf8               I
+  #61 = Utf8               StackMap
+  #62 = Utf8               [La/b/h;
+  #63 = Utf8               [S
+  #64 = Utf8               [[S
+  #65 = Utf8               _all(r)
+  #66 = Utf8               a
+  #67 = Utf8               a/b/f
+  #68 = Utf8               a/b/h
+  #69 = Utf8               a/e
+  #70 = Utf8               append
+  #71 = Utf8               b
+  #72 = Utf8               c
+  #73 = Utf8               d
+  #74 = Utf8               e
+  #75 = Utf8               f
+  #76 = Utf8               java/lang/Object
+  #77 = Utf8               java/lang/StringBuffer
+  #78 = Utf8               toString
+{
+  public static void a(int);
+    descriptor: (I)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: sipush        1000
+         3: anewarray     #6                  // class a/b/h
+         6: putstatic     #10                 // Field a:[La/b/h;
+         9: return
+
+  public static a.b.h b(int);
+    descriptor: (I)La/b/h;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=3, args_size=1
+         0: getstatic     #10                 // Field a:[La/b/h;
+         3: iload_0
+         4: aaload
+         5: ifnonnull     176
+         8: getstatic     #10                 // Field a:[La/b/h;
+        11: iload_0
+        12: new           #6                  // class a/b/h
+        15: dup
+        16: invokespecial #18                 // Method a/b/h."<init>":()V
+        19: aastore
+        20: sipush        20000
+        23: newarray       byte
+        25: astore_1
+        26: iconst_1
+        27: newarray       int
+        29: dup
+        30: iconst_0
+        31: iconst_0
+        32: iastore
+        33: astore_2
+        34: aload_1
+        35: new           #9                  // class java/lang/StringBuffer
+        38: dup
+        39: ldc           #1                  // String /data/spr/spr_
+        41: invokespecial #23                 // Method java/lang/StringBuffer."<init>":(Ljava/lang/String;)V
+        44: iload_0
+        45: invokevirtual #24                 // Method java/lang/StringBuffer.append:(I)Ljava/lang/StringBuffer;
+        48: ldc           #2                  // String _all(r)
+        50: invokevirtual #25                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        53: invokevirtual #26                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+        56: iconst_0
+        57: invokestatic  #19                 // Method a/e.a:([BLjava/lang/String;I)V
+        60: getstatic     #10                 // Field a:[La/b/h;
+        63: iload_0
+        64: aaload
+        65: aload_1
+        66: getstatic     #10                 // Field a:[La/b/h;
+        69: iload_0
+        70: aaload
+        71: getfield      #12                 // Field a/b/h.b:[S
+        74: pop
+        75: aload_2
+        76: invokestatic  #20                 // Method a/e.a:([B[I)[S
+        79: putfield      #12                 // Field a/b/h.b:[S
+        82: getstatic     #10                 // Field a:[La/b/h;
+        85: iload_0
+        86: aaload
+        87: aload_1
+        88: getstatic     #10                 // Field a:[La/b/h;
+        91: iload_0
+        92: aaload
+        93: getfield      #15                 // Field a/b/h.e:[[S
+        96: pop
+        97: aload_2
+        98: invokestatic  #22                 // Method a/e.b:([B[I)[[S
+       101: putfield      #15                 // Field a/b/h.e:[[S
+       104: getstatic     #10                 // Field a:[La/b/h;
+       107: iload_0
+       108: aaload
+       109: aload_1
+       110: getstatic     #10                 // Field a:[La/b/h;
+       113: iload_0
+       114: aaload
+       115: getfield      #16                 // Field a/b/h.f:[[S
+       118: pop
+       119: aload_2
+       120: invokestatic  #22                 // Method a/e.b:([B[I)[[S
+       123: putfield      #16                 // Field a/b/h.f:[[S
+       126: getstatic     #10                 // Field a:[La/b/h;
+       129: iload_0
+       130: aaload
+       131: aload_1
+       132: aload_2
+       133: invokestatic  #20                 // Method a/e.a:([B[I)[S
+       136: getstatic     #10                 // Field a:[La/b/h;
+       139: iload_0
+       140: aaload
+       141: getfield      #15                 // Field a/b/h.e:[[S
+       144: arraylength
+       145: invokestatic  #17                 // Method a:([SI)[[S
+       148: putfield      #14                 // Field a/b/h.d:[[S
+       151: getstatic     #10                 // Field a:[La/b/h;
+       154: iload_0
+       155: aaload
+       156: aload_1
+       157: aload_2
+       158: invokestatic  #20                 // Method a/e.a:([B[I)[S
+       161: getstatic     #10                 // Field a:[La/b/h;
+       164: iload_0
+       165: aaload
+       166: getfield      #15                 // Field a/b/h.e:[[S
+       169: arraylength
+       170: invokestatic  #17                 // Method a:([SI)[[S
+       173: putfield      #13                 // Field a/b/h.c:[[S
+       176: getstatic     #10                 // Field a:[La/b/h;
+       179: iload_0
+       180: aaload
+       181: dup
+       182: getfield      #11                 // Field a/b/h.a:I
+       185: iconst_1
+       186: iadd
+       187: putfield      #11                 // Field a/b/h.a:I
+       190: getstatic     #10                 // Field a:[La/b/h;
+       193: iload_0
+       194: aaload
+       195: areturn
+        StackMap: length = 0x9 (unknown attribute)
+         00 01 00 B0 00 01 01 00 00
+
+  public static void c(int);
+    descriptor: (I)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=1, args_size=1
+         0: getstatic     #10                 // Field a:[La/b/h;
+         3: iload_0
+         4: aaload
+         5: dup
+         6: getfield      #11                 // Field a/b/h.a:I
+         9: iconst_1
+        10: isub
+        11: putfield      #11                 // Field a/b/h.a:I
+        14: getstatic     #10                 // Field a:[La/b/h;
+        17: iload_0
+        18: aaload
+        19: getfield      #11                 // Field a/b/h.a:I
+        22: ifgt          34
+        25: getstatic     #10                 // Field a:[La/b/h;
+        28: iload_0
+        29: aaload
+        30: iconst_0
+        31: putfield      #11                 // Field a/b/h.a:I
+        34: return
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 22 00 00 00 00
+
+  public static boolean d(int);
+    descriptor: (I)Z
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=1, args_size=1
+         0: getstatic     #10                 // Field a:[La/b/h;
+         3: iload_0
+         4: aaload
+         5: getfield      #11                 // Field a/b/h.a:I
+         8: ifgt          28
+        11: getstatic     #10                 // Field a:[La/b/h;
+        14: iload_0
+        15: aaload
+        16: iconst_0
+        17: putfield      #11                 // Field a/b/h.a:I
+        20: getstatic     #10                 // Field a:[La/b/h;
+        23: iload_0
+        24: aconst_null
+        25: aastore
+        26: iconst_1
+        27: ireturn
+        28: iconst_0
+        29: ireturn
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 1C 00 00 00 00
+}

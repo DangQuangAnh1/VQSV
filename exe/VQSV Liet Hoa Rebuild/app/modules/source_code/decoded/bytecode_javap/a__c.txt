@@ -1,0 +1,404 @@
+Classfile <original-s60-classes>/a/c.class
+  Last modified Feb 1, 2013; size 2206 bytes
+  SHA-256 checksum 7fa29e1cc38566286881672ba11f2e07863d8329dd38b4ff982eeb0e5f308bf9
+public abstract class a.c implements a.d
+  minor version: 0
+  major version: 47
+  flags: (0x0421) ACC_PUBLIC, ACC_SUPER, ACC_ABSTRACT
+  this_class: #6                          // a/c
+  super_class: #8                         // java/lang/Object
+  interfaces: 1, fields: 10, methods: 14, attributes: 0
+Constant pool:
+   #1 = Integer            32768
+   #2 = Integer            61780
+   #3 = Integer            65536
+   #4 = Integer            131072
+   #5 = Integer            262144
+   #6 = Class              #62            // a/c
+   #7 = Class              #63            // a/d
+   #8 = Class              #73            // java/lang/Object
+   #9 = Fieldref           #6.#30         // a/c.a:La/d;
+  #10 = Fieldref           #6.#31         // a/c.b:I
+  #11 = Fieldref           #6.#33         // a/c.c:I
+  #12 = Fieldref           #6.#36         // a/c.d:I
+  #13 = Fieldref           #6.#37         // a/c.e:I
+  #14 = Fieldref           #6.#38         // a/c.f:I
+  #15 = Fieldref           #6.#39         // a/c.g:I
+  #16 = Fieldref           #6.#40         // a/c.h:I
+  #17 = Fieldref           #6.#41         // a/c.i:I
+  #18 = Fieldref           #6.#43         // a/c.j:Z
+  #19 = Methodref          #6.#29         // a/c.a:(I)I
+  #20 = Methodref          #6.#45         // a/c.z:()V
+  #21 = Methodref          #8.#28         // java/lang/Object."<init>":()V
+  #22 = InterfaceMethodref #7.#32         // a/d.c:(II)V
+  #23 = InterfaceMethodref #7.#34         // a/d.d:(II)V
+  #24 = InterfaceMethodref #7.#35         // a/d.d:(Z)V
+  #25 = InterfaceMethodref #7.#42         // a/d.j:(I)V
+  #26 = InterfaceMethodref #7.#44         // a/d.k:(I)V
+  #27 = InterfaceMethodref #7.#45         // a/d.z:()V
+  #28 = NameAndType        #54:#46        // "<init>":()V
+  #29 = NameAndType        #61:#47        // a:(I)I
+  #30 = NameAndType        #61:#58        // a:La/d;
+  #31 = NameAndType        #64:#57        // b:I
+  #32 = NameAndType        #65:#50        // c:(II)V
+  #33 = NameAndType        #65:#57        // c:I
+  #34 = NameAndType        #66:#50        // d:(II)V
+  #35 = NameAndType        #66:#53        // d:(Z)V
+  #36 = NameAndType        #66:#57        // d:I
+  #37 = NameAndType        #67:#57        // e:I
+  #38 = NameAndType        #68:#57        // f:I
+  #39 = NameAndType        #69:#57        // g:I
+  #40 = NameAndType        #70:#57        // h:I
+  #41 = NameAndType        #71:#57        // i:I
+  #42 = NameAndType        #72:#48        // j:(I)V
+  #43 = NameAndType        #72:#60        // j:Z
+  #44 = NameAndType        #74:#48        // k:(I)V
+  #45 = NameAndType        #75:#46        // z:()V
+  #46 = Utf8               ()V
+  #47 = Utf8               (I)I
+  #48 = Utf8               (I)V
+  #49 = Utf8               (I)Z
+  #50 = Utf8               (II)V
+  #51 = Utf8               (IIII)Z
+  #52 = Utf8               (La/d;)V
+  #53 = Utf8               (Z)V
+  #54 = Utf8               <init>
+  #55 = Utf8               A
+  #56 = Utf8               Code
+  #57 = Utf8               I
+  #58 = Utf8               La/d;
+  #59 = Utf8               StackMap
+  #60 = Utf8               Z
+  #61 = Utf8               a
+  #62 = Utf8               a/c
+  #63 = Utf8               a/d
+  #64 = Utf8               b
+  #65 = Utf8               c
+  #66 = Utf8               d
+  #67 = Utf8               e
+  #68 = Utf8               f
+  #69 = Utf8               g
+  #70 = Utf8               h
+  #71 = Utf8               i
+  #72 = Utf8               j
+  #73 = Utf8               java/lang/Object
+  #74 = Utf8               k
+  #75 = Utf8               z
+{
+  protected boolean j;
+    descriptor: Z
+    flags: (0x0004) ACC_PROTECTED
+
+  public a.c();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #21                 // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: iconst_m1
+         6: putfield      #16                 // Field h:I
+         9: aload_0
+        10: iconst_m1
+        11: putfield      #17                 // Field i:I
+        14: return
+
+  public final boolean g(int);
+    descriptor: (I)Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: getfield      #14                 // Field f:I
+         4: iload_1
+         5: iand
+         6: ifeq          11
+         9: iconst_1
+        10: ireturn
+        11: iconst_0
+        12: ireturn
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 0B 00 00 00 00
+
+  public final boolean a(int, int, int, int);
+    descriptor: (IIII)Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=5, args_size=5
+         0: aload_0
+         1: getfield      #16                 // Field h:I
+         4: iload_1
+         5: if_icmplt     37
+         8: aload_0
+         9: getfield      #16                 // Field h:I
+        12: iload_1
+        13: iload_3
+        14: iadd
+        15: if_icmpgt     37
+        18: aload_0
+        19: getfield      #17                 // Field i:I
+        22: iload_2
+        23: if_icmplt     37
+        26: aload_0
+        27: getfield      #17                 // Field i:I
+        30: iload_2
+        31: iload         4
+        33: iadd
+        34: if_icmple     39
+        37: iconst_0
+        38: ireturn
+        39: aload_0
+        40: getfield      #17                 // Field i:I
+        43: pop
+        44: aload_0
+        45: getfield      #16                 // Field h:I
+        48: pop
+        49: aload_0
+        50: iconst_m1
+        51: putfield      #16                 // Field h:I
+        54: aload_0
+        55: iconst_m1
+        56: putfield      #17                 // Field i:I
+        59: iconst_1
+        60: ireturn
+        StackMap: length = 0x11 (unknown attribute)
+         00 02 00 25 00 00 00 00 00 27 00 01 07 00 06 00
+         00
+
+  public final boolean h(int);
+    descriptor: (I)Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: getfield      #15                 // Field g:I
+         4: ldc           #2                  // int 61780
+         6: iand
+         7: ifeq          12
+        10: iconst_1
+        11: ireturn
+        12: iconst_0
+        13: ireturn
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 0C 00 00 00 00
+
+  public final boolean i(int);
+    descriptor: (I)Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: getfield      #13                 // Field e:I
+         4: iload_1
+         5: iand
+         6: ifeq          11
+         9: iconst_1
+        10: ireturn
+        11: iconst_0
+        12: ireturn
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 0B 00 00 00 00
+
+  public final void z();
+    descriptor: ()V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: iconst_0
+         2: putfield      #10                 // Field b:I
+         5: aload_0
+         6: iconst_0
+         7: putfield      #11                 // Field c:I
+        10: aload_0
+        11: iconst_0
+        12: putfield      #12                 // Field d:I
+        15: aload_0
+        16: iconst_0
+        17: putfield      #13                 // Field e:I
+        20: aload_0
+        21: iconst_0
+        22: putfield      #14                 // Field f:I
+        25: aload_0
+        26: iconst_0
+        27: putfield      #15                 // Field g:I
+        30: aload_0
+        31: getfield      #9                  // Field a:La/d;
+        34: ifnull        46
+        37: aload_0
+        38: getfield      #9                  // Field a:La/d;
+        41: invokeinterface #27,  1           // InterfaceMethod a/d.z:()V
+        46: return
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 2E 00 00 00 00
+
+  protected final void A();
+    descriptor: ()V
+    flags: (0x0014) ACC_PROTECTED, ACC_FINAL
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: aload_0
+         2: getfield      #10                 // Field b:I
+         5: putfield      #13                 // Field e:I
+         8: aload_0
+         9: aload_0
+        10: getfield      #11                 // Field c:I
+        13: putfield      #14                 // Field f:I
+        16: aload_0
+        17: aload_0
+        18: getfield      #12                 // Field d:I
+        21: putfield      #15                 // Field g:I
+        24: aload_0
+        25: iconst_0
+        26: putfield      #11                 // Field c:I
+        29: aload_0
+        30: iconst_0
+        31: putfield      #12                 // Field d:I
+        34: return
+
+  public final void j(int);
+    descriptor: (I)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=3, args_size=2
+         0: iload_1
+         1: invokestatic  #19                 // Method a:(I)I
+         4: istore_2
+         5: aload_0
+         6: dup
+         7: getfield      #11                 // Field c:I
+        10: iload_2
+        11: ior
+        12: putfield      #11                 // Field c:I
+        15: aload_0
+        16: dup
+        17: getfield      #10                 // Field b:I
+        20: iload_2
+        21: ior
+        22: putfield      #10                 // Field b:I
+        25: aload_0
+        26: getfield      #9                  // Field a:La/d;
+        29: ifnull        42
+        32: aload_0
+        33: getfield      #9                  // Field a:La/d;
+        36: iload_1
+        37: invokeinterface #25,  2           // InterfaceMethod a/d.j:(I)V
+        42: return
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 2A 00 00 00 00
+
+  public final void k(int);
+    descriptor: (I)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=4, locals=3, args_size=2
+         0: iload_1
+         1: invokestatic  #19                 // Method a:(I)I
+         4: istore_2
+         5: aload_0
+         6: dup
+         7: getfield      #12                 // Field d:I
+        10: iload_2
+        11: ior
+        12: putfield      #12                 // Field d:I
+        15: aload_0
+        16: dup
+        17: getfield      #10                 // Field b:I
+        20: iload_2
+        21: iconst_m1
+        22: ixor
+        23: iand
+        24: putfield      #10                 // Field b:I
+        27: aload_0
+        28: getfield      #9                  // Field a:La/d;
+        31: ifnull        44
+        34: aload_0
+        35: getfield      #9                  // Field a:La/d;
+        38: iload_1
+        39: invokeinterface #26,  2           // InterfaceMethod a/d.k:(I)V
+        44: return
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 2C 00 00 00 00
+
+  public final void c(int, int);
+    descriptor: (II)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=3, args_size=3
+         0: aload_0
+         1: getfield      #9                  // Field a:La/d;
+         4: ifnull        18
+         7: aload_0
+         8: getfield      #9                  // Field a:La/d;
+        11: iload_1
+        12: iload_2
+        13: invokeinterface #22,  3           // InterfaceMethod a/d.c:(II)V
+        18: return
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 12 00 00 00 00
+
+  public final void d(int, int);
+    descriptor: (II)V
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=3, locals=3, args_size=3
+         0: aload_0
+         1: iload_1
+         2: putfield      #16                 // Field h:I
+         5: aload_0
+         6: iload_2
+         7: putfield      #17                 // Field i:I
+        10: aload_0
+        11: getfield      #9                  // Field a:La/d;
+        14: ifnull        28
+        17: aload_0
+        18: getfield      #9                  // Field a:La/d;
+        21: iload_1
+        22: iload_2
+        23: invokeinterface #23,  3           // InterfaceMethod a/d.d:(II)V
+        28: return
+        StackMap: length = 0x8 (unknown attribute)
+         00 01 00 1C 00 00 00 00
+
+  public void d(boolean);
+    descriptor: (Z)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: invokevirtual #20                 // Method z:()V
+         4: aload_0
+         5: iload_1
+         6: putfield      #18                 // Field j:Z
+         9: return
+
+  protected final void a(a.d);
+    descriptor: (La/d;)V
+    flags: (0x0014) ACC_PROTECTED, ACC_FINAL
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: getfield      #9                  // Field a:La/d;
+         4: ifnull        22
+         7: aload_0
+         8: getfield      #9                  // Field a:La/d;
+        11: iconst_0
+        12: invokeinterface #24,  2           // InterfaceMethod a/d.d:(Z)V
+        17: aload_0
+        18: aconst_null
+        19: putfield      #9                  // Field a:La/d;
+        22: aload_1
+        23: ifnull        38
+        26: aload_1
+        27: iconst_1
+        28: invokeinterface #24,  2           // InterfaceMethod a/d.d:(Z)V
+        33: aload_0
+        34: aload_1
+        35: putfield      #9                  // Field a:La/d;
+        38: return
+        StackMap: length = 0x14 (unknown attribute)
+         00 02 00 16 00 02 07 00 06 07 00 07 00 00 00 26
+         00 00 00 00
+}
