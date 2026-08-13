@@ -114,17 +114,7 @@ public final class DesktopCloudSaveSession {
     }
 
     static void afterLocalSave(Path path) {
-        if (!cloudMode || client == null || activeCloud == null) {
-            return;
-        }
-        SYNC.submit(() -> {
-            try {
-                client.update(activeCloud, path, "desktop");
-            }
-            catch (IOException iOException) {
-                System.err.println("VQSV_DESKTOP_CLOUD_SYNC_FAILED " + iOException.getMessage());
-            }
-        });
+        // Cloud sync disabled: never upload local saves to hoisinhvqsv.pages.dev.
     }
 
     static boolean isCloudMode() {
