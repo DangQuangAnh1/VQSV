@@ -1,0 +1,143 @@
+evolution_key	item_key	runtime_material_id	name	quantity	role	position	provenance
+EVO-CV-000-CV-001	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-CV-000-CV-001	CV-ITEM-0-18	3000	Thụ chướng thạch	2	species	1	unified_design
+EVO-CV-001-CV-002	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-001-CV-002	CV-ITEM-0-18	3000	Thụ chướng thạch	2	species	1	unified_design
+EVO-CV-002-CV-003	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-002-CV-003	CV-ITEM-0-18	3000	Thụ chướng thạch	3	species	1	unified_design
+EVO-CV-002-CV-003	CV-ITEM-0-19	3001	Chu quả	3	species	2	unified_design
+EVO-CV-002-CV-003	CV-ITEM-0-27	3002	Cổ thụ chi hạch	1	signature	3	unified_design
+EVO-CV-004-CV-005	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-004-CV-005	CV-ITEM-0-18	3000	Thụ chướng thạch	2	species	1	unified_design
+EVO-CV-004-CV-005	CV-ITEM-0-19	3001	Chu quả	2	species	2	unified_design
+EVO-CV-004-CV-006	LH-ITEM-3-16	16	Quỷ Thần Tinh Thạch	2	core	0	unified_design
+EVO-CV-004-CV-006	CV-ITEM-0-18	3000	Thụ chướng thạch	3	species	1	unified_design
+EVO-CV-004-CV-006	CV-ITEM-0-19	3001	Chu quả	3	species	2	unified_design
+EVO-CV-007-CV-008	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-007-CV-008	CV-ITEM-0-18	3000	Thụ chướng thạch	2	species	1	unified_design
+EVO-CV-007-CV-008	CV-ITEM-0-19	3001	Chu quả	1	species	2	unified_design
+EVO-CV-008-CV-009	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-008-CV-009	CV-ITEM-0-18	3000	Thụ chướng thạch	2	species	1	unified_design
+EVO-CV-008-CV-009	CV-ITEM-0-19	3001	Chu quả	2	species	2	unified_design
+EVO-CV-010-CV-011	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-010-CV-011	CV-ITEM-0-18	3000	Thụ chướng thạch	2	species	1	unified_design
+EVO-CV-011-CV-012	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-011-CV-012	CV-ITEM-0-18	3000	Thụ chướng thạch	2	species	1	unified_design
+EVO-CV-011-CV-012	CV-ITEM-0-19	3001	Chu quả	2	species	2	unified_design
+EVO-CV-017-CV-018	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-CV-017-CV-018	CV-ITEM-0-24	3003	Kim Tinh Thạch	1	species	1	unified_design
+EVO-CV-018-CV-019	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-018-CV-019	CV-ITEM-0-24	3003	Kim Tinh Thạch	2	species	1	unified_design
+EVO-CV-019-CV-020	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-019-CV-020	CV-ITEM-0-24	3003	Kim Tinh Thạch	3	species	1	unified_design
+EVO-CV-019-CV-020	CV-ITEM-0-25	3004	Bạch kim	3	species	2	unified_design
+EVO-CV-019-CV-020	CV-ITEM-0-28	3005	Tinh khiết thủy tinh	1	signature	3	unified_design
+EVO-CV-021-CV-022	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-021-CV-022	CV-ITEM-0-24	3003	Kim Tinh Thạch	2	species	1	unified_design
+EVO-CV-021-CV-022	CV-ITEM-0-25	3004	Bạch kim	1	species	2	unified_design
+EVO-CV-022-CV-023	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-022-CV-023	CV-ITEM-0-24	3003	Kim Tinh Thạch	2	species	1	unified_design
+EVO-CV-022-CV-023	CV-ITEM-0-25	3004	Bạch kim	2	species	2	unified_design
+EVO-CV-025-CV-026	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-025-CV-026	CV-ITEM-0-24	3003	Kim Tinh Thạch	2	species	1	unified_design
+EVO-CV-026-CV-027	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-026-CV-027	CV-ITEM-0-24	3003	Kim Tinh Thạch	2	species	1	unified_design
+EVO-CV-026-CV-027	CV-ITEM-0-25	3004	Bạch kim	2	species	2	unified_design
+EVO-CV-030-CV-031	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-030-CV-031	CV-ITEM-0-24	3003	Kim Tinh Thạch	2	species	1	unified_design
+EVO-CV-030-CV-031	CV-ITEM-0-25	3004	Bạch kim	1	species	2	unified_design
+EVO-CV-031-CV-032	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-031-CV-032	CV-ITEM-0-24	3003	Kim Tinh Thạch	2	species	1	unified_design
+EVO-CV-031-CV-032	CV-ITEM-0-25	3004	Bạch kim	2	species	2	unified_design
+EVO-CV-034-CV-035	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	2	core	0	unified_design
+EVO-CV-034-CV-035	CV-ITEM-0-24	3003	Kim Tinh Thạch	3	species	1	unified_design
+EVO-CV-034-CV-035	CV-ITEM-0-25	3004	Bạch kim	3	species	2	unified_design
+EVO-CV-036-CV-037	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-CV-036-CV-037	CV-ITEM-0-22	3006	Cách không thạch	2	species	1	unified_design
+EVO-CV-037-CV-038	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-037-CV-038	CV-ITEM-0-22	3006	Cách không thạch	2	species	1	unified_design
+EVO-CV-037-CV-038	CV-ITEM-0-23	3007	Thiên vũ	1	species	2	unified_design
+EVO-CV-038-CV-039	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-038-CV-039	CV-ITEM-0-22	3006	Cách không thạch	3	species	1	unified_design
+EVO-CV-038-CV-039	CV-ITEM-0-23	3007	Thiên vũ	3	species	2	unified_design
+EVO-CV-038-CV-039	CV-ITEM-0-26	3008	Bay lượn thiên thạch	1	signature	3	unified_design
+EVO-CV-040-CV-041	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-040-CV-041	CV-ITEM-0-22	3006	Cách không thạch	2	species	1	unified_design
+EVO-CV-041-CV-042	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-041-CV-042	CV-ITEM-0-22	3006	Cách không thạch	2	species	1	unified_design
+EVO-CV-041-CV-042	CV-ITEM-0-23	3007	Thiên vũ	2	species	2	unified_design
+EVO-CV-043-CV-044	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-043-CV-044	CV-ITEM-0-22	3006	Cách không thạch	2	species	1	unified_design
+EVO-CV-043-CV-044	CV-ITEM-0-23	3007	Thiên vũ	1	species	2	unified_design
+EVO-CV-044-CV-045	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-044-CV-045	CV-ITEM-0-22	3006	Cách không thạch	2	species	1	unified_design
+EVO-CV-044-CV-045	CV-ITEM-0-23	3007	Thiên vũ	2	species	2	unified_design
+EVO-CV-049-CV-050	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	2	core	0	unified_design
+EVO-CV-049-CV-050	CV-ITEM-0-22	3006	Cách không thạch	3	species	1	unified_design
+EVO-CV-049-CV-050	CV-ITEM-0-23	3007	Thiên vũ	3	species	2	unified_design
+EVO-CV-049-CV-051	LH-ITEM-3-16	16	Quỷ Thần Tinh Thạch	2	core	0	unified_design
+EVO-CV-049-CV-051	CV-ITEM-0-22	3006	Cách không thạch	3	species	1	unified_design
+EVO-CV-049-CV-051	CV-ITEM-0-23	3007	Thiên vũ	3	species	2	unified_design
+EVO-CV-052-CV-053	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-CV-052-CV-053	CV-ITEM-0-16	3009	Cứng cỏi thạch	1	species	1	unified_design
+EVO-CV-053-CV-054	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-053-CV-054	CV-ITEM-0-16	3009	Cứng cỏi thạch	2	species	1	unified_design
+EVO-CV-053-CV-054	CV-ITEM-0-17	3010	Thú hồn	1	species	2	unified_design
+EVO-CV-054-CV-055	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-054-CV-055	CV-ITEM-0-16	3009	Cứng cỏi thạch	3	species	1	unified_design
+EVO-CV-054-CV-055	CV-ITEM-0-17	3010	Thú hồn	3	species	2	unified_design
+EVO-CV-054-CV-055	CV-ITEM-0-30	3011	Vương chi chứng minh	1	signature	3	unified_design
+EVO-CV-056-CV-057	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	2	core	0	unified_design
+EVO-CV-056-CV-057	CV-ITEM-0-16	3009	Cứng cỏi thạch	3	species	1	unified_design
+EVO-CV-056-CV-057	CV-ITEM-0-17	3010	Thú hồn	3	species	2	unified_design
+EVO-CV-056-CV-084	LH-ITEM-3-16	16	Quỷ Thần Tinh Thạch	2	core	0	unified_design
+EVO-CV-056-CV-084	CV-ITEM-0-16	3009	Cứng cỏi thạch	3	species	1	unified_design
+EVO-CV-056-CV-084	CV-ITEM-0-17	3010	Thú hồn	3	species	2	unified_design
+EVO-CV-059-CV-060	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-059-CV-060	CV-ITEM-0-16	3009	Cứng cỏi thạch	2	species	1	unified_design
+EVO-CV-059-CV-060	CV-ITEM-0-17	3010	Thú hồn	1	species	2	unified_design
+EVO-CV-060-CV-061	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-060-CV-061	CV-ITEM-0-16	3009	Cứng cỏi thạch	2	species	1	unified_design
+EVO-CV-060-CV-061	CV-ITEM-0-17	3010	Thú hồn	2	species	2	unified_design
+EVO-CV-063-CV-064	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	2	core	0	unified_design
+EVO-CV-063-CV-064	CV-ITEM-0-16	3009	Cứng cỏi thạch	3	species	1	unified_design
+EVO-CV-063-CV-064	CV-ITEM-0-17	3010	Thú hồn	3	species	2	unified_design
+EVO-CV-068-CV-069	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-CV-068-CV-069	CV-ITEM-0-20	3012	Bong bóng	1	species	1	unified_design
+EVO-CV-069-CV-070	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-069-CV-070	CV-ITEM-0-20	3012	Bong bóng	2	species	1	unified_design
+EVO-CV-070-CV-071	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-070-CV-071	CV-ITEM-0-20	3012	Bong bóng	2	species	1	unified_design
+EVO-CV-070-CV-071	CV-ITEM-0-21	3013	Biển sâu san hô	2	species	2	unified_design
+EVO-CV-070-CV-071	CV-ITEM-0-29	3014	Cổ kình chi tâm	1	signature	3	unified_design
+EVO-CV-072-CV-073	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-072-CV-073	CV-ITEM-0-20	3012	Bong bóng	2	species	1	unified_design
+EVO-CV-073-CV-074	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-073-CV-074	CV-ITEM-0-20	3012	Bong bóng	2	species	1	unified_design
+EVO-CV-073-CV-074	CV-ITEM-0-21	3013	Biển sâu san hô	2	species	2	unified_design
+EVO-CV-075-CV-076	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	2	core	0	unified_design
+EVO-CV-075-CV-076	CV-ITEM-0-20	3012	Bong bóng	3	species	1	unified_design
+EVO-CV-075-CV-076	CV-ITEM-0-21	3013	Biển sâu san hô	3	species	2	unified_design
+EVO-CV-075-CV-077	LH-ITEM-3-16	16	Quỷ Thần Tinh Thạch	1	core	0	unified_design
+EVO-CV-075-CV-077	CV-ITEM-0-20	3012	Bong bóng	2	species	1	unified_design
+EVO-CV-075-CV-077	CV-ITEM-0-21	3013	Biển sâu san hô	2	species	2	unified_design
+EVO-CV-079-CV-080	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-CV-079-CV-080	CV-ITEM-0-20	3012	Bong bóng	2	species	1	unified_design
+EVO-CV-080-CV-081	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-080-CV-081	CV-ITEM-0-20	3012	Bong bóng	2	species	1	unified_design
+EVO-CV-080-CV-081	CV-ITEM-0-21	3013	Biển sâu san hô	2	species	2	unified_design
+EVO-CV-087-CV-088	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-087-CV-088	CV-ITEM-0-18	3000	Thụ chướng thạch	2	species	1	unified_design
+EVO-CV-087-CV-088	CV-ITEM-0-19	3001	Chu quả	2	species	2	unified_design
+EVO-CV-090-CV-091	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	2	core	0	unified_design
+EVO-CV-090-CV-091	CV-ITEM-0-24	3003	Kim Tinh Thạch	3	species	1	unified_design
+EVO-CV-090-CV-091	CV-ITEM-0-25	3004	Bạch kim	3	species	2	unified_design
+EVO-CV-093-CV-094	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	2	core	0	unified_design
+EVO-CV-093-CV-094	CV-ITEM-0-22	3006	Cách không thạch	3	species	1	unified_design
+EVO-CV-093-CV-094	CV-ITEM-0-23	3007	Thiên vũ	3	species	2	unified_design
+EVO-CV-096-CV-097	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	2	core	0	unified_design
+EVO-CV-096-CV-097	CV-ITEM-0-16	3009	Cứng cỏi thạch	3	species	1	unified_design
+EVO-CV-096-CV-097	CV-ITEM-0-17	3010	Thú hồn	3	species	2	unified_design
+EVO-CV-099-CV-100	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-CV-099-CV-100	CV-ITEM-0-20	3012	Bong bóng	2	species	1	unified_design
+EVO-CV-099-CV-100	CV-ITEM-0-21	3013	Biển sâu san hô	2	species	2	unified_design

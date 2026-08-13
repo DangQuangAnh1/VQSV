@@ -1,0 +1,4 @@
+code	active	min_task	max_task	min_badges	required_events	forbidden_events	starts_at_epoch_millis	expires_at_epoch_millis	money	badges	bag_items	materials	special_rewards	progression_badges	description
+CR7ISTHEGOAT	1	0	-1	0			0	-1	7777	20					7777 kim tiền và 20 huy hiệu
+DENBUBETATEST	1	2	3	0	1:0:6	2:0:1	0	-1	5000	0			0:1		1 Trứng sủng vật và 5000 kim tiền
+DOTRONGTIN123456	1	0	-1	0			0	-1	0	0				8	Điện miêu chương

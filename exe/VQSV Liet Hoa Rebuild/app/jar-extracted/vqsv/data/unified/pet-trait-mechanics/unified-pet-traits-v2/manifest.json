@@ -1,0 +1,19 @@
+{
+    "schema_version":  "2.0.0",
+    "mechanics_profile_version":  "unified-pet-traits-v2",
+    "generator_version":  "liet-hoa-trait-mechanics-v2",
+    "trait_record_count":  39,
+    "physical_trait_count":  19,
+    "species_trait_count":  20,
+    "production_default":  "unified-pet-traits-v2",
+    "input":  {
+                  "trait_profile_version":  "unified-pet-traits-v2",
+                  "trait_catalog_bundle_sha256":  "d821f36ddc9f505ddc2c3b3467e72100467d49873a79b7083cf1922dcc4a36c8",
+                  "traits_csv_sha256":  "e471b0e1ed9a17712dcf3ddd6a71bfd63acc4541a4125fc8295efb25049130c7"
+              },
+    "output_files":  {
+                         "trait-mechanics.csv":  "b1d2ca382f4cbd71d407db4b4177d9485454b6be3439970235eb07493ab08a01"
+                     },
+    "output_bundle_sha256":  "b1d2ca382f4cbd71d407db4b4177d9485454b6be3439970235eb07493ab08a01",
+    "provenance":  "unified_design"
+}

@@ -1,0 +1,89 @@
+evolution_key	from_pet	to_pet	evolution_type	required_level	ingredients	topology_provenance	recipe_provenance
+EVO-CV-000-CV-001	Thụ quái	Bụi gai	evolution	12	Tinh Nguyên Thạch x1 + Thụ chướng thạch x2	decoded_source	unified_design
+EVO-CV-001-CV-002	Bụi gai	Cây chứa dịch độc	evolution	30	Thiên Giới Tinh Thạch x1 + Thụ chướng thạch x2	decoded_source	unified_design
+EVO-CV-002-CV-003	Cây chứa dịch độc	Cổ Thụ Chi Vương	evolution	30	Thiên Địa Thần Thạch x1 + Thụ chướng thạch x3 + Chu quả x3 + Cổ thụ chi hạch x1	decoded_source	unified_design
+EVO-CV-004-CV-005	Cỏ thơm	Hoa ngũ sắc	evolution	12	Thiên Địa Thần Thạch x1 + Thụ chướng thạch x2 + Chu quả x2	decoded_source	unified_design
+EVO-CV-004-CV-006	Cỏ thơm	Hoa ăn thịt người	mutation	5	Quỷ Thần Tinh Thạch x2 + Thụ chướng thạch x3 + Chu quả x3	decoded_source	unified_design
+EVO-CV-007-CV-008	Thảo quả	Mạn đà la	evolution	12	Thiên Giới Tinh Thạch x1 + Thụ chướng thạch x2 + Chu quả x1	decoded_source	unified_design
+EVO-CV-008-CV-009	Mạn đà la	Hoa Mạn đà la	evolution	30	Thiên Địa Thần Thạch x1 + Thụ chướng thạch x2 + Chu quả x2	decoded_source	unified_design
+EVO-CV-010-CV-011	Tiên Nhân Chưởng	Gai khổng lồ	evolution	12	Thiên Giới Tinh Thạch x1 + Thụ chướng thạch x2	decoded_source	unified_design
+EVO-CV-011-CV-012	Gai khổng lồ	Gai độc	evolution	30	Thiên Địa Thần Thạch x1 + Thụ chướng thạch x2 + Chu quả x2	decoded_source	unified_design
+EVO-CV-017-CV-018	Bạch Liệt Sư	Vương Sư	evolution	12	Tinh Nguyên Thạch x1 + Kim Tinh Thạch x1	decoded_source	unified_design
+EVO-CV-018-CV-019	Vương Sư	Đế Vương Sư	evolution	30	Thiên Giới Tinh Thạch x1 + Kim Tinh Thạch x2	decoded_source	unified_design
+EVO-CV-019-CV-020	Đế Vương Sư	Thủy Tinh Hùng Sư	evolution	30	Thiên Địa Thần Thạch x1 + Kim Tinh Thạch x3 + Bạch kim x3 + Tinh khiết thủy tinh x1	decoded_source	unified_design
+EVO-CV-021-CV-022	Xích Đồng Xà	Thiết Giáp Xà	evolution	12	Thiên Giới Tinh Thạch x1 + Kim Tinh Thạch x2 + Bạch kim x1	decoded_source	unified_design
+EVO-CV-022-CV-023	Thiết Giáp Xà	Xích Kim Xà Vương	evolution	30	Thiên Địa Thần Thạch x1 + Kim Tinh Thạch x2 + Bạch kim x2	decoded_source	unified_design
+EVO-CV-025-CV-026	Binh lính Thiết Giáp	Đội trưởng Thiết Giáp	evolution	12	Thiên Giới Tinh Thạch x1 + Kim Tinh Thạch x2	decoded_source	unified_design
+EVO-CV-026-CV-027	Đội trưởng Thiết Giáp	Tướng Thiết Giáp	evolution	30	Thiên Địa Thần Thạch x1 + Kim Tinh Thạch x2 + Bạch kim x2	decoded_source	unified_design
+EVO-CV-030-CV-031	Thiết Đầu	Thiết Cự Nhân	evolution	12	Thiên Giới Tinh Thạch x1 + Kim Tinh Thạch x2 + Bạch kim x1	decoded_source	unified_design
+EVO-CV-031-CV-032	Thiết Cự Nhân	Thiết Cự Linh	evolution	30	Thiên Địa Thần Thạch x1 + Kim Tinh Thạch x2 + Bạch kim x2	decoded_source	unified_design
+EVO-CV-034-CV-035	Đồng Cầu huynh đệ	Thiết Cầu huynh đệ	evolution	12	Thiên Địa Thần Thạch x2 + Kim Tinh Thạch x3 + Bạch kim x3	decoded_source	unified_design
+EVO-CV-036-CV-037	Ấu Long	Tiểu Bạch Long	evolution	12	Tinh Nguyên Thạch x1 + Cách không thạch x2	decoded_source	unified_design
+EVO-CV-037-CV-038	Tiểu Bạch Long	Kim Dực Long	evolution	30	Thiên Giới Tinh Thạch x1 + Cách không thạch x2 + Thiên vũ x1	decoded_source	unified_design
+EVO-CV-038-CV-039	Kim Dực Long	Bạch Kim Long	evolution	30	Thiên Địa Thần Thạch x1 + Cách không thạch x3 + Thiên vũ x3 + Bay lượn thiên thạch x1	decoded_source	unified_design
+EVO-CV-040-CV-041	Ưng	Vương Thứu	evolution	12	Thiên Giới Tinh Thạch x1 + Cách không thạch x2	decoded_source	unified_design
+EVO-CV-041-CV-042	Vương Thứu	Sư Thứu	evolution	30	Thiên Địa Thần Thạch x1 + Cách không thạch x2 + Thiên vũ x2	decoded_source	unified_design
+EVO-CV-043-CV-044	Dơi khổng lồ	Răng nanh của dơi	evolution	12	Thiên Giới Tinh Thạch x1 + Cách không thạch x2 + Thiên vũ x1	decoded_source	unified_design
+EVO-CV-044-CV-045	Răng nanh của dơi	Tần số của dơi	evolution	30	Thiên Địa Thần Thạch x1 + Cách không thạch x2 + Thiên vũ x2	decoded_source	unified_design
+EVO-CV-049-CV-050	Mao Cầu Điểu	Phiêu Phù Mao Cầu	evolution	30	Thiên Địa Thần Thạch x2 + Cách không thạch x3 + Thiên vũ x3	decoded_source	unified_design
+EVO-CV-049-CV-051	Mao Cầu Điểu	Pháp Quan Mao Cầu	mutation	5	Quỷ Thần Tinh Thạch x2 + Cách không thạch x3 + Thiên vũ x3	decoded_source	unified_design
+EVO-CV-052-CV-053	Hổ Thú	Công phu hổ	evolution	12	Tinh Nguyên Thạch x1 + Cứng cỏi thạch x1	decoded_source	unified_design
+EVO-CV-053-CV-054	Công phu hổ	Hổ Dũng Sĩ	evolution	30	Thiên Giới Tinh Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x1	decoded_source	unified_design
+EVO-CV-054-CV-055	Hổ Dũng Sĩ	Hổ Tù Trường	evolution	30	Thiên Địa Thần Thạch x1 + Cứng cỏi thạch x3 + Thú hồn x3 + Vương chi chứng minh x1	decoded_source	unified_design
+EVO-CV-056-CV-057	Ngựa núi	Ngựa vằn	evolution	12	Thiên Địa Thần Thạch x2 + Cứng cỏi thạch x3 + Thú hồn x3	decoded_source	unified_design
+EVO-CV-056-CV-084	Ngựa núi	Ngựa chiến	mutation	5	Quỷ Thần Tinh Thạch x2 + Cứng cỏi thạch x3 + Thú hồn x3	decoded_source	unified_design
+EVO-CV-059-CV-060	Heo núi	Heo răng nanh khổng lồ	evolution	12	Thiên Giới Tinh Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x1	decoded_source	unified_design
+EVO-CV-060-CV-061	Heo răng nanh khổng lồ	Trư Vương	evolution	30	Thiên Địa Thần Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x2	decoded_source	unified_design
+EVO-CV-063-CV-064	Sơn báo	Beo răng kiếm	evolution	12	Thiên Địa Thần Thạch x2 + Cứng cỏi thạch x3 + Thú hồn x3	decoded_source	unified_design
+EVO-CV-068-CV-069	Tiểu Lam Kình	Cá Kình khổng lồ	evolution	12	Tinh Nguyên Thạch x1 + Bong bóng x1	decoded_source	unified_design
+EVO-CV-069-CV-070	Cá Kình khổng lồ	Cá Kình một sừng	evolution	30	Thiên Giới Tinh Thạch x1 + Bong bóng x2	decoded_source	unified_design
+EVO-CV-070-CV-071	Cá Kình một sừng	Yếu Tắc Kình	evolution	30	Thiên Địa Thần Thạch x1 + Bong bóng x2 + Biển sâu san hô x2 + Cổ kình chi tâm x1	decoded_source	unified_design
+EVO-CV-072-CV-073	Tiểu Cánh Cụt	Đao Phong Cánh Cụt	evolution	12	Thiên Giới Tinh Thạch x1 + Bong bóng x2	decoded_source	unified_design
+EVO-CV-073-CV-074	Đao Phong Cánh Cụt	Đế Vương Cánh Cụt	evolution	30	Thiên Địa Thần Thạch x1 + Bong bóng x2 + Biển sâu san hô x2	decoded_source	unified_design
+EVO-CV-075-CV-076	Hải Quy (rùa biển)	Rùa trinh sát	evolution	12	Thiên Địa Thần Thạch x2 + Bong bóng x3 + Biển sâu san hô x3	decoded_source	unified_design
+EVO-CV-075-CV-077	Hải Quy (rùa biển)	Rùa ma biển sâu	mutation	5	Quỷ Thần Tinh Thạch x1 + Bong bóng x2 + Biển sâu san hô x2	decoded_source	unified_design
+EVO-CV-079-CV-080	Cua vàng	Cua vân Bạc	evolution	12	Thiên Giới Tinh Thạch x1 + Bong bóng x2	decoded_source	unified_design
+EVO-CV-080-CV-081	Cua vân Bạc	Cua thiên sứ	evolution	30	Thiên Địa Thần Thạch x1 + Bong bóng x2 + Biển sâu san hô x2	decoded_source	unified_design
+EVO-CV-087-CV-088	Cáp Cáp Thụ	Thụ tinh ngàn năm	evolution	30	Thiên Địa Thần Thạch x1 + Thụ chướng thạch x2 + Chu quả x2	decoded_source	unified_design
+EVO-CV-090-CV-091	Cá Chép Rồng	Cá Chép Rồng sắt	evolution	30	Thiên Địa Thần Thạch x2 + Kim Tinh Thạch x3 + Bạch kim x3	decoded_source	unified_design
+EVO-CV-093-CV-094	Bạch Thiên Sử	Thiên Sử Trường	evolution	30	Thiên Địa Thần Thạch x2 + Cách không thạch x3 + Thiên vũ x3	decoded_source	unified_design
+EVO-CV-096-CV-097	Sói mặt trăng	Sói Vương Cao Ngạo	evolution	30	Thiên Địa Thần Thạch x2 + Cứng cỏi thạch x3 + Thú hồn x3	decoded_source	unified_design
+EVO-CV-099-CV-100	Tê Lợi Sa (cá mập)	Sa Vương Cuồng Bạo	evolution	30	Thiên Địa Thần Thạch x1 + Bong bóng x2 + Biển sâu san hô x2	decoded_source	unified_design
+EVO-LH-006-LH-007	Long bảo bối	Phệ Hỏa Thú	evolution	12	Tinh Nguyên Thạch x1 + Cứng cỏi thạch x2	decoded_source	unified_design
+EVO-LH-007-LH-008	Phệ Hỏa Thú	Bạo Long Thú	evolution	30	Thiên Giới Tinh Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x1	decoded_source	unified_design
+EVO-LH-009-LH-010	Ly Ngưu Ngưu	Ly Ngưu Thản Khắc	evolution	12	Tinh Nguyên Thạch x2 + Cứng cỏi thạch x2 + Thú hồn x2	decoded_source	unified_design
+EVO-LH-011-LH-012	Nhiệt Bạo Phong Tốc Khuyển	Tuyệt Đối Linh Độ Khuyển	mutation	5	Hồn Tinh Thạch x1 + Cứng cỏi thạch x2	decoded_source	unified_design
+EVO-LH-013-LH-014	Hỏa Diễm Tường Vân Khuyển	Tà Vân Khuyển Thần	mutation	5	Hồn Tinh Thạch x1 + Cứng cỏi thạch x2	decoded_source	unified_design
+EVO-LH-016-LH-017	Diệp Tán Oa	Thụ Tán Oa	evolution	12	Tinh Nguyên Thạch x2 + Bong bóng x2	decoded_source	unified_design
+EVO-LH-017-LH-018	Thụ Tán Oa	Long Oa	evolution	30	Thiên Giới Tinh Thạch x1 + Bong bóng x2 + Biển sâu san hô x1	decoded_source	unified_design
+EVO-LH-019-LH-020	Tiên Nhân Cầu Bảo Bảo	Tiên Nhân Chưởng Thú	evolution	12	Tinh Nguyên Thạch x2 + Thụ chướng thạch x1	decoded_source	unified_design
+EVO-LH-020-LH-021	Tiên Nhân Chưởng Thú	Thiết Tý Phách Vương Thụ	evolution	30	Thiên Giới Tinh Thạch x1 + Thụ chướng thạch x3 + Chu quả x3	decoded_source	unified_design
+EVO-LH-024-LH-025	La Phục Thảo	La phục Oa Oa	evolution	12	Tinh Nguyên Thạch x1 + Thụ chướng thạch x2 + Chu quả x1	decoded_source	unified_design
+EVO-LH-026-LH-027	Tây Quan Tiểu Hương Trư	Trư Lộc Điệp	evolution	12	Tinh Nguyên Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x2	decoded_source	unified_design
+EVO-LH-035-LH-036	Toản Địa Khâu Dẫn	Toái nham Khâu Dẫn	evolution	12	Tinh Nguyên Thạch x2 + Cứng cỏi thạch x2	decoded_source	unified_design
+EVO-LH-037-LH-038	Nham Nham Quy	Kiếm Giáp Hạn Quy	evolution	12	Tinh Nguyên Thạch x2 + Kim Tinh Thạch x2 + Bạch kim x1	decoded_source	unified_design
+EVO-LH-039-LH-040	Bạch Châm Bảo Bảo	Hắc Châm Yển Bảo Bảo	mutation	5	Hồn Tinh Thạch x1 + Kim Tinh Thạch x2	decoded_source	unified_design
+EVO-LH-041-LH-042	Nham Sơn Long	Zombie Nham Sơn Long	mutation	5	Hồn Tinh Thạch x1 + Kim Tinh Thạch x1	decoded_source	unified_design
+EVO-LH-043-LH-044	Thổ Lang Chu Chu	Độc Lang Chu	evolution	12	Tinh Nguyên Thạch x2 + Cứng cỏi thạch x2 + Thú hồn x1	decoded_source	unified_design
+EVO-LH-045-LH-046	Sừng tê giác bạo long	Khủng giác bạo long	mutation	5	Hồn Tinh Thạch x1 + Cứng cỏi thạch x2	decoded_source	unified_design
+EVO-LH-048-LH-049	Tuyết Cầu Bảo Bảo	Người tuyết	evolution	12	Tinh Nguyên Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x1	decoded_source	unified_design
+EVO-LH-049-LH-050	Người tuyết	Tuyết Sơn Cự Linh	evolution	30	Thiên Giới Tinh Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x1	decoded_source	unified_design
+EVO-LH-051-LH-052	Thủy thủ chim cánh cụt	Bá tước chim cánh cụt	evolution	12	Tinh Nguyên Thạch x1 + Bong bóng x2 + Biển sâu san hô x2	decoded_source	unified_design
+EVO-LH-052-LH-053	Bá tước chim cánh cụt	Võ thần chim cánh cụt	evolution	30	Thiên Địa Thần Thạch x1 + Bong bóng x3 + Biển sâu san hô x3	decoded_source	unified_design
+EVO-LH-060-LH-061	Tấn Cá Kiếm	Cốt Cá Kiếm	mutation	5	Hồn Tinh Thạch x1 + Kim Tinh Thạch x1	decoded_source	unified_design
+EVO-LH-065-LH-066	Lôi Vân Miêu	Điện Nhãn Miêu	evolution	12	Tinh Nguyên Thạch x2 + Cứng cỏi thạch x2 + Thú hồn x1	decoded_source	unified_design
+EVO-LH-066-LH-067	Điện Nhãn Miêu	Thân Sĩ Miêu	evolution	30	Thiên Giới Tinh Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x2	decoded_source	unified_design
+EVO-LH-068-LH-069	Điện Miêu	Thiểm Điện Miêu	evolution	12	Tinh Nguyên Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x2	decoded_source	unified_design
+EVO-LH-070-LH-071	Phù Du Điện Long	Phù Du Quỷ Long	mutation	5	Hồn Tinh Thạch x1 + Cách không thạch x1	decoded_source	unified_design
+EVO-LH-072-LH-073	Chuột Điện	Chuột Lôi Điện	mutation	5	Hồn Tinh Thạch x1 + Cứng cỏi thạch x2	decoded_source	unified_design
+EVO-LH-076-LH-077	Độc Ba Lợi	Kịch Độc Quái	evolution	12	Tinh Nguyên Thạch x1 + Thụ chướng thạch x2 + Chu quả x1	decoded_source	unified_design
+EVO-LH-077-LH-078	Kịch Độc Quái	Kịch Độc Khủng Thú	evolution	30	Tinh Nguyên Thạch x1 + Thụ chướng thạch x2 + Chu quả x2	decoded_source	unified_design
+EVO-LH-079-LH-080	Đan nhãn thú	Độc nhãn quái	evolution	12	Tinh Nguyên Thạch x1 + Cứng cỏi thạch x2 + Thú hồn x2	decoded_source	unified_design
+EVO-LH-080-LH-081	Độc nhãn quái	Độc nhãn cự thần	evolution	30	Thiên Giới Tinh Thạch x1 + Cứng cỏi thạch x3 + Thú hồn x3	decoded_source	unified_design
+EVO-LH-082-LH-083	Túi quỷ	Thi Đại Quỷ	mutation	5	Hồn Tinh Thạch x1 + Cách không thạch x1	decoded_source	unified_design
+EVO-LH-084-LH-085	Kính ma	Phá kính tà linh	mutation	5	Quỷ Thần Tinh Thạch x1 + Kim Tinh Thạch x2	decoded_source	unified_design
+EVO-LH-089-LH-090	Chim xanh	Tai tước	mutation	5	Hồn Tinh Thạch x1 + Cách không thạch x1	decoded_source	unified_design
+EVO-LH-091-LH-092	Hải âu	Dực thần	evolution	12	Tinh Nguyên Thạch x2 + Cách không thạch x2 + Thiên vũ x2	decoded_source	unified_design
+EVO-LH-093-LH-094	Hồng nhạn	Phi Dực Thú	mutation	5	Hồn Tinh Thạch x1 + Cứng cỏi thạch x1	decoded_source	unified_design
+EVO-LH-095-LH-096	Đậu ưng	Liệt ưng	evolution	12	Tinh Nguyên Thạch x2 + Cách không thạch x3 + Thiên vũ x3	decoded_source	unified_design
+EVO-LH-097-LH-098	Quáng thạch dực long	Tà ma dực long	mutation	5	Hồn Tinh Thạch x1 + Kim Tinh Thạch x2	decoded_source	unified_design

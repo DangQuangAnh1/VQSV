@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Main-Class: vqsv.Main
+Implementation-Title: VQSV Liet Hoa Rebuild
+Implementation-Version: 0.1.0
+Created-By: 26.0.1 (Oracle Corporation)
+

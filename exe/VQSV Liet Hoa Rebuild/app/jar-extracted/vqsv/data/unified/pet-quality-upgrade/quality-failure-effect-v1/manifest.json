@@ -1,0 +1,44 @@
+{
+  "asset_version": "quality-failure-effect-v1",
+  "provenance": "generated_unified_design",
+  "source_kind": "user_provided_gemini_generated_reference",
+  "source_filename": "Gemini_Generated_Image_lc0va1lc0va1lc0v.png",
+  "source_sha256": "500d9578ad42e7ef9d758f9abac0fa190b5970002c00bb9cf525caa22e73b10a",
+  "frame_width": 96,
+  "frame_height": 96,
+  "frame_count": 8,
+  "sheet_layout": "horizontal",
+  "sheet": "assets/quality-upgrade-failure.png",
+  "sheet_sha256": "6a9344ff3c30f88ceeabca8886fe82302d0d01316390589a427a2313ebe81050",
+  "frame_durations_ms": [
+    100,
+    100,
+    100,
+    110,
+    110,
+    100,
+    120,
+    260
+  ],
+  "sequence": [
+    "initial-crack",
+    "energy-drain",
+    "darken",
+    "critical-fracture",
+    "shatter-burst",
+    "debris-fall",
+    "failure-smoke",
+    "terminal-spark"
+  ],
+  "alpha_coverage_pixels": [
+    2111,
+    2132,
+    2378,
+    2441,
+    2691,
+    1515,
+    2219,
+    28
+  ],
+  "extraction": "4x2 fixed-cell recovery with neutral checkerboard removal"
+}

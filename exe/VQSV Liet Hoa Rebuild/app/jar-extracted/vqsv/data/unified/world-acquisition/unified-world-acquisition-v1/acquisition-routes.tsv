@@ -1,0 +1,203 @@
+runtime_species_id	pet_key	name	family_root	direct_route	collection_route	coverage_via	route_reference	provenance
+100	CV-000	Thụ quái	CV-000	WILD_UNIFIED	WILD_UNIFIED	CV-000	unified encounters.tsv	unified_design
+101	CV-001	Bụi gai	CV-000	WILD_UNIFIED	WILD_UNIFIED	CV-001	unified encounters.tsv	unified_design
+102	CV-002	Cây chứa dịch độc	CV-000		EVOLUTION	CV-001	unified encounters.tsv	unified_design
+103	CV-003	Cổ Thụ Chi Vương	CV-000		EVOLUTION	CV-001	unified encounters.tsv	unified_design
+104	CV-004	Cỏ thơm	CV-004	WILD_UNIFIED	WILD_UNIFIED	CV-004	unified encounters.tsv	unified_design
+105	CV-005	Hoa ngũ sắc	CV-004	WILD_UNIFIED	WILD_UNIFIED	CV-005	unified encounters.tsv	unified_design
+106	CV-006	Hoa ăn thịt người	CV-004		MUTATION	CV-004	unified encounters.tsv	unified_design
+107	CV-007	Thảo quả	CV-007	WILD_UNIFIED	WILD_UNIFIED	CV-007	unified encounters.tsv	unified_design
+108	CV-008	Mạn đà la	CV-007	WILD_UNIFIED	WILD_UNIFIED	CV-008	unified encounters.tsv	unified_design
+109	CV-009	Hoa Mạn đà la	CV-007		EVOLUTION	CV-008	unified encounters.tsv	unified_design
+110	CV-010	Tiên Nhân Chưởng	CV-010	WILD_UNIFIED	WILD_UNIFIED	CV-010	unified encounters.tsv	unified_design
+111	CV-011	Gai khổng lồ	CV-010	WILD_UNIFIED	WILD_UNIFIED	CV-011	unified encounters.tsv	unified_design
+112	CV-012	Gai độc	CV-010		EVOLUTION	CV-011	unified encounters.tsv	unified_design
+113	CV-013	Quả Tử Tiểu Tả	CV-013	WILD_UNIFIED	WILD_UNIFIED	CV-013	unified encounters.tsv	unified_design
+114	CV-014	Tứ Diệp Tiểu Tả	CV-014	EGG_UNIFIED	EGG_UNIFIED	CV-014	unified egg-pools.tsv	unified_design
+115	CV-015	Bá Vương Hoa	CV-015	EGG_UNIFIED	EGG_UNIFIED	CV-015	unified egg-pools.tsv	unified_design
+116	CV-016	Ái Tâm Thảo	CV-016	EGG_UNIFIED	EGG_UNIFIED	CV-016	unified egg-pools.tsv	unified_design
+117	CV-017	Bạch Liệt Sư	CV-017	WILD_UNIFIED	WILD_UNIFIED	CV-017	unified encounters.tsv	unified_design
+118	CV-018	Vương Sư	CV-017	WILD_UNIFIED	WILD_UNIFIED	CV-018	unified encounters.tsv	unified_design
+119	CV-019	Đế Vương Sư	CV-017		EVOLUTION	CV-018	unified encounters.tsv	unified_design
+120	CV-020	Thủy Tinh Hùng Sư	CV-017		EVOLUTION	CV-018	unified encounters.tsv	unified_design
+121	CV-021	Xích Đồng Xà	CV-021	WILD_UNIFIED	WILD_UNIFIED	CV-021	unified encounters.tsv	unified_design
+122	CV-022	Thiết Giáp Xà	CV-021	WILD_UNIFIED	WILD_UNIFIED	CV-022	unified encounters.tsv	unified_design
+123	CV-023	Xích Kim Xà Vương	CV-021		EVOLUTION	CV-022	unified encounters.tsv	unified_design
+124	CV-024	Xích Kim Xà Hậu	CV-024	EGG_UNIFIED	EGG_UNIFIED	CV-024	unified egg-pools.tsv	unified_design
+125	CV-025	Binh lính Thiết Giáp	CV-025	WILD_UNIFIED	WILD_UNIFIED	CV-025	unified encounters.tsv	unified_design
+126	CV-026	Đội trưởng Thiết Giáp	CV-025	WILD_UNIFIED	WILD_UNIFIED	CV-026	unified encounters.tsv	unified_design
+127	CV-027	Tướng Thiết Giáp	CV-025		EVOLUTION	CV-026	unified encounters.tsv	unified_design
+128	CV-028	Song Đao Tướng Quân	CV-028	EGG_UNIFIED	EGG_UNIFIED	CV-028	unified egg-pools.tsv	unified_design
+129	CV-029	Đao Thương Tướng Quân	CV-029	EGG_UNIFIED	EGG_UNIFIED	CV-029	unified egg-pools.tsv	unified_design
+130	CV-030	Thiết Đầu	CV-030	WILD_UNIFIED	WILD_UNIFIED	CV-030	unified encounters.tsv	unified_design
+131	CV-031	Thiết Cự Nhân	CV-030	WILD_UNIFIED	WILD_UNIFIED	CV-031	unified encounters.tsv	unified_design
+132	CV-032	Thiết Cự Linh	CV-030		EVOLUTION	CV-031	unified encounters.tsv	unified_design
+133	CV-033	Người điện	CV-033	EGG_UNIFIED	EGG_UNIFIED	CV-033	unified egg-pools.tsv	unified_design
+134	CV-034	Đồng Cầu huynh đệ	CV-034	WILD_UNIFIED	WILD_UNIFIED	CV-034	unified encounters.tsv	unified_design
+135	CV-035	Thiết Cầu huynh đệ	CV-034	WILD_UNIFIED	WILD_UNIFIED	CV-035	unified encounters.tsv	unified_design
+136	CV-036	Ấu Long	CV-036	WILD_UNIFIED	WILD_UNIFIED	CV-036	unified encounters.tsv	unified_design
+137	CV-037	Tiểu Bạch Long	CV-036	WILD_UNIFIED	WILD_UNIFIED	CV-037	unified encounters.tsv	unified_design
+138	CV-038	Kim Dực Long	CV-036		EVOLUTION	CV-037	unified encounters.tsv	unified_design
+139	CV-039	Bạch Kim Long	CV-036		EVOLUTION	CV-037	unified encounters.tsv	unified_design
+140	CV-040	Ưng	CV-040	WILD_UNIFIED	WILD_UNIFIED	CV-040	unified encounters.tsv	unified_design
+141	CV-041	Vương Thứu	CV-040	WILD_UNIFIED	WILD_UNIFIED	CV-041	unified encounters.tsv	unified_design
+142	CV-042	Sư Thứu	CV-040		EVOLUTION	CV-041	unified encounters.tsv	unified_design
+143	CV-043	Dơi khổng lồ	CV-043	WILD_UNIFIED	WILD_UNIFIED	CV-043	unified encounters.tsv	unified_design
+144	CV-044	Răng nanh của dơi	CV-043	WILD_UNIFIED	WILD_UNIFIED	CV-044	unified encounters.tsv	unified_design
+145	CV-045	Tần số của dơi	CV-043		EVOLUTION	CV-044	unified encounters.tsv	unified_design
+146	CV-046	Thiên Mã cánh bạc	CV-046	WILD_UNIFIED	WILD_UNIFIED	CV-046	unified encounters.tsv	unified_design
+147	CV-047	Thiên Mã một sừng	CV-047	WILD_UNIFIED	WILD_UNIFIED	CV-047	unified encounters.tsv	unified_design
+148	CV-048	Thiên Mã Vương	CV-048	EGG_UNIFIED	EGG_UNIFIED	CV-048	unified egg-pools.tsv	unified_design
+149	CV-049	Mao Cầu Điểu	CV-049	WILD_UNIFIED	WILD_UNIFIED	CV-049	unified encounters.tsv	unified_design
+150	CV-050	Phiêu Phù Mao Cầu	CV-049		EVOLUTION	CV-049	unified encounters.tsv	unified_design
+151	CV-051	Pháp Quan Mao Cầu	CV-049		MUTATION	CV-049	unified encounters.tsv	unified_design
+152	CV-052	Hổ Thú	CV-052	WILD_UNIFIED	WILD_UNIFIED	CV-052	unified encounters.tsv	unified_design
+153	CV-053	Công phu hổ	CV-052	WILD_UNIFIED	WILD_UNIFIED	CV-053	unified encounters.tsv	unified_design
+154	CV-054	Hổ Dũng Sĩ	CV-052		EVOLUTION	CV-053	unified encounters.tsv	unified_design
+155	CV-055	Hổ Tù Trường	CV-052		EVOLUTION	CV-053	unified encounters.tsv	unified_design
+156	CV-056	Ngựa núi	CV-056	WILD_UNIFIED	WILD_UNIFIED	CV-056	unified encounters.tsv	unified_design
+157	CV-057	Ngựa vằn	CV-056	WILD_UNIFIED	WILD_UNIFIED	CV-057	unified encounters.tsv	unified_design
+158	CV-058	Ngựa lưỡi liềm khổng lồ	CV-058	EGG_UNIFIED	EGG_UNIFIED	CV-058	unified egg-pools.tsv	unified_design
+159	CV-059	Heo núi	CV-059	WILD_UNIFIED	WILD_UNIFIED	CV-059	unified encounters.tsv	unified_design
+160	CV-060	Heo răng nanh khổng lồ	CV-059	WILD_UNIFIED	WILD_UNIFIED	CV-060	unified encounters.tsv	unified_design
+161	CV-061	Trư Vương	CV-059		EVOLUTION	CV-060	unified encounters.tsv	unified_design
+162	CV-062	Heo đốm	CV-062	EGG_UNIFIED	EGG_UNIFIED	CV-062	unified egg-pools.tsv	unified_design
+163	CV-063	Sơn báo	CV-063	WILD_UNIFIED	WILD_UNIFIED	CV-063	unified encounters.tsv	unified_design
+164	CV-064	Beo răng kiếm	CV-063	WILD_UNIFIED	WILD_UNIFIED	CV-064	unified encounters.tsv	unified_design
+165	CV-065	Mị Ảnh	CV-065	WILD_UNIFIED	WILD_UNIFIED	CV-065	unified encounters.tsv	unified_design
+166	CV-066	Dị Thú	CV-066	WILD_UNIFIED	WILD_UNIFIED	CV-066	unified encounters.tsv	unified_design
+167	CV-067	Chân Dị Thú	CV-067	WILD_UNIFIED	WILD_UNIFIED	CV-067	unified encounters.tsv	unified_design
+168	CV-068	Tiểu Lam Kình	CV-068	WILD_UNIFIED	WILD_UNIFIED	CV-068	unified encounters.tsv	unified_design
+169	CV-069	Cá Kình khổng lồ	CV-068	WILD_UNIFIED	WILD_UNIFIED	CV-069	unified encounters.tsv	unified_design
+170	CV-070	Cá Kình một sừng	CV-068		EVOLUTION	CV-069	unified encounters.tsv	unified_design
+171	CV-071	Yếu Tắc Kình	CV-068		EVOLUTION	CV-069	unified encounters.tsv	unified_design
+172	CV-072	Tiểu Cánh Cụt	CV-072	WILD_UNIFIED	WILD_UNIFIED	CV-072	unified encounters.tsv	unified_design
+173	CV-073	Đao Phong Cánh Cụt	CV-072	WILD_UNIFIED	WILD_UNIFIED	CV-073	unified encounters.tsv	unified_design
+174	CV-074	Đế Vương Cánh Cụt	CV-072		EVOLUTION	CV-073	unified encounters.tsv	unified_design
+175	CV-075	Hải Quy (rùa biển)	CV-075	WILD_UNIFIED	WILD_UNIFIED	CV-075	unified encounters.tsv	unified_design
+176	CV-076	Rùa trinh sát	CV-075	WILD_UNIFIED	WILD_UNIFIED	CV-076	unified encounters.tsv	unified_design
+177	CV-077	Rùa ma biển sâu	CV-075		MUTATION	CV-075	unified encounters.tsv	unified_design
+178	CV-078	Rùa khổng lồ biển sâu	CV-078	EGG_UNIFIED	EGG_UNIFIED	CV-078	unified egg-pools.tsv	unified_design
+179	CV-079	Cua vàng	CV-079	WILD_UNIFIED	WILD_UNIFIED	CV-079	unified encounters.tsv	unified_design
+180	CV-080	Cua vân Bạc	CV-079	WILD_UNIFIED	WILD_UNIFIED	CV-080	unified encounters.tsv	unified_design
+181	CV-081	Cua thiên sứ	CV-079		EVOLUTION	CV-080	unified encounters.tsv	unified_design
+182	CV-082	Cá heo	CV-082	WILD_UNIFIED	WILD_UNIFIED	CV-082	unified encounters.tsv	unified_design
+183	CV-083	Cá heo tốc độ	CV-083	WILD_UNIFIED	WILD_UNIFIED	CV-083	unified encounters.tsv	unified_design
+184	CV-084	Ngựa chiến	CV-056		MUTATION	CV-056	unified encounters.tsv	unified_design
+185	CV-085	Quỷ Vương Địa Phủ	CV-085	EGG_DIVINE	EGG_DIVINE	CV-085	unified egg-pools.tsv	unified_design
+186	CV-086	Quỷ Vương Địa Phủ	CV-086	EGG_DIVINE	EGG_DIVINE	CV-086	unified egg-pools.tsv	unified_design
+187	CV-087	Cáp Cáp Thụ	CV-087	EGG_UNIFIED	EGG_UNIFIED	CV-087	unified egg-pools.tsv	unified_design
+188	CV-088	Thụ tinh ngàn năm	CV-087		EVOLUTION	CV-087	unified egg-pools.tsv	unified_design
+189	CV-089	Hoa Tiên Tử	CV-089	EGG_DIVINE	EGG_DIVINE	CV-089	unified egg-pools.tsv	unified_design
+190	CV-090	Cá Chép Rồng	CV-090	EGG_UNIFIED	EGG_UNIFIED	CV-090	unified egg-pools.tsv	unified_design
+191	CV-091	Cá Chép Rồng sắt	CV-090		EVOLUTION	CV-090	unified egg-pools.tsv	unified_design
+192	CV-092	Phá Hư Thần	CV-092	EGG_DIVINE	EGG_DIVINE	CV-092	unified egg-pools.tsv	unified_design
+193	CV-093	Bạch Thiên Sử	CV-093	EGG_UNIFIED	EGG_UNIFIED	CV-093	unified egg-pools.tsv	unified_design
+194	CV-094	Thiên Sử Trường	CV-093		EVOLUTION	CV-093	unified egg-pools.tsv	unified_design
+195	CV-095	Phi Thiên Huyền Nữ	CV-095	EGG_DIVINE	EGG_DIVINE	CV-095	unified egg-pools.tsv	unified_design
+196	CV-096	Sói mặt trăng	CV-096	EGG_UNIFIED	EGG_UNIFIED	CV-096	unified egg-pools.tsv	unified_design
+197	CV-097	Sói Vương Cao Ngạo	CV-096		EVOLUTION	CV-096	unified egg-pools.tsv	unified_design
+198	CV-098	Ngân Hồ Vương Tử	CV-098	EGG_DIVINE	EGG_DIVINE	CV-098	unified egg-pools.tsv	unified_design
+199	CV-099	Tê Lợi Sa (cá mập)	CV-099	EGG_UNIFIED	EGG_UNIFIED	CV-099	unified egg-pools.tsv	unified_design
+200	CV-100	Sa Vương Cuồng Bạo	CV-099		EVOLUTION	CV-099	unified egg-pools.tsv	unified_design
+201	CV-101	Mỹ Nhân Ngư	CV-101	EGG_DIVINE	EGG_DIVINE	CV-101	unified egg-pools.tsv	unified_design
+0	LH-000	Nhiên Dực Bức	LH-000	EGG_SOURCE	EGG_SOURCE	LH-000	gameplay.EggService source hatch table	decoded_source
+1	LH-001	Bom tinh nghịch	LH-001	WILD_SOURCE	WILD_SOURCE	LH-001	modules/script/original/petArea.mid	decoded_source
+2	LH-002	Nhiên Liệp Sư	LH-002	WILD_SOURCE	WILD_SOURCE	LH-002	modules/script/original/petArea.mid	decoded_source
+3	LH-003	Hắc Thán Báo	LH-003	WILD_SOURCE	WILD_SOURCE	LH-003	modules/script/original/petArea.mid	decoded_source
+4	LH-004	Hỏa Diễm Hồ	LH-004	WILD_SOURCE	WILD_SOURCE	LH-004	modules/script/original/petArea.mid	decoded_source
+5	LH-005	Viêm Ma	LH-005	SCRIPTED_CAPTURE	SCRIPTED_CAPTURE	LH-005	scene5:room6:group4	decoded_source
+6	LH-006	Long bảo bối	LH-006	WILD_SOURCE	WILD_SOURCE	LH-006	modules/script/original/petArea.mid	decoded_source
+7	LH-007	Phệ Hỏa Thú	LH-006		EVOLUTION	LH-006	modules/script/original/petArea.mid	unified_design
+8	LH-008	Bạo Long Thú	LH-006		EVOLUTION	LH-006	modules/script/original/petArea.mid	unified_design
+9	LH-009	Ly Ngưu Ngưu	LH-009	WILD_SOURCE	WILD_SOURCE	LH-009	modules/script/original/petArea.mid	decoded_source
+10	LH-010	Ly Ngưu Thản Khắc	LH-009		EVOLUTION	LH-009	modules/script/original/petArea.mid	unified_design
+11	LH-011	Nhiệt Bạo Phong Tốc Khuyển	LH-011	WILD_SOURCE	WILD_SOURCE	LH-011	modules/script/original/petArea.mid	decoded_source
+12	LH-012	Tuyệt Đối Linh Độ Khuyển	LH-011		MUTATION	LH-011	modules/script/original/petArea.mid	unified_design
+13	LH-013	Hỏa Diễm Tường Vân Khuyển	LH-013	WILD_SOURCE	WILD_SOURCE	LH-013	modules/script/original/petArea.mid	decoded_source
+14	LH-014	Tà Vân Khuyển Thần	LH-013	WILD_SOURCE	WILD_SOURCE	LH-014	modules/script/original/petArea.mid	decoded_source
+15	LH-015	Hỏa Phượng Hoàng	LH-015	GUARDIAN_SOURCE	GUARDIAN_SOURCE	LH-015	source guardian capture event	decoded_source
+16	LH-016	Diệp Tán Oa	LH-016	WILD_SOURCE	WILD_SOURCE	LH-016	modules/script/original/petArea.mid	decoded_source
+17	LH-017	Thụ Tán Oa	LH-016		EVOLUTION	LH-016	modules/script/original/petArea.mid	unified_design
+18	LH-018	Long Oa	LH-016		EVOLUTION	LH-016	modules/script/original/petArea.mid	unified_design
+19	LH-019	Tiên Nhân Cầu Bảo Bảo	LH-019	WILD_SOURCE	WILD_SOURCE	LH-019	modules/script/original/petArea.mid	decoded_source
+20	LH-020	Tiên Nhân Chưởng Thú	LH-019	WILD_SOURCE	WILD_SOURCE	LH-020	modules/script/original/petArea.mid	decoded_source
+21	LH-021	Thiết Tý Phách Vương Thụ	LH-019		EVOLUTION	LH-020	modules/script/original/petArea.mid	unified_design
+22	LH-022	Khẩu Đại Thảo	LH-022	WILD_SOURCE	WILD_SOURCE	LH-022	modules/script/original/petArea.mid	decoded_source
+23	LH-023	Khốc Tị Mộc Linh	LH-023	WILD_SOURCE	WILD_SOURCE	LH-023	modules/script/original/petArea.mid	decoded_source
+24	LH-024	La Phục Thảo	LH-024	WILD_SOURCE	WILD_SOURCE	LH-024	modules/script/original/petArea.mid	decoded_source
+25	LH-025	La phục Oa Oa	LH-024	WILD_SOURCE	WILD_SOURCE	LH-025	modules/script/original/petArea.mid	decoded_source
+26	LH-026	Tây Quan Tiểu Hương Trư	LH-026	WILD_SOURCE	WILD_SOURCE	LH-026	modules/script/original/petArea.mid	decoded_source
+27	LH-027	Trư Lộc Điệp	LH-026		EVOLUTION	LH-026	modules/script/original/petArea.mid	unified_design
+28	LH-028	Cương Tán Ma Cô	LH-028	WILD_SOURCE	WILD_SOURCE	LH-028	modules/script/original/petArea.mid	decoded_source
+29	LH-029	Uy Qua Đệ Đệ	LH-029	SCRIPTED_CAPTURE	SCRIPTED_CAPTURE	LH-029	scene2:room2:group0	decoded_source
+30	LH-030	Thảo Diệp Cô	LH-030	SCRIPTED_CAPTURE	SCRIPTED_CAPTURE	LH-030	scene3:room1:group0	decoded_source
+31	LH-031	Linh Quang Lộc	LH-031	GUARDIAN_SOURCE	GUARDIAN_SOURCE	LH-031	source guardian capture event	decoded_source
+32	LH-032	Kim Chỉ Ốc	LH-032	WILD_SOURCE	WILD_SOURCE	LH-032	modules/script/original/petArea.mid	decoded_source
+33	LH-033	Mèo YeDoon	LH-033	WILD_SOURCE	WILD_SOURCE	LH-033	modules/script/original/petArea.mid	decoded_source
+34	LH-034	Thỏ Di Lặc Bunny	LH-034	WILD_SOURCE	WILD_SOURCE	LH-034	modules/script/original/petArea.mid	decoded_source
+35	LH-035	Toản Địa Khâu Dẫn	LH-035	WILD_SOURCE	WILD_SOURCE	LH-035	modules/script/original/petArea.mid	decoded_source
+36	LH-036	Toái nham Khâu Dẫn	LH-035	WILD_SOURCE	WILD_SOURCE	LH-036	modules/script/original/petArea.mid	decoded_source
+37	LH-037	Nham Nham Quy	LH-037	WILD_SOURCE	WILD_SOURCE	LH-037	modules/script/original/petArea.mid	decoded_source
+38	LH-038	Kiếm Giáp Hạn Quy	LH-037	WILD_SOURCE	WILD_SOURCE	LH-038	modules/script/original/petArea.mid	decoded_source
+39	LH-039	Bạch Châm Bảo Bảo	LH-039	WILD_SOURCE	WILD_SOURCE	LH-039	modules/script/original/petArea.mid	decoded_source
+40	LH-040	Hắc Châm Yển Bảo Bảo	LH-039	WILD_SOURCE	WILD_SOURCE	LH-040	modules/script/original/petArea.mid	decoded_source
+41	LH-041	Nham Sơn Long	LH-041	WILD_SOURCE	WILD_SOURCE	LH-041	modules/script/original/petArea.mid	decoded_source
+42	LH-042	Zombie Nham Sơn Long	LH-041		MUTATION	LH-041	modules/script/original/petArea.mid	unified_design
+43	LH-043	Thổ Lang Chu Chu	LH-043	WILD_SOURCE	WILD_SOURCE	LH-043	modules/script/original/petArea.mid	decoded_source
+44	LH-044	Độc Lang Chu	LH-043	WILD_SOURCE	WILD_SOURCE	LH-044	modules/script/original/petArea.mid	decoded_source
+45	LH-045	Sừng tê giác bạo long	LH-045	SCRIPTED_CAPTURE	SCRIPTED_CAPTURE	LH-045	scene8:room2:group0	decoded_source
+46	LH-046	Khủng giác bạo long	LH-045		MUTATION	LH-045	scene8:room2:group0	unified_design
+47	LH-047	Chiến Thần Đà	LH-047	GUARDIAN_SOURCE	GUARDIAN_SOURCE	LH-047	source guardian capture event	decoded_source
+48	LH-048	Tuyết Cầu Bảo Bảo	LH-048	WILD_SOURCE	WILD_SOURCE	LH-048	modules/script/original/petArea.mid	decoded_source
+49	LH-049	Người tuyết	LH-048		EVOLUTION	LH-048	modules/script/original/petArea.mid	unified_design
+50	LH-050	Tuyết Sơn Cự Linh	LH-048		EVOLUTION	LH-048	modules/script/original/petArea.mid	unified_design
+51	LH-051	Thủy thủ chim cánh cụt	LH-051	WILD_SOURCE	WILD_SOURCE	LH-051	modules/script/original/petArea.mid	decoded_source
+52	LH-052	Bá tước chim cánh cụt	LH-051		EVOLUTION	LH-051	modules/script/original/petArea.mid	unified_design
+53	LH-053	Võ thần chim cánh cụt	LH-051		EVOLUTION	LH-051	modules/script/original/petArea.mid	unified_design
+54	LH-054	Lục Hành Điểu	LH-054	SCRIPTED_CAPTURE	SCRIPTED_CAPTURE	LH-054	scene1:room1:group0	decoded_source
+55	LH-055	Cá Miệng Rộng	LH-055	WILD_SOURCE	WILD_SOURCE	LH-055	modules/script/original/petArea.mid	decoded_source
+56	LH-056	Mực Ma	LH-056	EGG_SOURCE	EGG_SOURCE	LH-056	gameplay.EggService source hatch table	decoded_source
+57	LH-057	Cá Đèn Lồng	LH-057	WILD_SOURCE	WILD_SOURCE	LH-057	modules/script/original/petArea.mid	decoded_source
+58	LH-058	Thủy Thượng Phiêu	LH-058	EGG_SOURCE	EGG_SOURCE	LH-058	gameplay.EggService source hatch table	decoded_source
+59	LH-059	Phi Thứ Hải Mã	LH-059	WILD_SOURCE	WILD_SOURCE	LH-059	modules/script/original/petArea.mid	decoded_source
+60	LH-060	Tấn Cá Kiếm	LH-060	WILD_SOURCE	WILD_SOURCE	LH-060	modules/script/original/petArea.mid	decoded_source
+61	LH-061	Cốt Cá Kiếm	LH-060		MUTATION	LH-060	modules/script/original/petArea.mid	unified_design
+62	LH-062	Độc Giác Kim Ngư	LH-062	WILD_SOURCE	WILD_SOURCE	LH-062	modules/script/original/petArea.mid	decoded_source
+63	LH-063	Tương Quân Giải	LH-063	GUARDIAN_SOURCE	GUARDIAN_SOURCE	LH-063	source guardian capture event	decoded_source
+64	LH-064	Lôi Quang Hầu	LH-064	WILD_SOURCE	WILD_SOURCE	LH-064	modules/script/original/petArea.mid	decoded_source
+65	LH-065	Lôi Vân Miêu	LH-065	WILD_SOURCE	WILD_SOURCE	LH-065	modules/script/original/petArea.mid	decoded_source
+66	LH-066	Điện Nhãn Miêu	LH-065		EVOLUTION	LH-065	modules/script/original/petArea.mid	unified_design
+67	LH-067	Thân Sĩ Miêu	LH-065	WILD_SOURCE	WILD_SOURCE	LH-067	modules/script/original/petArea.mid	decoded_source
+68	LH-068	Điện Miêu	LH-068	WILD_SOURCE	WILD_SOURCE	LH-068	modules/script/original/petArea.mid	decoded_source
+69	LH-069	Thiểm Điện Miêu	LH-068	WILD_SOURCE	WILD_SOURCE	LH-069	modules/script/original/petArea.mid	decoded_source
+70	LH-070	Phù Du Điện Long	LH-070	WILD_SOURCE	WILD_SOURCE	LH-070	modules/script/original/petArea.mid	decoded_source
+71	LH-071	Phù Du Quỷ Long	LH-070		MUTATION	LH-070	modules/script/original/petArea.mid	unified_design
+72	LH-072	Chuột Điện	LH-072	EGG_SOURCE	EGG_SOURCE	LH-072	gameplay.EggService source hatch table	decoded_source
+73	LH-073	Chuột Lôi Điện	LH-072		MUTATION	LH-072	gameplay.EggService source hatch table	unified_design
+74	LH-074	Dị Tiểu Hiệp	LH-074	QUEST_REWARD	QUEST_REWARD	LH-074	scene4:room2:group2:op36	decoded_source
+75	LH-075	Lôi Kỳ Lân	LH-075	GUARDIAN_SOURCE	GUARDIAN_SOURCE	LH-075	source guardian capture event	decoded_source
+76	LH-076	Độc Ba Lợi	LH-076	WILD_SOURCE	WILD_SOURCE	LH-076	modules/script/original/petArea.mid	decoded_source
+77	LH-077	Kịch Độc Quái	LH-076		EVOLUTION	LH-076	modules/script/original/petArea.mid	unified_design
+78	LH-078	Kịch Độc Khủng Thú	LH-076	WILD_SOURCE	WILD_SOURCE	LH-078	modules/script/original/petArea.mid	decoded_source
+79	LH-079	Đan nhãn thú	LH-079	WILD_SOURCE	WILD_SOURCE	LH-079	modules/script/original/petArea.mid	decoded_source
+80	LH-080	Độc nhãn quái	LH-079	WILD_SOURCE	WILD_SOURCE	LH-080	modules/script/original/petArea.mid	decoded_source
+81	LH-081	Độc nhãn cự thần	LH-079		EVOLUTION	LH-080	modules/script/original/petArea.mid	unified_design
+82	LH-082	Túi quỷ	LH-082	WILD_SOURCE	WILD_SOURCE	LH-082	modules/script/original/petArea.mid	decoded_source
+83	LH-083	Thi Đại Quỷ	LH-082	WILD_SOURCE	WILD_SOURCE	LH-083	modules/script/original/petArea.mid	decoded_source
+84	LH-084	Kính ma	LH-084	WILD_SOURCE	WILD_SOURCE	LH-084	modules/script/original/petArea.mid	decoded_source
+85	LH-085	Phá kính tà linh	LH-084		MUTATION	LH-084	modules/script/original/petArea.mid	unified_design
+86	LH-086	Hư không hành giả	LH-086	SCRIPTED_CAPTURE	SCRIPTED_CAPTURE	LH-086	scene5:room6:group5	decoded_source
+87	LH-087	Minh vương Long	LH-087	GUARDIAN_SOURCE	GUARDIAN_SOURCE	LH-087	source guardian capture event	decoded_source
+88	LH-088	Lắc lắc	LH-088	WILD_SOURCE	WILD_SOURCE	LH-088	modules/script/original/petArea.mid	decoded_source
+89	LH-089	Chim xanh	LH-089	WILD_SOURCE	WILD_SOURCE	LH-089	modules/script/original/petArea.mid	decoded_source
+90	LH-090	Tai tước	LH-089		MUTATION	LH-089	modules/script/original/petArea.mid	unified_design
+91	LH-091	Hải âu	LH-091	WILD_SOURCE	WILD_SOURCE	LH-091	modules/script/original/petArea.mid	decoded_source
+92	LH-092	Dực thần	LH-091	WILD_SOURCE	WILD_SOURCE	LH-092	modules/script/original/petArea.mid	decoded_source
+93	LH-093	Hồng nhạn	LH-093	WILD_SOURCE	WILD_SOURCE	LH-093	modules/script/original/petArea.mid	decoded_source
+94	LH-094	Phi Dực Thú	LH-093		MUTATION	LH-093	modules/script/original/petArea.mid	unified_design
+95	LH-095	Đậu ưng	LH-095	EGG_SOURCE	EGG_SOURCE	LH-095	gameplay.EggService source hatch table	decoded_source
+96	LH-096	Liệt ưng	LH-095		EVOLUTION	LH-095	gameplay.EggService source hatch table	unified_design
+97	LH-097	Quáng thạch dực long	LH-097	WILD_SOURCE	WILD_SOURCE	LH-097	modules/script/original/petArea.mid	decoded_source
+98	LH-098	Tà ma dực long	LH-097	WILD_SOURCE	WILD_SOURCE	LH-098	modules/script/original/petArea.mid	decoded_source
+99	LH-099	Tinh Vân Hạc	LH-099	GUARDIAN_SOURCE	GUARDIAN_SOURCE	LH-099	source guardian capture event	decoded_source

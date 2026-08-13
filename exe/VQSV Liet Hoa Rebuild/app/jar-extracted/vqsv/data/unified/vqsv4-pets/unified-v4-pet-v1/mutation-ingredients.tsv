@@ -1,0 +1,70 @@
+mutation_key	item_key	runtime_material_id	name	quantity	role	position	provenance
+MUT-V4-006	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-006	CV-ITEM-0-27	3002	Cổ thụ chi hạch	1	element_catalyst	1	unified_design
+MUT-V4-006	CV-ITEM-0-19	3001	Chu quả	6	species_catalyst	2	unified_design
+MUT-V4-009	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-009	CV-ITEM-0-27	3002	Cổ thụ chi hạch	1	element_catalyst	1	unified_design
+MUT-V4-009	CV-ITEM-0-19	3001	Chu quả	6	species_catalyst	2	unified_design
+MUT-V4-013	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-013	CV-ITEM-0-27	3002	Cổ thụ chi hạch	1	element_catalyst	1	unified_design
+MUT-V4-013	CV-ITEM-0-19	3001	Chu quả	6	species_catalyst	2	unified_design
+MUT-V4-015	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-015	CV-ITEM-0-27	3002	Cổ thụ chi hạch	1	element_catalyst	1	unified_design
+MUT-V4-015	CV-ITEM-0-19	3001	Chu quả	6	species_catalyst	2	unified_design
+MUT-V4-022	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-022	CV-ITEM-0-26	3008	Bay lượn thiên thạch	1	element_catalyst	1	unified_design
+MUT-V4-022	CV-ITEM-0-25	3004	Bạch kim	6	species_catalyst	2	unified_design
+MUT-V4-025	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-025	CV-ITEM-0-29	3014	Cổ kình chi tâm	1	element_catalyst	1	unified_design
+MUT-V4-025	CV-ITEM-0-21	3013	Biển sâu san hô	6	species_catalyst	2	unified_design
+MUT-V4-031	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-031	CV-ITEM-0-30	3011	Vương chi chứng minh	1	element_catalyst	1	unified_design
+MUT-V4-031	CV-ITEM-0-25	3004	Bạch kim	6	species_catalyst	2	unified_design
+MUT-V4-035	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-035	CV-ITEM-0-26	3008	Bay lượn thiên thạch	1	element_catalyst	1	unified_design
+MUT-V4-035	CV-ITEM-0-23	3007	Thiên vũ	6	species_catalyst	2	unified_design
+MUT-V4-038	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-038	CV-ITEM-0-22	3006	Cách không thạch	1	element_catalyst	1	unified_design
+MUT-V4-038	CV-ITEM-0-23	3007	Thiên vũ	6	species_catalyst	2	unified_design
+MUT-V4-041	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-041	CV-ITEM-0-26	3008	Bay lượn thiên thạch	1	element_catalyst	1	unified_design
+MUT-V4-041	CV-ITEM-0-23	3007	Thiên vũ	6	species_catalyst	2	unified_design
+MUT-V4-045	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-045	CV-ITEM-0-22	3006	Cách không thạch	1	element_catalyst	1	unified_design
+MUT-V4-045	CV-ITEM-0-23	3007	Thiên vũ	6	species_catalyst	2	unified_design
+MUT-V4-047	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-047	CV-ITEM-0-26	3008	Bay lượn thiên thạch	1	element_catalyst	1	unified_design
+MUT-V4-047	CV-ITEM-0-23	3007	Thiên vũ	6	species_catalyst	2	unified_design
+MUT-V4-050	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-050	CV-ITEM-0-29	3014	Cổ kình chi tâm	1	element_catalyst	1	unified_design
+MUT-V4-050	CV-ITEM-0-17	3010	Thú hồn	6	species_catalyst	2	unified_design
+MUT-V4-051	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-051	CV-ITEM-0-29	3014	Cổ kình chi tâm	1	element_catalyst	1	unified_design
+MUT-V4-051	CV-ITEM-0-17	3010	Thú hồn	6	species_catalyst	2	unified_design
+MUT-V4-054	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-054	CV-ITEM-0-26	3008	Bay lượn thiên thạch	1	element_catalyst	1	unified_design
+MUT-V4-054	CV-ITEM-0-17	3010	Thú hồn	6	species_catalyst	2	unified_design
+MUT-V4-057	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-057	CV-ITEM-0-29	3014	Cổ kình chi tâm	1	element_catalyst	1	unified_design
+MUT-V4-057	CV-ITEM-0-21	3013	Biển sâu san hô	6	species_catalyst	2	unified_design
+MUT-V4-060	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-060	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	element_catalyst	1	unified_design
+MUT-V4-060	CV-ITEM-0-17	3010	Thú hồn	6	species_catalyst	2	unified_design
+MUT-V4-062	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-062	CV-ITEM-0-27	3002	Cổ thụ chi hạch	1	element_catalyst	1	unified_design
+MUT-V4-062	CV-ITEM-0-17	3010	Thú hồn	6	species_catalyst	2	unified_design
+MUT-V4-066	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-066	LH-ITEM-3-16	16	Quỷ Thần Tinh Thạch	1	element_catalyst	1	unified_design
+MUT-V4-066	CV-ITEM-0-23	3007	Thiên vũ	6	species_catalyst	2	unified_design
+MUT-V4-069	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-069	CV-ITEM-0-29	3014	Cổ kình chi tâm	1	element_catalyst	1	unified_design
+MUT-V4-069	CV-ITEM-0-21	3013	Biển sâu san hô	6	species_catalyst	2	unified_design
+MUT-V4-072	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-072	CV-ITEM-0-27	3002	Cổ thụ chi hạch	1	element_catalyst	1	unified_design
+MUT-V4-072	CV-ITEM-0-19	3001	Chu quả	6	species_catalyst	2	unified_design
+MUT-V4-075	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-075	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	element_catalyst	1	unified_design
+MUT-V4-075	CV-ITEM-0-25	3004	Bạch kim	6	species_catalyst	2	unified_design
+MUT-V4-078	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	core	0	unified_design
+MUT-V4-078	CV-ITEM-0-30	3011	Vương chi chứng minh	1	element_catalyst	1	unified_design
+MUT-V4-078	CV-ITEM-0-17	3010	Thú hồn	6	species_catalyst	2	unified_design

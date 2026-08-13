@@ -1,0 +1,21 @@
+item_key	runtime_material_id	name	source_key	acquisition_route	shop_order	tier	price	currency_code	pricing_policy	repeatable	unlock_task	provenance
+LH-ITEM-3-12	12	Tinh Nguyên Thạch	liet-hoa	legacy_material_shop	-1	1	1000	0	SOURCE_PRICE	1	0	decoded_source
+LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	liet-hoa	legacy_material_shop	-1	2	2	1	SOURCE_PRICE	1	0	decoded_source
+LH-ITEM-3-14	14	Thiên Địa Thần Thạch	liet-hoa	legacy_material_shop	-1	3	10	1	SOURCE_PRICE	1	0	decoded_source
+LH-ITEM-3-15	15	Hồn Tinh Thạch	liet-hoa	legacy_material_shop	-1	2	2	1	SOURCE_PRICE	1	0	decoded_source
+LH-ITEM-3-16	16	Quỷ Thần Tinh Thạch	liet-hoa	legacy_material_shop	-1	3	10	1	SOURCE_PRICE	1	0	decoded_source
+CV-ITEM-0-18	3000	Thụ chướng thạch	cau-vong	unified_material_shop_overlay	1	1	1000	0	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-19	3001	Chu quả	cau-vong	unified_material_shop_overlay	6	2	2	1	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-27	3002	Cổ thụ chi hạch	cau-vong	unified_material_shop_overlay	11	3	10	1	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-24	3003	Kim Tinh Thạch	cau-vong	unified_material_shop_overlay	4	1	1000	0	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-25	3004	Bạch kim	cau-vong	unified_material_shop_overlay	9	2	2	1	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-28	3005	Tinh khiết thủy tinh	cau-vong	unified_material_shop_overlay	12	3	10	1	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-22	3006	Cách không thạch	cau-vong	unified_material_shop_overlay	3	1	1000	0	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-23	3007	Thiên vũ	cau-vong	unified_material_shop_overlay	8	2	2	1	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-26	3008	Bay lượn thiên thạch	cau-vong	unified_material_shop_overlay	10	3	10	1	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-16	3009	Cứng cỏi thạch	cau-vong	unified_material_shop_overlay	0	1	1000	0	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-17	3010	Thú hồn	cau-vong	unified_material_shop_overlay	5	2	2	1	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-30	3011	Vương chi chứng minh	cau-vong	unified_material_shop_overlay	14	3	10	1	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-20	3012	Bong bóng	cau-vong	unified_material_shop_overlay	2	1	1000	0	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-21	3013	Biển sâu san hô	cau-vong	unified_material_shop_overlay	7	2	2	1	SOURCE_PRICE	1	0	unified_design
+CV-ITEM-0-29	3014	Cổ kình chi tâm	cau-vong	unified_material_shop_overlay	13	3	10	1	SOURCE_PRICE	1	0	unified_design

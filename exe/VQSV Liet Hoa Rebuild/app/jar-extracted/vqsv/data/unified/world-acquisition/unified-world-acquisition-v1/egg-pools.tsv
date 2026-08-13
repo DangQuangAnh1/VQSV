@@ -1,0 +1,29 @@
+pool	pet_key	runtime_species_id	quality_tier	tier_rate_basis_points	weight	five_star	source_reference	provenance
+COMMON	LH-000	0	1	6000	1	0	gameplay.EggService source hatch membership + snapshot:pets.quality_tier	unified_design
+COMMON	LH-056	56	1	6000	1	0	gameplay.EggService source hatch membership + snapshot:pets.quality_tier	unified_design
+COMMON	LH-058	58	2	2700	1	0	gameplay.EggService source hatch membership + snapshot:pets.quality_tier	unified_design
+COMMON	LH-072	72	3	1000	1	0	gameplay.EggService source hatch membership + snapshot:pets.quality_tier	unified_design
+COMMON	LH-095	95	1	6000	1	0	gameplay.EggService source hatch membership + snapshot:pets.quality_tier	unified_design
+COMMON	CV-014	114	2	2700	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-015	115	4	290	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-016	116	4	290	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-024	124	4	290	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-028	128	4	290	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-029	129	4	290	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-033	133	4	290	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-048	148	3	1000	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-058	158	3	1000	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-062	162	4	290	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-078	178	4	290	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+DIVINE	CV-085	185	5	10	1	1	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+DIVINE	CV-086	186	5	10	1	1	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-087	187	1	6000	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+DIVINE	CV-089	189	5	10	1	1	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-090	190	1	6000	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+DIVINE	CV-092	192	5	10	1	1	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-093	193	1	6000	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+DIVINE	CV-095	195	5	10	1	1	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-096	196	1	6000	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+DIVINE	CV-098	198	5	10	1	1	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+COMMON	CV-099	199	1	6000	1	0	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design
+DIVINE	CV-101	201	5	10	1	1	snapshot:pets.raw_json.acquisition_code + pets.quality_tier	unified_design

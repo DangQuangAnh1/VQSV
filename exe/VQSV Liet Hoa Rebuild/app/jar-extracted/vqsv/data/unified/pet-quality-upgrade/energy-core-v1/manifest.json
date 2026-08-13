@@ -1,0 +1,46 @@
+{
+  "asset_version": "energy-core-v1",
+  "provenance": "generated_unified_design",
+  "source_kind": "user_provided_gemini_generated_reference",
+  "source_filename": "Gemini_Generated_Image_8i6j38i6j38i6j38.png",
+  "source_sha256": "2dc3ce65f347f5ed6d2ccd482d9499543328106748fdb5e9a03962f9f33d017e",
+  "frame_width": 32,
+  "frame_height": 32,
+  "frame_count": 7,
+  "sheet_layout": "horizontal",
+  "sheet": "assets/energy-core.png",
+  "sheet_sha256": "a06b597b1ed9a34911fe09d563e5d5e48985736e3db116c2eed6c47d3c184afa",
+  "frame_durations_ms": [
+    110,
+    100,
+    100,
+    110,
+    130,
+    100,
+    180
+  ],
+  "sequence": [
+    "dormant",
+    "charge",
+    "vortex",
+    "overcharge",
+    "beam-release",
+    "recoil",
+    "cooldown-fade"
+  ],
+  "placement": "center-between-pets",
+  "anchor": [
+    16,
+    16
+  ],
+  "alpha_coverage_pixels": [
+    156,
+    315,
+    437,
+    566,
+    436,
+    347,
+    401
+  ],
+  "extraction": "seven measured board cells with central metal-component recovery"
+}

@@ -1,0 +1,16 @@
+Summary for /home/bss/Atk/VQSV_FIX_2.7/exe/VQSV Liet Hoa Rebuild/app/vqsv-liet-hoa-rebuild.jar
+Decompiled with CFR 0.152
+
+
+vqsv.game.VqsvBattleRuntime
+----------------------------
+
+applyP7Damage(vqsv.game.VqsvGameRuntime$Scene )
+  Unable to fully structure code
+
+
+vqsv.game.VqsvDoubleBattleRuntime
+----------------------------
+
+applyActionDamage(vqsv.game.VqsvGameRuntime$Scene )
+  Unable to fully structure code

@@ -1,0 +1,68 @@
+encounter_key	plan_type	evidence_order	pet_key	skill_key	required_level	acquisition_scene	acquisition_room	required_before_scene	proof	provenance
+LH-ENC-S09-R00-G04-B01-BICH-THUY-LEADER	MATCHUP_COUNTER	1	CV-000	LH-SKILL-12	10	1	2	9	Moc pressure is available before the Water leader.	unified_design
+LH-ENC-S09-R00-G04-B01-BICH-THUY-LEADER	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	9	Cleanse plus regeneration removes accuracy and paralysis pressure.	unified_design
+LH-ENC-S09-R00-G04-B01-BICH-THUY-LEADER	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	9	Agility reduction contests the opener and pivot tempo.	unified_design
+LH-ENC-S09-R01-G02-B01-NGUYEN-MOC-LEADER	MATCHUP_COUNTER	1	CV-007	LH-SKILL-02	5	1	4	9	Hoa pressure is available before the Wood leader.	unified_design
+LH-ENC-S09-R01-G02-B01-NGUYEN-MOC-LEADER	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	9	Cleanse removes corrosion and binding setup.	unified_design
+LH-ENC-S09-R01-G02-B01-NGUYEN-MOC-LEADER	TEMPO_COUNTER	1	CV-034	LH-SKILL-61	5	4	9	9	Binding prevents Item and switch actions during the tempo window.	unified_design
+LH-ENC-S09-R02-G01-B01-NIEM-THO-LEADER	MATCHUP_COUNTER	1	CV-000	LH-SKILL-12	10	1	2	9	Moc pressure is available before the Earth leader.	unified_design
+LH-ENC-S09-R02-G01-B01-NIEM-THO-LEADER	MECHANIC_COUNTER	1	CV-034	LH-SKILL-61	15	4	9	9	Buff stealing answers the fortify plan without inventing pierce.	unified_design
+LH-ENC-S09-R02-G01-B01-NIEM-THO-LEADER	TEMPO_COUNTER	1	CV-034	LH-SKILL-61	5	4	9	9	Binding blocks the planned switch and Item tempo.	unified_design
+LH-ENC-S11-R13-G02-B01-YAFEI	MATCHUP_COUNTER	1	CV-013	CV-SKILL-10	5	1	3	11	Phong pressure answers the Electric opener.	unified_design
+LH-ENC-S11-R13-G02-B01-YAFEI	MATCHUP_COUNTER	2	CV-007	LH-SKILL-02	5	1	4	11	Hoa pressure answers the Wood pivot.	unified_design
+LH-ENC-S11-R13-G02-B01-YAFEI	MECHANIC_COUNTER	1	CV-030	LH-SKILL-22	15	4	3	11	Cleanse and temporary immunity answer bind and corrosion setup.	unified_design
+LH-ENC-S11-R13-G02-B01-YAFEI	TEMPO_COUNTER	1	CV-034	LH-SKILL-61	5	4	9	11	Binding prevents the boss switch and Item action.	unified_design
+LH-ENC-S08-R06-G00-B01-GUARDIANS	MATCHUP_COUNTER	1	CV-000	LH-SKILL-12	10	1	2	8	Wood pressure answers the final Water guardian.	unified_design
+LH-ENC-S08-R06-G00-B01-GUARDIANS	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	8	Cleanse and regeneration answer the four status plans.	unified_design
+LH-ENC-S08-R06-G00-B01-GUARDIANS	TEMPO_COUNTER	1	CV-034	LH-SKILL-61	5	4	9	8	Binding contests guardian Item and rotation tempo.	unified_design
+LH-ENC-S09-R05-G03-B01-LEADER	MATCHUP_COUNTER	1	CV-056	CV-SKILL-15	5	2	0	9	Electric pressure answers the Ghost core.	unified_design
+LH-ENC-S09-R05-G03-B01-LEADER	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	9	Cleanse removes corrosion and control before sustain compounds.	unified_design
+LH-ENC-S09-R05-G03-B01-LEADER	TEMPO_COUNTER	1	CV-034	LH-SKILL-61	5	4	9	9	Binding blocks Item and switch tempo.	unified_design
+LH-ENC-S09-R06-G02-B01-LEADER	MATCHUP_COUNTER	1	CV-004	LH-SKILL-12	5	1	3	9	Wood pressure answers the Earth ace.	unified_design
+LH-ENC-S09-R06-G02-B01-LEADER	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	9	Cleanse and regeneration survive the mixed control rotation.	unified_design
+LH-ENC-S09-R06-G02-B01-LEADER	TEMPO_COUNTER	1	CV-034	LH-SKILL-61	5	4	9	9	Binding interrupts the five-member switch plan.	unified_design
+LH-ENC-S09-R07-G04-B01-LEADER	MATCHUP_COUNTER	1	CV-082	CV-SKILL-20	5	2	4	9	Water pressure answers the final Fire ace.	unified_design
+LH-ENC-S09-R07-G04-B01-LEADER	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	9	Cleanse prevents the six-member control chain from snowballing.	unified_design
+LH-ENC-S09-R07-G04-B01-LEADER	TEMPO_COUNTER	1	CV-034	LH-SKILL-61	5	4	9	9	Binding denies Item and prismatic switch tempo.	unified_design
+LH-ENC-S10-R00-G01-B01-TUONG-QUAN-GIAI	MATCHUP_COUNTER	1	CV-000	LH-SKILL-12	10	1	2	10	Wood pressure answers the Water sentinel.	unified_design
+LH-ENC-S10-R00-G01-B01-TUONG-QUAN-GIAI	MECHANIC_COUNTER	1	CV-034	LH-SKILL-61	15	4	9	10	Buff stealing answers defense setup and sustain.	unified_design
+LH-ENC-S10-R00-G01-B01-TUONG-QUAN-GIAI	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests the sentinel opener.	unified_design
+LH-ENC-S10-R00-G03-B01-TUONG-QUAN-GIAI	MATCHUP_COUNTER	1	CV-000	LH-SKILL-12	10	1	2	10	Wood pressure answers the Water sentinel.	unified_design
+LH-ENC-S10-R00-G03-B01-TUONG-QUAN-GIAI	MECHANIC_COUNTER	1	CV-034	LH-SKILL-61	15	4	9	10	Buff stealing answers defense setup and sustain.	unified_design
+LH-ENC-S10-R00-G03-B01-TUONG-QUAN-GIAI	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests the sentinel opener.	unified_design
+LH-ENC-S10-R04-G03-B01-LOI-KY-LAN	MATCHUP_COUNTER	1	CV-013	CV-SKILL-10	5	1	3	10	Wind pressure answers the Electric divine beast.	unified_design
+LH-ENC-S10-R04-G03-B01-LOI-KY-LAN	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	10	Cleanse removes paralysis and preserves recovery tempo.	unified_design
+LH-ENC-S10-R04-G03-B01-LOI-KY-LAN	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests the first-action burst.	unified_design
+LH-ENC-S10-R04-G05-B01-LOI-KY-LAN-RETRY	MATCHUP_COUNTER	1	CV-013	CV-SKILL-10	5	1	3	10	Wind pressure answers the Electric divine beast.	unified_design
+LH-ENC-S10-R04-G05-B01-LOI-KY-LAN-RETRY	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	10	Cleanse removes paralysis and preserves recovery tempo.	unified_design
+LH-ENC-S10-R04-G05-B01-LOI-KY-LAN-RETRY	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests the first-action burst.	unified_design
+LH-ENC-S10-R07-G00-B01-TINH-VAN	MATCHUP_COUNTER	1	CV-043	CV-SKILL-21	10	5	6	10	Ghost pressure answers the Wind divine beast.	unified_design
+LH-ENC-S10-R07-G00-B01-TINH-VAN	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	10	Cleanse answers control and restores a safe tempo line.	unified_design
+LH-ENC-S10-R07-G00-B01-TINH-VAN	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests evasion and repeat-hit tempo.	unified_design
+LH-ENC-S10-R07-G01-B01-TINH-VAN-RETRY	MATCHUP_COUNTER	1	CV-043	CV-SKILL-21	10	5	6	10	Ghost pressure answers the Wind divine beast.	unified_design
+LH-ENC-S10-R07-G01-B01-TINH-VAN-RETRY	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	10	Cleanse answers control and restores a safe tempo line.	unified_design
+LH-ENC-S10-R07-G01-B01-TINH-VAN-RETRY	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests evasion and repeat-hit tempo.	unified_design
+LH-ENC-S10-R08-G00-B01-MINH-VUONG	MATCHUP_COUNTER	1	CV-056	CV-SKILL-15	5	2	0	10	Electric pressure answers the Ghost dragon.	unified_design
+LH-ENC-S10-R08-G00-B01-MINH-VUONG	MECHANIC_COUNTER	1	CV-030	LH-SKILL-22	15	4	3	10	Cleanse and temporary immunity answer control and PP pressure.	unified_design
+LH-ENC-S10-R08-G00-B01-MINH-VUONG	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests target-HP burst windows.	unified_design
+LH-ENC-S10-R08-G03-B01-MINH-VUONG-RETRY	MATCHUP_COUNTER	1	CV-056	CV-SKILL-15	5	2	0	10	Electric pressure answers the Ghost dragon.	unified_design
+LH-ENC-S10-R08-G03-B01-MINH-VUONG-RETRY	MECHANIC_COUNTER	1	CV-030	LH-SKILL-22	15	4	3	10	Cleanse and temporary immunity answer control and PP pressure.	unified_design
+LH-ENC-S10-R08-G03-B01-MINH-VUONG-RETRY	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests target-HP burst windows.	unified_design
+LH-ENC-S10-R11-G00-B01-LINH-QUANG-LOC	MATCHUP_COUNTER	1	CV-007	LH-SKILL-02	5	1	4	10	Fire pressure answers the Wood divine beast.	unified_design
+LH-ENC-S10-R11-G00-B01-LINH-QUANG-LOC	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	10	Cleanse removes delayed and seeded pressure.	unified_design
+LH-ENC-S10-R11-G00-B01-LINH-QUANG-LOC	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests life-steal and retaliation tempo.	unified_design
+LH-ENC-S10-R11-G01-B01-LINH-QUANG-LOC	MATCHUP_COUNTER	1	CV-007	LH-SKILL-02	5	1	4	10	Fire pressure answers the Wood divine beast.	unified_design
+LH-ENC-S10-R11-G01-B01-LINH-QUANG-LOC	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	10	Cleanse removes delayed and seeded pressure.	unified_design
+LH-ENC-S10-R11-G01-B01-LINH-QUANG-LOC	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests life-steal and retaliation tempo.	unified_design
+LH-ENC-S10-R12-G01-B01-CHIEN-THAN-DA	MATCHUP_COUNTER	1	CV-004	LH-SKILL-12	5	1	3	10	Wood pressure answers the Earth divine beast.	unified_design
+LH-ENC-S10-R12-G01-B01-CHIEN-THAN-DA	MECHANIC_COUNTER	1	CV-034	LH-SKILL-61	15	4	9	10	Buff stealing answers stacked defense before conversion.	unified_design
+LH-ENC-S10-R12-G01-B01-CHIEN-THAN-DA	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests retaliation and finisher timing.	unified_design
+LH-ENC-S10-R12-G04-B01-CHIEN-THAN-DA	MATCHUP_COUNTER	1	CV-004	LH-SKILL-12	5	1	3	10	Wood pressure answers the Earth divine beast.	unified_design
+LH-ENC-S10-R12-G04-B01-CHIEN-THAN-DA	MECHANIC_COUNTER	1	CV-034	LH-SKILL-61	15	4	9	10	Buff stealing answers stacked defense before conversion.	unified_design
+LH-ENC-S10-R12-G04-B01-CHIEN-THAN-DA	TEMPO_COUNTER	1	CV-013	CV-SKILL-10	10	1	3	10	Agility reduction contests retaliation and finisher timing.	unified_design
+LH-ENC-S10-R14-G00-B01-PHOENIX	MATCHUP_COUNTER	1	CV-082	CV-SKILL-20	5	2	4	10	Water pressure answers the Fire Phoenix.	unified_design
+LH-ENC-S10-R14-G00-B01-PHOENIX	MECHANIC_COUNTER	1	CV-010	LH-SKILL-21	15	2	3	10	Cleanse and regeneration answer burn and corrosion setup.	unified_design
+LH-ENC-S10-R14-G00-B01-PHOENIX	TEMPO_COUNTER	1	CV-034	LH-SKILL-61	5	4	9	10	Binding prevents the Phoenix Item action during its setup turn.	unified_design
+LH-ENC-S11-R14-G00-B01-YAFEI	MATCHUP_COUNTER	1	CV-013	CV-SKILL-10	5	1	3	11	Wind pressure answers the Electric opener.	unified_design
+LH-ENC-S11-R14-G00-B01-YAFEI	MECHANIC_COUNTER	1	CV-030	LH-SKILL-22	15	4	3	11	Cleanse and temporary immunity answer the rooted pivot.	unified_design
+LH-ENC-S11-R14-G00-B01-YAFEI	TEMPO_COUNTER	1	CV-034	LH-SKILL-61	5	4	9	11	Binding contests Yafei Item and switch tempo.	unified_design

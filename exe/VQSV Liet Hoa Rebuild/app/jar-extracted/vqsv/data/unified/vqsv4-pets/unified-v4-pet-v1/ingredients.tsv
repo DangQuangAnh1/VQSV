@@ -1,0 +1,136 @@
+evolution_key	item_key	runtime_material_id	name	quantity	role	position	provenance
+EVO-V4-004-V4-005	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-004-V4-005	CV-ITEM-0-18	3000	Thụ chướng thạch	4	species_primary	1	unified_design
+EVO-V4-004-V4-005	CV-ITEM-0-19	3001	Chu quả	2	species_secondary	2	unified_design
+EVO-V4-005-V4-006	LH-ITEM-3-12	12	Tinh Nguyên Thạch	2	core	0	unified_design
+EVO-V4-005-V4-006	CV-ITEM-0-18	3000	Thụ chướng thạch	6	species_primary	1	unified_design
+EVO-V4-005-V4-006	CV-ITEM-0-19	3001	Chu quả	3	species_secondary	2	unified_design
+EVO-V4-007-V4-008	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-007-V4-008	CV-ITEM-0-18	3000	Thụ chướng thạch	4	species_primary	1	unified_design
+EVO-V4-007-V4-008	CV-ITEM-0-19	3001	Chu quả	2	species_secondary	2	unified_design
+EVO-V4-008-V4-009	LH-ITEM-3-12	12	Tinh Nguyên Thạch	2	core	0	unified_design
+EVO-V4-008-V4-009	CV-ITEM-0-18	3000	Thụ chướng thạch	6	species_primary	1	unified_design
+EVO-V4-008-V4-009	CV-ITEM-0-19	3001	Chu quả	3	species_secondary	2	unified_design
+EVO-V4-010-V4-011	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-010-V4-011	CV-ITEM-0-18	3000	Thụ chướng thạch	4	species_primary	1	unified_design
+EVO-V4-010-V4-011	CV-ITEM-0-19	3001	Chu quả	2	species_secondary	2	unified_design
+EVO-V4-011-V4-012	LH-ITEM-3-12	12	Tinh Nguyên Thạch	2	core	0	unified_design
+EVO-V4-011-V4-012	CV-ITEM-0-18	3000	Thụ chướng thạch	6	species_primary	1	unified_design
+EVO-V4-011-V4-012	CV-ITEM-0-19	3001	Chu quả	3	species_secondary	2	unified_design
+EVO-V4-012-V4-013	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-012-V4-013	CV-ITEM-0-18	3000	Thụ chướng thạch	8	species_primary	1	unified_design
+EVO-V4-012-V4-013	CV-ITEM-0-19	3001	Chu quả	4	species_secondary	2	unified_design
+EVO-V4-014-V4-015	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-014-V4-015	CV-ITEM-0-18	3000	Thụ chướng thạch	8	species_primary	1	unified_design
+EVO-V4-014-V4-015	CV-ITEM-0-19	3001	Chu quả	4	species_secondary	2	unified_design
+EVO-V4-020-V4-021	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-020-V4-021	CV-ITEM-0-24	3003	Kim Tinh Thạch	4	species_primary	1	unified_design
+EVO-V4-020-V4-021	CV-ITEM-0-25	3004	Bạch kim	2	species_secondary	2	unified_design
+EVO-V4-021-V4-022	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-021-V4-022	CV-ITEM-0-24	3003	Kim Tinh Thạch	8	species_primary	1	unified_design
+EVO-V4-021-V4-022	CV-ITEM-0-25	3004	Bạch kim	4	species_secondary	2	unified_design
+EVO-V4-023-V4-024	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-023-V4-024	CV-ITEM-0-20	3012	Bong bóng	4	species_primary	1	unified_design
+EVO-V4-023-V4-024	CV-ITEM-0-21	3013	Biển sâu san hô	2	species_secondary	2	unified_design
+EVO-V4-024-V4-025	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-024-V4-025	CV-ITEM-0-20	3012	Bong bóng	8	species_primary	1	unified_design
+EVO-V4-024-V4-025	CV-ITEM-0-21	3013	Biển sâu san hô	4	species_secondary	2	unified_design
+EVO-V4-030-V4-031	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-030-V4-031	CV-ITEM-0-24	3003	Kim Tinh Thạch	8	species_primary	1	unified_design
+EVO-V4-030-V4-031	CV-ITEM-0-25	3004	Bạch kim	4	species_secondary	2	unified_design
+EVO-V4-032-V4-033	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-032-V4-033	CV-ITEM-0-22	3006	Cách không thạch	4	species_primary	1	unified_design
+EVO-V4-032-V4-033	CV-ITEM-0-23	3007	Thiên vũ	2	species_secondary	2	unified_design
+EVO-V4-033-V4-034	LH-ITEM-3-12	12	Tinh Nguyên Thạch	2	core	0	unified_design
+EVO-V4-033-V4-034	CV-ITEM-0-22	3006	Cách không thạch	6	species_primary	1	unified_design
+EVO-V4-033-V4-034	CV-ITEM-0-23	3007	Thiên vũ	3	species_secondary	2	unified_design
+EVO-V4-034-V4-035	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-V4-034-V4-035	CV-ITEM-0-22	3006	Cách không thạch	10	species_primary	1	unified_design
+EVO-V4-034-V4-035	CV-ITEM-0-23	3007	Thiên vũ	5	species_secondary	2	unified_design
+EVO-V4-036-V4-037	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-036-V4-037	CV-ITEM-0-22	3006	Cách không thạch	4	species_primary	1	unified_design
+EVO-V4-036-V4-037	CV-ITEM-0-23	3007	Thiên vũ	2	species_secondary	2	unified_design
+EVO-V4-037-V4-038	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-037-V4-038	CV-ITEM-0-22	3006	Cách không thạch	8	species_primary	1	unified_design
+EVO-V4-037-V4-038	CV-ITEM-0-23	3007	Thiên vũ	4	species_secondary	2	unified_design
+EVO-V4-039-V4-040	LH-ITEM-3-12	12	Tinh Nguyên Thạch	2	core	0	unified_design
+EVO-V4-039-V4-040	CV-ITEM-0-22	3006	Cách không thạch	6	species_primary	1	unified_design
+EVO-V4-039-V4-040	CV-ITEM-0-23	3007	Thiên vũ	3	species_secondary	2	unified_design
+EVO-V4-040-V4-041	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-040-V4-041	CV-ITEM-0-22	3006	Cách không thạch	8	species_primary	1	unified_design
+EVO-V4-040-V4-041	CV-ITEM-0-23	3007	Thiên vũ	4	species_secondary	2	unified_design
+EVO-V4-042-V4-043	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-042-V4-043	CV-ITEM-0-22	3006	Cách không thạch	4	species_primary	1	unified_design
+EVO-V4-042-V4-043	CV-ITEM-0-23	3007	Thiên vũ	2	species_secondary	2	unified_design
+EVO-V4-043-V4-044	LH-ITEM-3-12	12	Tinh Nguyên Thạch	2	core	0	unified_design
+EVO-V4-043-V4-044	CV-ITEM-0-22	3006	Cách không thạch	6	species_primary	1	unified_design
+EVO-V4-043-V4-044	CV-ITEM-0-23	3007	Thiên vũ	3	species_secondary	2	unified_design
+EVO-V4-044-V4-045	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-044-V4-045	CV-ITEM-0-22	3006	Cách không thạch	8	species_primary	1	unified_design
+EVO-V4-044-V4-045	CV-ITEM-0-23	3007	Thiên vũ	4	species_secondary	2	unified_design
+EVO-V4-046-V4-047	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-046-V4-047	CV-ITEM-0-22	3006	Cách không thạch	8	species_primary	1	unified_design
+EVO-V4-046-V4-047	CV-ITEM-0-23	3007	Thiên vũ	4	species_secondary	2	unified_design
+EVO-V4-048-V4-049	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-048-V4-049	CV-ITEM-0-16	3009	Cứng cỏi thạch	4	species_primary	1	unified_design
+EVO-V4-048-V4-049	CV-ITEM-0-17	3010	Thú hồn	2	species_secondary	2	unified_design
+EVO-V4-049-V4-050	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-049-V4-050	CV-ITEM-0-16	3009	Cứng cỏi thạch	8	species_primary	1	unified_design
+EVO-V4-049-V4-050	CV-ITEM-0-17	3010	Thú hồn	4	species_secondary	2	unified_design
+EVO-V4-049-V4-051	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-049-V4-051	LH-ITEM-3-15	15	Hồn Tinh Thạch	3	species_primary	1	unified_design
+EVO-V4-049-V4-051	CV-ITEM-0-17	3010	Thú hồn	6	species_secondary	2	unified_design
+EVO-V4-052-V4-053	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-052-V4-053	CV-ITEM-0-16	3009	Cứng cỏi thạch	4	species_primary	1	unified_design
+EVO-V4-052-V4-053	CV-ITEM-0-17	3010	Thú hồn	2	species_secondary	2	unified_design
+EVO-V4-053-V4-054	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-053-V4-054	CV-ITEM-0-16	3009	Cứng cỏi thạch	8	species_primary	1	unified_design
+EVO-V4-053-V4-054	CV-ITEM-0-17	3010	Thú hồn	4	species_secondary	2	unified_design
+EVO-V4-055-V4-056	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-055-V4-056	CV-ITEM-0-20	3012	Bong bóng	4	species_primary	1	unified_design
+EVO-V4-055-V4-056	CV-ITEM-0-21	3013	Biển sâu san hô	2	species_secondary	2	unified_design
+EVO-V4-056-V4-057	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-056-V4-057	CV-ITEM-0-20	3012	Bong bóng	8	species_primary	1	unified_design
+EVO-V4-056-V4-057	CV-ITEM-0-21	3013	Biển sâu san hô	4	species_secondary	2	unified_design
+EVO-V4-058-V4-059	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-058-V4-059	CV-ITEM-0-16	3009	Cứng cỏi thạch	4	species_primary	1	unified_design
+EVO-V4-058-V4-059	CV-ITEM-0-17	3010	Thú hồn	2	species_secondary	2	unified_design
+EVO-V4-059-V4-060	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-059-V4-060	CV-ITEM-0-16	3009	Cứng cỏi thạch	8	species_primary	1	unified_design
+EVO-V4-059-V4-060	CV-ITEM-0-17	3010	Thú hồn	4	species_secondary	2	unified_design
+EVO-V4-061-V4-062	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-061-V4-062	CV-ITEM-0-16	3009	Cứng cỏi thạch	8	species_primary	1	unified_design
+EVO-V4-061-V4-062	CV-ITEM-0-17	3010	Thú hồn	4	species_secondary	2	unified_design
+EVO-V4-063-V4-064	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-063-V4-064	CV-ITEM-0-22	3006	Cách không thạch	4	species_primary	1	unified_design
+EVO-V4-063-V4-064	CV-ITEM-0-23	3007	Thiên vũ	2	species_secondary	2	unified_design
+EVO-V4-064-V4-065	LH-ITEM-3-12	12	Tinh Nguyên Thạch	2	core	0	unified_design
+EVO-V4-064-V4-065	CV-ITEM-0-22	3006	Cách không thạch	6	species_primary	1	unified_design
+EVO-V4-064-V4-065	CV-ITEM-0-23	3007	Thiên vũ	3	species_secondary	2	unified_design
+EVO-V4-065-V4-066	LH-ITEM-3-14	14	Thiên Địa Thần Thạch	1	core	0	unified_design
+EVO-V4-065-V4-066	CV-ITEM-0-22	3006	Cách không thạch	10	species_primary	1	unified_design
+EVO-V4-065-V4-066	CV-ITEM-0-23	3007	Thiên vũ	5	species_secondary	2	unified_design
+EVO-V4-067-V4-068	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-067-V4-068	CV-ITEM-0-20	3012	Bong bóng	4	species_primary	1	unified_design
+EVO-V4-067-V4-068	CV-ITEM-0-21	3013	Biển sâu san hô	2	species_secondary	2	unified_design
+EVO-V4-068-V4-069	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-068-V4-069	CV-ITEM-0-20	3012	Bong bóng	8	species_primary	1	unified_design
+EVO-V4-068-V4-069	CV-ITEM-0-21	3013	Biển sâu san hô	4	species_secondary	2	unified_design
+EVO-V4-070-V4-071	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-070-V4-071	CV-ITEM-0-18	3000	Thụ chướng thạch	4	species_primary	1	unified_design
+EVO-V4-070-V4-071	CV-ITEM-0-19	3001	Chu quả	2	species_secondary	2	unified_design
+EVO-V4-071-V4-072	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-071-V4-072	CV-ITEM-0-18	3000	Thụ chướng thạch	8	species_primary	1	unified_design
+EVO-V4-071-V4-072	CV-ITEM-0-19	3001	Chu quả	4	species_secondary	2	unified_design
+EVO-V4-073-V4-074	LH-ITEM-3-12	12	Tinh Nguyên Thạch	1	core	0	unified_design
+EVO-V4-073-V4-074	CV-ITEM-0-24	3003	Kim Tinh Thạch	4	species_primary	1	unified_design
+EVO-V4-073-V4-074	CV-ITEM-0-25	3004	Bạch kim	2	species_secondary	2	unified_design
+EVO-V4-074-V4-075	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-074-V4-075	CV-ITEM-0-24	3003	Kim Tinh Thạch	8	species_primary	1	unified_design
+EVO-V4-074-V4-075	CV-ITEM-0-25	3004	Bạch kim	4	species_secondary	2	unified_design
+EVO-V4-076-V4-077	LH-ITEM-3-12	12	Tinh Nguyên Thạch	2	core	0	unified_design
+EVO-V4-076-V4-077	CV-ITEM-0-16	3009	Cứng cỏi thạch	6	species_primary	1	unified_design
+EVO-V4-076-V4-077	CV-ITEM-0-17	3010	Thú hồn	3	species_secondary	2	unified_design
+EVO-V4-077-V4-078	LH-ITEM-3-13	13	Thiên Giới Tinh Thạch	1	core	0	unified_design
+EVO-V4-077-V4-078	CV-ITEM-0-16	3009	Cứng cỏi thạch	8	species_primary	1	unified_design
+EVO-V4-077-V4-078	CV-ITEM-0-17	3010	Thú hồn	4	species_secondary	2	unified_design

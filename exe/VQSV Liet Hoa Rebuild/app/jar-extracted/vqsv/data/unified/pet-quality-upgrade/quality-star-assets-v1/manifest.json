@@ -1,0 +1,36 @@
+{
+  "asset_version": "quality-star-assets-v1",
+  "provenance": "generated_unified_design",
+  "source_kind": "user_provided_gemini_generated_reference",
+  "source_filename": "Gemini_Generated_Image_qyb2daqyb2daqyb2.png",
+  "source_sha256": "8ee85ef4fa618a80ce6a98b4be82e5a4c4b5bbb58cd9cd8a53f109c686e62520",
+  "logical_frame_width": 24,
+  "logical_frame_height": 24,
+  "state_frame_count": 5,
+  "state_order": [
+    "empty-gray",
+    "normal-gold",
+    "prepare-glow",
+    "new-success",
+    "failed-crack"
+  ],
+  "state_sheet": "assets/quality-star-states.png",
+  "state_sheet_sha256": "8acbcd5cbe335865ffff51a492948f6837a0c44beec68bfe69c4abe9c0ceddf4",
+  "glow_frame_count": 5,
+  "glow_frame_duration_ms": 90,
+  "glow_sheet": "assets/quality-star-glow.png",
+  "glow_sheet_sha256": "b8ca9a81ee2831b556b19545b59f98712e0ba2c0f0bd79ffe32333f2e7c4a8f2",
+  "extraction": "20x19 grid-centre reconstruction on shared 24x24 alpha canvas",
+  "alpha_coverage_pixels": [
+    102,
+    151,
+    219,
+    183,
+    167,
+    121,
+    157,
+    230,
+    156,
+    122
+  ]
+}

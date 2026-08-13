@@ -1,0 +1,5 @@
+tier_code	tier_label	probability_bps	duplicate_fragments	exchange_fragments	equivalent_duplicates	provenance
+COMMON	Phổ thông	5500	10	20	2	generated_unified_design
+RARE	Hiếm	2700	12	36	3	generated_unified_design
+EPIC	Sử thi	1400	15	60	4	generated_unified_design
+LEGENDARY	Huyền thoại	400	20	100	5	generated_unified_design

@@ -1,0 +1,13 @@
+code	active	min_task	max_task	min_badges	required_events	forbidden_events	starts_at_epoch_millis	expires_at_epoch_millis	money	badges	bag_items	materials	special_rewards	progression_badges	description
+CR7ISTHEGOAT	1	0	-1	0			0	-1	7777	20					7777 kim tiền và 20 huy hiệu
+DENBUBETATEST	1	2	3	0	1:0:6	2:0:1	0	-1	5000	0			0:1		1 Trứng sủng vật và 5000 kim tiền
+DOTRONGTIN123456	1	0	-1	0			0	-1	0	0				8	Điện miêu chương
+QUOCDAT123456	1	0	-1	0			0	-1	0	0				9	Tuyết cầu bảo bảo chương
+PHAMMINH12026	1	0	-1	0			0	-1	0	0				10	Bá tước cánh cụt chương
+PHAMMINH22026	1	0	-1	0			0	-1	0	0				11	Yếu tắc kình chương
+THANHTUNG12026	1	0	-1	0			0	-1	0	0				12	Tiểu bạch long chương
+THANHTUNG22026	1	0	-1	0			0	-1	0	0				13	Lôi Quang Hầu chương
+DOTRONGTIN22026	1	0	-1	0			0	-1	0	0				14	Hoa mạn đà la chương
+QUOCDAT32026	1	0	-1	0			0	-1	0	0				15	Nham nham quy chương
+TUANMINH12026	1	0	-1	0			0	-1	0	0				16	Độc ba lợi chương
+10HKEM7	1	0	-1	0			0	-1	0	25					25 huy hiệu

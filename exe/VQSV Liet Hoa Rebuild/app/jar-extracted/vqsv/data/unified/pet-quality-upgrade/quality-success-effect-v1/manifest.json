@@ -1,0 +1,66 @@
+{
+  "asset_version": "quality-success-effect-v1",
+  "provenance": "generated_unified_design",
+  "source_kind": "user_provided_gemini_generated_reference",
+  "source_filename": "Gemini_Generated_Image_ewung3ewung3ewun.png",
+  "source_sha256": "69f15c97719c6e777b1d60df22feee9186235c3a0345f8e19cc74081fcb7152a",
+  "frame_width": 96,
+  "frame_height": 96,
+  "frame_count": 10,
+  "sheet_layout": "horizontal",
+  "sheet": "assets/quality-upgrade-success.png",
+  "sheet_sha256": "82e2d6c27a77c3f827f1f863f860a390680e6dde20b2f3ad71b8e9df20a9dd2d",
+  "frame_durations_ms": [
+    80,
+    80,
+    90,
+    110,
+    90,
+    90,
+    80,
+    70,
+    70,
+    360
+  ],
+  "selected_reference_cells_zero_based": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    5
+  ],
+  "discarded_reference_cells_zero_based": [
+    11,
+    10
+  ],
+  "sequence": [
+    "outline-charge",
+    "energy-wrap",
+    "spark-charge",
+    "maximum-burst",
+    "star-shatter",
+    "large-debris",
+    "medium-debris",
+    "small-debris",
+    "particle-fade",
+    "crowned-success"
+  ],
+  "alpha_coverage_pixels": [
+    121,
+    1261,
+    1266,
+    3333,
+    1198,
+    522,
+    420,
+    114,
+    37,
+    1226
+  ],
+  "extraction": "opaque checkerboard removal and 96x96 fixed-anchor recovery"
+}

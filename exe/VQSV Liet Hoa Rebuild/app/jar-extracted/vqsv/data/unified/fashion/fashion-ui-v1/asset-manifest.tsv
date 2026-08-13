@@ -1,0 +1,4 @@
+stable_key	asset_type	resource_path	width	height	frame_width	frame_height	frame_count	columns	rows	provenance	source_note	sha256
+FASH-UI-ICON-BLIND-BAG	icon	assets/icon_blind_bag.png	32	32	32	32	1	1	1	generated_unified_design	user-supplied Gemini concept; locally standardized to transparent pixel art	4edda322fd411dbbf5028b8c77c45ab5464c890d47f91e32f3faee6671c18eaf
+FASH-UI-ICON-FASHION	icon	assets/icon_fashion.png	32	32	32	32	1	1	1	generated_unified_design	user-supplied Gemini clothing-hanger concept; checkerboard and watermark removed locally	94b436cdca4d2b2e5764b51f57b73c73f86dcf1fb92e0f33e23c6c64ac757cd7
+FASH-UI-ANIM-BLIND-BAG-OPEN	sprite_sheet	assets/blind_bag_open_sheet.png	384	384	128	128	9	3	3	generated_unified_design	user-supplied nine-state opening effect; standardized to a transparent anchored 3x3 sheet	7e3bbb37ac50dd2c1d362444a19953edb1480a7e783c38946e3d1498300f1712

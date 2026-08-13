@@ -1,0 +1,30 @@
+{
+    "schema_version":  "2.0.0",
+    "trait_profile_version":  "unified-pet-traits-v2",
+    "generator_version":  "liet-hoa-trait-catalog-v2",
+    "taxonomy_record_count":  100,
+    "trait_record_count":  39,
+    "physical_trait_count":  19,
+    "species_trait_count":  20,
+    "combat_element_count":  7,
+    "species_count":  5,
+    "input":  {
+                  "schema_version":  "2.0.0",
+                  "data_version":  "unified-2026-08-05.4",
+                  "database_sha256":  "87d88f18a88440b9907ce4403d53fd9834911824e0bda793f4b33baa95e912ca"
+              },
+    "id_contract":  {
+                        "physical_trait_ids":  "TC-00..TC-12 =\u003e 0..12; V4-TRAIT-00..05 =\u003e 13..18",
+                        "species_trait_ids":  "HD,KL,MT,PH,TV groups =\u003e 0..19",
+                        "liet_hoa_runtime_ids":  "LH-000..LH-099 =\u003e 0..99"
+                    },
+    "output_files":  {
+                         "traits.csv":  "e471b0e1ed9a17712dcf3ddd6a71bfd63acc4541a4125fc8295efb25049130c7",
+                         "taxonomy.csv":  "b257f24a4c942821270028eeadcc0aa12b29925d747cb38b763c312ff106d4cc"
+                     },
+    "output_bundle_sha256":  "d821f36ddc9f505ddc2c3b3467e72100467d49873a79b7083cf1922dcc4a36c8",
+    "provenance":  {
+                       "taxonomy":  "unified_design",
+                       "traits":  "unified_design"
+                   }
+}

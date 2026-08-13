@@ -1,0 +1,34 @@
+{
+    "schema_version":  "1.0.0",
+    "stat_profile_version":  "unified-pet-growth-v4",
+    "generator_version":  "liet-hoa-growth-v4",
+    "formula_contract":  "base-l1-growth-delta-x10-over-49",
+    "value_scale":  10,
+    "growth_denominator":  49,
+    "profile_group_index":  9,
+    "profile_row_width":  12,
+    "record_count":  100,
+    "checkpoint_count":  1000,
+    "invariant_value_count":  100000,
+    "divine_roster_count":  14,
+    "input":  {
+                  "schema_version":  "1.0.0",
+                  "data_version":  "unified-2026-08-01-pet-v4",
+                  "pet_balance_version":  "unified-pet-stats-v4",
+                  "database_sha256":  "80fc0d2de1b64bedccf77bbeeebff6ea99102d64f62a5bd097dc17f946395043",
+                  "source_db_mid_sha256":  "f6b60926df34ff6d387134d22cd8b2d42c19e8af4f44a4c168eec2779290135d"
+              },
+    "output_files":  {
+                         "db.mid":  "0249ac4b040c4e6c7b1e9b6b521f6646f30e2ca1172d90395f6f297c94397fe5",
+                         "profiles.csv":  "d0196dcbacc4bef944dee565e3626da2bfb0e8e9cc444e224320d7cea6a59a92",
+                         "checkpoints.csv":  "b93aa3ecf33f8d83b06f000bd97c9476aec214107e03ebcba8117ebc83936e80",
+                         "stable-id-map.csv":  "aec2afdf77e08d1a84578049e2cbf58f3acfe16377db51c76a09e6a87e086ec2",
+                         "divine-roster.csv":  "a27d3b5e39dd07cc59482ea27cef8cfdb95e0b07ee0e0570b752d34a6d51ff3f"
+                     },
+    "output_bundle_sha256":  "17956985f9d5bb19e953892440f5b0ae366507052d8da386b6157333f3b4d9c5",
+    "provenance":  {
+                       "growth_profiles":  "unified_balance",
+                       "stable_id_map":  "source_normalized",
+                       "divine_roster":  "unified_design"
+                   }
+}
