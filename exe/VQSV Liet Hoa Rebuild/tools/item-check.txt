@@ -1,0 +1,20 @@
+Tat Trung Cau (id=0): 1001 -> 1001
+Phong an cau (id=1): 1002 -> 1002
+Cao cap cau (id=2): 1000 -> 1000
+Dai su cau (id=3): 1000 -> 1000
+Banh Sandwich (id=4): 1005 -> 1005
+Chocolate (id=5): 1000 -> 1000
+Nang luong Thach (id=6): 1000 -> 1000
+Tu Nang Thach (id=7): 1000 -> 1000
+Khoi phuc te (id=8): 1000 -> 1000
+Sieu nang te (id=9): 1000 -> 1000
+Van nang duoc (id=10): 1000 -> 1000
+Sinh menh thach (id=11): 1000 -> 1000
+Linh Hon Thach (id=12): 1000 -> 1000
+Ti quai han (id=13): 1000 -> 1000
+Gia toc duoc (id=14): 1000 -> 1000
+Tri het chi tam (id=4031): 1000 -> 1000
+Bao ruong (id=4032): 1000 -> 1000
+Cai chia khoa (id=4033): 1000 -> 1000
+Da cap nhat: /home/bss/.vqsv-liet-hoa-rebuild/save/vqsv_autosave.properties
+Ban goc truoc khi sua: /home/bss/.vqsv-liet-hoa-rebuild/save/vqsv_autosave.properties.premod.bak
