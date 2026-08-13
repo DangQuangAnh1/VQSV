@@ -28,12 +28,9 @@ public final class GameApp {
         this.assets = assetPaths;
         this.input = new InputState();
         this.states = new GameStateMachine();
-        if (GraphicsEnvironment.isHeadless()) {
-            DesktopCloudSaveSession.selectLocal();
-            this.states.replace(new BootFlowState(assetPaths));
-        } else {
-            this.states.replace(new DesktopCloudSaveState(assetPaths));
-        }
+        // Cloud login/save-select screen disabled: always boot straight into local save.
+        DesktopCloudSaveSession.selectLocal();
+        this.states.replace(new BootFlowState(assetPaths));
     }
 
     public void start() {
