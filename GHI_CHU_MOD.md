@@ -149,3 +149,152 @@ Nhớ tắt game trước khi chạy tool để tránh autosave ghi đè ngượ
   battle-ai/giftcode/pet ngoài 3 file trên), và gần hết class Java (486/488) —
   **không có khoá gì cả**, mod thoải mái qua pipeline `modules/*` (decode → sửa
   JSON → đóng gói lại) hoặc qua `rebuild.sh` (sửa `.java` → compile → vá jar).
+
+## 6. Các lệnh hay dùng (đã test trên Linux/Ubuntu)
+
+Bắt buộc dùng đúng JDK 26 đã cài sẵn cho mọi lệnh `java`/`javac` dưới đây —
+`java` mặc định trên PATH của máy là Java 8 cũ, sẽ báo lỗi
+`UnsupportedClassVersionError` (class file version 70 vs 52):
+
+```
+~/.jdks/jdk-26.0.2+10/bin/java
+~/.jdks/jdk-26.0.2+10/bin/javac
+```
+
+### Mở game (KHÔNG dùng Wine/.exe)
+
+Wine 5.0 cài sẵn trên máy bị lỗi vòng lặp vô hạn khi load `winex11.drv`
+("Maximum number of clients reached"), treo cả X server. Luôn mở game bằng
+JDK native, dùng script có sẵn ở gốc repo:
+
+```bash
+./run-game.sh
+```
+
+Script tự ưu tiên chạy `app/vqsv-liet-hoa-rebuild.modded.jar` nếu đã build,
+không thì chạy jar gốc. Tương đương chạy tay:
+
+```bash
+cd "exe/VQSV Liet Hoa Rebuild"
+~/.jdks/jdk-26.0.2+10/bin/java -Dvqsv.modules="$PWD/app/modules" \
+    -cp app/vqsv-liet-hoa-rebuild.modded.jar vqsv.Main
+```
+
+Save mặc định trên Linux (không có `APPDATA`) nằm ở:
+`~/.vqsv-liet-hoa-rebuild/save/vqsv_autosave.properties`
+
+### Build lại sau khi sửa `.java` (`vqsv/**/*.java` trong `java-src/`)
+
+```bash
+./rebuild.sh vqsv/game/DesktopCloudSaveSession.java vqsv/core/GameApp.java
+```
+
+→ vá vào `app/vqsv-liet-hoa-rebuild.modded.jar` (không đụng jar gốc). Cài đè
+vào chỗ game thật chạy (có backup `.jar.orig`) bằng:
+
+```bash
+"exe/VQSV Liet Hoa Rebuild/app/jar-extracted/install-modded.sh"
+```
+
+Khôi phục bản gốc: `"exe/VQSV Liet Hoa Rebuild/app/jar-extracted/restore-original.sh"`
+
+**Đã vá sẵn 2 chỗ** (không còn màn đăng nhập cloud, không còn sync lên web):
+- `vqsv/game/DesktopCloudSaveSession.java` → `afterLocalSave()` no-op, không
+  bao giờ upload save lên `hoisinhvqsv.pages.dev` nữa.
+- `vqsv/core/GameApp.java` → bỏ nhánh hiển thị `DesktopCloudSaveState` (màn
+  đăng nhập/chọn save cloud), luôn `selectLocal()` rồi vào thẳng `BootFlowState`.
+
+### Sửa save (compile 1 lần, chạy nhiều lần)
+
+Compile lại sau khi sửa tool trong `tools/`:
+
+```bash
+cd "exe/VQSV Liet Hoa Rebuild/tools"
+~/.jdks/jdk-26.0.2+10/bin/javac -encoding UTF-8 AddCurrency.java AddItems.java DumpSave.java
+```
+
+**Cộng tiền / huy hiệu** (`sourceMoney`/`sourceBadges`, mặc định +1.000.000 tiền
++10.000 huy hiệu, có thể truyền tham số):
+
+```bash
+~/.jdks/jdk-26.0.2+10/bin/java -cp "exe/VQSV Liet Hoa Rebuild/tools" AddCurrency [moneyDelta] [badgeDelta]
+```
+
+**Cộng số lượng item** (18 item loại BAG: bóng bắt/thuốc hồi phục/item nhiệm
+vụ, mặc định +100 mỗi item, tự ghi kết quả ra `tools/item-check.txt` mỗi lần
+chạy):
+
+```bash
+~/.jdks/jdk-26.0.2+10/bin/java -cp "exe/VQSV Liet Hoa Rebuild/tools" AddItems [soLuongCongThem]
+```
+
+**Xem đúng nội dung save** (giải mã CHỈ ĐỂ ĐỌC, không sửa gì, ghi ra
+`tools/save-decoded.txt` — không mở trực tiếp `vqsv_autosave.properties` bằng
+text editor vì file đó mã hoá AES-GCM, sẽ chỉ thấy ký tự loạn):
+
+```bash
+~/.jdks/jdk-26.0.2+10/bin/java -cp "exe/VQSV Liet Hoa Rebuild/tools" DumpSave
+```
+
+Cả `AddCurrency` và `AddItems` đều tự backup save trước khi sửa thành
+`vqsv_autosave.properties.premod.bak` — nhưng backup này **bị ghi đè mỗi lần
+chạy lại**, chỉ giữ được đúng 1 bước lùi gần nhất, không phải lịch sử đầy đủ.
+
+Trên Windows dùng bản `.bat` tương ứng (`add_currency.bat`, `add_items.bat`)
+thay vì gọi `java` trực tiếp — tự tìm `runtime\bin\java.exe` đóng gói sẵn.
+
+### Sửa resource dạng data (TSV/JSON...) — KHÔNG cần compile, ví dụ giftcode
+
+Khác voi sửa `.java` (phải qua `rebuild.sh` + `javac`), các file data thuần
+(TSV/JSON/CSV...) trong `jar-extracted/` chỉ cần patch thẳng vào jar bằng
+`jar --update`, không cần JDK biên dịch gì cả. Nhưng **bắt buộc phải patch
+vào jar** — sửa file trong `jar-extracted/` không tự có hiệu lực, vì đó chỉ
+là bản giải nén để xem/sửa; game thực sự đọc data này như 1 resource đóng
+gói bên trong file `.jar` (qua `getResourceAsStream`), không đọc file rời
+trên ổ đĩa.
+
+Ví dụ cụ thể — giftcode: catalog đang **active** (đường dẫn tuyệt đối) là
+
+```
+/home/bss/Atk/VQSV_FIX_2.7/exe/VQSV Liet Hoa Rebuild/app/jar-extracted/vqsv/data/unified/giftcodes/giftcodes-v8/catalog.tsv
+```
+
+(hard-code trong
+`/home/bss/Atk/VQSV_FIX_2.7/exe/VQSV Liet Hoa Rebuild/app/jar-extracted/java-src/vqsv/game/GiftCodeCatalog.java`
+dòng 26, biến `ROOT`). Các thư mục `giftcodes-v2` đến `giftcodes-v7` cùng cấp
+là data cũ, KHÔNG được game đọc.
+
+Cột trong `catalog.tsv` (thứ tự đúng, cách nhau bằng tab):
+`code, active, min_task, max_task, min_badges, required_events,
+forbidden_events, starts_at_epoch_millis, expires_at_epoch_millis, money,
+badges, bag_items, materials, special_rewards, progression_badges,
+description`.
+
+Quy trình thêm/sửa 1 giftcode:
+
+1. Sửa file TSV ở đường dẫn tuyệt đối phía trên (thêm dòng mới hoặc sửa dòng
+   có sẵn, đủ 16 cột).
+2. Nếu chưa có bản modded jar thì tạo trước:
+   ```bash
+   cp "/home/bss/Atk/VQSV_FIX_2.7/exe/VQSV Liet Hoa Rebuild/app/vqsv-liet-hoa-rebuild.jar" \
+      "/home/bss/Atk/VQSV_FIX_2.7/exe/VQSV Liet Hoa Rebuild/app/vqsv-liet-hoa-rebuild.modded.jar"
+   ```
+3. Patch file TSV đã sửa vào modded jar (không cần `javac`):
+   ```bash
+   cd "/home/bss/Atk/VQSV_FIX_2.7/exe/VQSV Liet Hoa Rebuild/app/jar-extracted"
+   ~/.jdks/jdk-26.0.2+10/bin/jar --update \
+       --file="/home/bss/Atk/VQSV_FIX_2.7/exe/VQSV Liet Hoa Rebuild/app/vqsv-liet-hoa-rebuild.modded.jar" \
+       vqsv/data/unified/giftcodes/giftcodes-v8/catalog.tsv
+   ```
+4. Mở lại game bằng `/home/bss/Atk/VQSV_FIX_2.7/run-game.sh` (tự ưu tiên
+   `vqsv-liet-hoa-rebuild.modded.jar`), nhập code y hệt code thường.
+
+Cách patch `jar --update` này áp dụng được cho MỌI resource data khác trong
+`jar-extracted/` (item, skill, evolution, badge, fashion, battle-ai, world
+acquisition, pet-trait... xem mục 2a phía trên) — không riêng gì giftcode,
+miễn không phải 1 trong 5 mục bị khoá hash ở mục 1a.
+
+Logic điều kiện/thưởng của giftcode được `GiftCodeCatalog.java` đọc và
+`GiftCodeService.java` áp dụng khi người chơi nhập code (kiểm tra
+`min_task`/`max_task`/`required_events`/`forbidden_events`, rồi cộng
+`money`/`badges`/`bag_items`/`materials`/`special_rewards`).
