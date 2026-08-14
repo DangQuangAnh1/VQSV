@@ -1,0 +1,3 @@
+Da them pet: slot=26 speciesId=271 level=50 quality=5 sao nature=2 trait=2 skills=40,45
+Da cap nhat: /home/bss/.vqsv-liet-hoa-rebuild/save/vqsv_autosave.properties
+Ban goc truoc khi sua: /home/bss/.vqsv-liet-hoa-rebuild/save/vqsv_autosave.properties.premod.bak

@@ -21,6 +21,16 @@ Cộng số lượng cho 18 item túi đồ (bóng bắt, thuốc hồi phục, 
 Xem đúng nội dung save hiện tại (chỉ đọc, không sửa gì).
 
 ```bash
+~/.jdks/jdk-26.0.2+10/bin/java -cp "exe/VQSV Liet Hoa Rebuild/tools" AddPet <speciesId>
+```
+Thêm 1 pet theo id vào túi (luôn 5 sao, cấp 50, trait +8% máu, kỹ năng an toàn).
+
+Xem id pet ở 3 file (theo khoảng id 0-99 / 100-201 / 202-273):
+- [pet-growth/unified-pet-growth-v2/profiles.csv](exe/VQSV%20Liet%20Hoa%20Rebuild/app/jar-extracted/vqsv/data/unified/pet-growth/unified-pet-growth-v2/profiles.csv) — id 0-99
+- [rainbow-pets/unified-rainbow-pet-v3/pets.tsv](exe/VQSV%20Liet%20Hoa%20Rebuild/app/jar-extracted/vqsv/data/unified/rainbow-pets/unified-rainbow-pet-v3/pets.tsv) — id 100-201
+- [vqsv4-pets/unified-v4-pet-v1/pets.tsv](exe/VQSV%20Liet%20Hoa%20Rebuild/app/jar-extracted/vqsv/data/unified/vqsv4-pets/unified-v4-pet-v1/pets.tsv) — id 202-273
+
+```bash
 ./rebuild.sh <file.java> [file2.java ...]
 ```
 Build lại sau khi sửa code `.java`.
